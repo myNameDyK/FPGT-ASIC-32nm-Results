@@ -1,0 +1,38 @@
+Checking secondary net through power switch is enabled. 
+Secondary net will be checked together from primary net. They will be treated as the same net
+Primary Net : VDD    Secondary Net:
+Primary Net : VSS    Secondary Net:
+Loading cell instances...
+Number of Standard Cells: 249322
+Number of Macro Cells: 76
+Number of IO Pad Cells: 0
+Number of Blocks: 0
+Loading P/G wires and vias...
+Number of VDD Wires: 5931
+Number of VDD Vias: 211752
+Number of VDD Terminals: 0
+**************Verify net VDD connectivity*****************
+  Number of floating wires: 556
+  Number of floating vias: 0
+  Number of floating std cells: 195437
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 0
+  Number of floating hierarchical blocks: 0
+************************************************************
+Loading cell instances...
+Loading P/G wires and vias...
+Number of VSS Wires: 7599
+Number of VSS Vias: 158967
+Number of VSS Terminals: 0
+**************Verify net VSS connectivity*****************
+  Number of floating wires: 616
+  Number of floating vias: 0
+  Number of floating std cells: 198949
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 0
+  Number of floating hierarchical blocks: 0
+************************************************************
+Overall runtime: 7 seconds.
+{PATH_11_1 PATH_11_3 PATH_11_5 PATH_11_7 PATH_11_9 PATH_11_11 PATH_11_13 PATH_11_15 PATH_11_17 PATH_11_19 PATH_11_21 PATH_11_23 PATH_11_25 PATH_11_27 PATH_11_29 PATH_11_31 PATH_11_33 PATH_11_35 PATH_11_37 PATH_11_39 PATH_11_41 PATH_11_43 PATH_11_45 PATH_11_47 PATH_11_49 PATH_11_51 PATH_11_53 PATH_11_55 PATH_11_57 PATH_11_59 PATH_11_61 PATH_11_63 PATH_11_65 PATH_11_67 PATH_11_69 PATH_19_70 PATH_11_71 PATH_11_73 PATH_11_75 PATH_11_77 PATH_11_79 PATH_11_81 PATH_11_83 PATH_11_85 PATH_19_85 PATH_11_87 PATH_11_89 PATH_11_91 PATH_11_93 PATH_11_95 PATH_19_96 PATH_11_97 PATH_11_99 PATH_19_100 PATH_11_101 PATH_11_103 PATH_11_105 PATH_19_106 PATH_11_107 PATH_11_109 PATH_11_111 PATH_11_113 PATH_11_115 PATH_11_117 PATH_11_119 PATH_11_121 PATH_11_123 PATH_11_125 PATH_19_125 PATH_11_127 PATH_11_129 PATH_11_131 PATH_19_131 PATH_11_133 PATH_11_135 PATH_11_137 PATH_19_137 PATH_11_139 PATH_11_141 PATH_11_143 PATH_11_145 PATH_11_147 PATH_11_149 PATH_11_151 PATH_11_153 PATH_19_154 PATH_11_155 PATH_11_157 PATH_11_159 PATH_19_160 PATH_11_161 PATH_11_163 PATH_11_165 PATH_19_166 PATH_11_167 PATH_11_169 PATH_11_171 PATH_11_173 PATH_11_175 PATH_11_177 ...}

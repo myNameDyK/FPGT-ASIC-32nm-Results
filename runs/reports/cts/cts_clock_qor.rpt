@@ -1,0 +1,84 @@
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+****************************************
+Report : clock qor
+        -type summary
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 17:45:51 2026
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+============================================
+==== Summary Reporting for Corner ff125 ====
+============================================
+
+============================================================ Summary Table for Corner ff125 ============================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_ff125
+clk                                     M,D     93377     22     5902  22272.16  22641.94      0.51      0.42         0         1  777669.81
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                      93377     22     5902  22272.16  22641.94      0.51      0.42         0         1  777669.81
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+============================================
+==== Summary Reporting for Corner ffm40 ====
+============================================
+
+============================================================ Summary Table for Corner ffm40 ============================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_ffm40
+clk                                     M,D     93377     22     5902  22272.16  22641.94      0.43      0.35         0         1  777669.81
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                      93377     22     5902  22272.16  22641.94      0.43      0.35         0         1  777669.81
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+============================================
+==== Summary Reporting for Corner ss125 ====
+============================================
+
+============================================================ Summary Table for Corner ss125 ============================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_ss125
+clk                                     M,D     93377     22     5902  22272.16  22641.94      1.29      1.08         0         1  777669.81
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                      93377     22     5902  22272.16  22641.94      1.29      1.08         0         1  777669.81
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+============================================
+==== Summary Reporting for Corner ssm40 ====
+============================================
+
+============================================================ Summary Table for Corner ssm40 ============================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_ssm40
+clk                                     M,D     93377     22     5902  22272.16  22641.94      1.48      1.25         1         1  777669.81
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                      93377     22     5902  22272.16  22641.94      1.48      1.25         1         1  777669.81
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+1

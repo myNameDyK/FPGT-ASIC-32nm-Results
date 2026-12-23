@@ -1,0 +1,2 @@
+FAIL
+setup=0.009545 hold=-8.2e-05 | setup_ss125=1.71171 setup_ssm40=0.009545 hold_ffm40=-8.2e-05 hold_ff125=0.000211 DRC=3 antenna=0 sau khi lấp filler

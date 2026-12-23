@@ -1,0 +1,15 @@
+****************************************
+Report : congestion
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 17:46:00 2026
+****************************************
+
+Layer     |    overflow     |              # GRCs has
+Name      |  total  |  max  | overflow (%)      | max overflow
+---------------------------------------------------------------
+Both Dirs |   30232 |     7 |   25381  ( 0.76%) |       1
+H routing |   26308 |     5 |   22056  ( 1.33%) |       5
+V routing |    3924 |     7 |    3325  ( 0.20%) |       1
+
+1

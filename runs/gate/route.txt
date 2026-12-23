@@ -1,0 +1,2 @@
+FAIL
+setup=0.009904 hold=-0.000727 | setup_ss125=1.712034 setup_ssm40=0.009904 hold_ffm40=-0.000727 hold_ff125=0.00023 DRC=1 antenna=0 DRV=880

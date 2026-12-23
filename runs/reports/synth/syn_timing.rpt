@@ -1,0 +1,455 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 10
+        -report_by design
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 15:37:16 2026
+****************************************
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[0].part[12].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21847/Y (AO22X2_RVT)            1463.84   4956.24 f
+  gemm/core/ctmi_95456/Y (NAND2X0_RVT)           708.75    5664.98 r
+  gemm/core/add_58_G13/U_88/S (FADDX2_HVT)       171.91    5836.89 f
+  gemm/core/accumulator/bank[0].part[12].d.m/I2[30] (SRAM2RW128x32)
+                                                   0.00    5836.90 f
+  data arrival time                                        5836.90
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[0].part[12].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                               0.13      9.88
+  data required time                                         9.88
+  ------------------------------------------------------------------------
+  data required time                                         9.88
+  data arrival time                                        -5836.90
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5827.02
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[1].part[12].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21847/Y (AO22X2_RVT)            1463.84   4956.24 f
+  gemm/core/ctmi_95456/Y (NAND2X0_RVT)           708.75    5664.98 r
+  gemm/core/add_58_G13/U_88/S (FADDX2_HVT)       171.91    5836.89 f
+  gemm/core/accumulator/bank[1].part[12].d.m/I2[30] (SRAM2RW128x32)
+                                                   0.00    5836.89 f
+  data arrival time                                        5836.89
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[1].part[12].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                               0.13      9.88
+  data required time                                         9.88
+  ------------------------------------------------------------------------
+  data required time                                         9.88
+  data arrival time                                        -5836.89
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5827.02
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[1].part[12].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21847/Y (AO22X2_RVT)            1463.84   4956.24 f
+  gemm/core/ctmi_95456/Y (NAND2X0_RVT)           708.75    5664.98 r
+  gemm/core/add_58_G13/U_88/CO (FADDX2_HVT)      151.69    5816.67 r
+  gemm/core/ctmi_95457/Y (XOR3X2_HVT)              9.66    5826.34 r
+  gemm/core/accumulator/bank[1].part[12].d.m/I2[31] (SRAM2RW128x32)
+                                                   0.00    5826.34 r
+  data arrival time                                        5826.34
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[1].part[12].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                              -1.18      8.57
+  data required time                                         8.57
+  ------------------------------------------------------------------------
+  data required time                                         8.57
+  data arrival time                                        -5826.34
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5817.77
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[0].part[12].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21847/Y (AO22X2_RVT)            1463.84   4956.24 f
+  gemm/core/ctmi_95456/Y (NAND2X0_RVT)           708.75    5664.98 r
+  gemm/core/add_58_G13/U_88/CO (FADDX2_HVT)      151.69    5816.67 r
+  gemm/core/ctmi_95457/Y (XOR3X2_HVT)              9.66    5826.34 r
+  gemm/core/accumulator/bank[0].part[12].d.m/I2[31] (SRAM2RW128x32)
+                                                   0.00    5826.34 r
+  data arrival time                                        5826.34
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[0].part[12].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                              -1.18      8.57
+  data required time                                         8.57
+  ------------------------------------------------------------------------
+  data required time                                         8.57
+  data arrival time                                        -5826.34
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5817.77
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: out_data_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21614/Y (AO22X2_RVT)            1485.62   4978.02 f
+  gemm/core/ctmi_23790/Y (AO22X1_HVT)            612.38    5590.40 f
+  gemm/core/ctmi_23789/Y (AO221X1_HVT)             7.19    5597.59 f
+  ctmi_3309/Y (AO221X1_HVT)                       11.08    5608.66 f
+  ctmi_3308/Y (AO221X2_RVT)                        0.44    5609.10 f
+  ctmi_3303/Y (OR3X4_HVT)                          0.34    5609.44 f
+  out_data_reg[0]/D (SDFFX2_RVT)                   0.01    5609.45 f
+  data arrival time                                        5609.45
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  out_data_reg[0]/CLK (SDFFX2_RVT)                 0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                              -0.14      9.61
+  data required time                                         9.61
+  ------------------------------------------------------------------------
+  data required time                                         9.61
+  data arrival time                                        -5609.45
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5599.84
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[1].part[5].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21173/Y (AO22X2_RVT)            1096.04   4588.44 f
+  gemm/core/ctmi_94919/Y (NAND2X0_RVT)           775.44    5363.88 r
+  gemm/core/add_58_G6/U_63/CO (FADDX2_HVT)       183.15    5547.03 r
+  gemm/core/add_58_G6/U_66/CO (FADDX2_RVT)         1.81    5548.84 r
+  gemm/core/add_58_G6/U_68/CO (FADDX2_HVT)         4.01    5552.85 r
+  gemm/core/add_58_G6/U_71/CO (FADDX2_HVT)         4.14    5556.99 r
+  gemm/core/add_58_G6/U_73/CO (FADDX2_RVT)         1.10    5558.09 r
+  gemm/core/add_58_G6/U_76/CO (FADDX2_HVT)         3.88    5561.97 r
+  gemm/core/add_58_G6/U_78/CO (FADDX2_HVT)         3.90    5565.87 r
+  gemm/core/add_58_G6/U_81/CO (FADDX2_RVT)         1.07    5566.94 r
+  gemm/core/add_58_G6/U_83/CO (FADDX2_HVT)         3.75    5570.68 r
+  gemm/core/add_58_G6/U_86/CO (FADDX2_HVT)         3.81    5574.49 r
+  gemm/core/add_58_G6/U_88/CO (FADDX2_HVT)         4.01    5578.50 r
+  gemm/core/ctmi_95471/Y (XOR3X2_HVT)              4.53    5583.03 r
+  gemm/core/accumulator/bank[1].part[5].d.m/I2[31] (SRAM2RW128x32)
+                                                   0.00    5583.03 r
+  data arrival time                                        5583.03
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[1].part[5].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                              -0.89      8.86
+  data required time                                         8.86
+  ------------------------------------------------------------------------
+  data required time                                         8.86
+  data arrival time                                        -5583.03
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5574.17
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[0].part[5].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21173/Y (AO22X2_RVT)            1096.04   4588.44 f
+  gemm/core/ctmi_94919/Y (NAND2X0_RVT)           775.44    5363.88 r
+  gemm/core/add_58_G6/U_63/CO (FADDX2_HVT)       183.15    5547.03 r
+  gemm/core/add_58_G6/U_66/CO (FADDX2_RVT)         1.81    5548.84 r
+  gemm/core/add_58_G6/U_68/CO (FADDX2_HVT)         4.01    5552.85 r
+  gemm/core/add_58_G6/U_71/CO (FADDX2_HVT)         4.14    5556.99 r
+  gemm/core/add_58_G6/U_73/CO (FADDX2_RVT)         1.10    5558.09 r
+  gemm/core/add_58_G6/U_76/CO (FADDX2_HVT)         3.88    5561.97 r
+  gemm/core/add_58_G6/U_78/CO (FADDX2_HVT)         3.90    5565.87 r
+  gemm/core/add_58_G6/U_81/CO (FADDX2_RVT)         1.07    5566.94 r
+  gemm/core/add_58_G6/U_83/CO (FADDX2_HVT)         3.75    5570.68 r
+  gemm/core/add_58_G6/U_86/CO (FADDX2_HVT)         3.81    5574.49 r
+  gemm/core/add_58_G6/U_88/CO (FADDX2_HVT)         4.01    5578.50 r
+  gemm/core/ctmi_95471/Y (XOR3X2_HVT)              4.53    5583.03 r
+  gemm/core/accumulator/bank[0].part[5].d.m/I2[31] (SRAM2RW128x32)
+                                                   0.00    5583.03 r
+  data arrival time                                        5583.03
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[0].part[5].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                              -0.89      8.86
+  data required time                                         8.86
+  ------------------------------------------------------------------------
+  data required time                                         8.86
+  data arrival time                                        -5583.03
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5574.17
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[1].part[5].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21173/Y (AO22X2_RVT)            1096.04   4588.44 f
+  gemm/core/ctmi_94919/Y (NAND2X0_RVT)           775.44    5363.88 r
+  gemm/core/add_58_G6/U_63/CO (FADDX2_HVT)       183.15    5547.03 r
+  gemm/core/add_58_G6/U_66/CO (FADDX2_RVT)         1.81    5548.84 r
+  gemm/core/add_58_G6/U_68/CO (FADDX2_HVT)         4.01    5552.85 r
+  gemm/core/add_58_G6/U_71/CO (FADDX2_HVT)         4.14    5556.99 r
+  gemm/core/add_58_G6/U_73/CO (FADDX2_RVT)         1.10    5558.09 r
+  gemm/core/add_58_G6/U_76/CO (FADDX2_HVT)         3.88    5561.97 r
+  gemm/core/add_58_G6/U_78/CO (FADDX2_HVT)         3.90    5565.87 r
+  gemm/core/add_58_G6/U_81/CO (FADDX2_RVT)         1.07    5566.94 r
+  gemm/core/add_58_G6/U_83/CO (FADDX2_HVT)         3.75    5570.68 r
+  gemm/core/add_58_G6/U_86/CO (FADDX2_HVT)         3.81    5574.49 r
+  gemm/core/add_58_G6/U_88/S (FADDX2_HVT)          6.71    5581.20 r
+  gemm/core/accumulator/bank[1].part[5].d.m/I2[30] (SRAM2RW128x32)
+                                                   0.00    5581.20 r
+  data arrival time                                        5581.20
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[1].part[5].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                              -1.24      8.51
+  data required time                                         8.51
+  ------------------------------------------------------------------------
+  data required time                                         8.51
+  data arrival time                                        -5581.20
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5572.69
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[0].part[5].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21173/Y (AO22X2_RVT)            1096.04   4588.44 f
+  gemm/core/ctmi_94919/Y (NAND2X0_RVT)           775.44    5363.88 r
+  gemm/core/add_58_G6/U_63/CO (FADDX2_HVT)       183.15    5547.03 r
+  gemm/core/add_58_G6/U_66/CO (FADDX2_RVT)         1.81    5548.84 r
+  gemm/core/add_58_G6/U_68/CO (FADDX2_HVT)         4.01    5552.85 r
+  gemm/core/add_58_G6/U_71/CO (FADDX2_HVT)         4.14    5556.99 r
+  gemm/core/add_58_G6/U_73/CO (FADDX2_RVT)         1.10    5558.09 r
+  gemm/core/add_58_G6/U_76/CO (FADDX2_HVT)         3.88    5561.97 r
+  gemm/core/add_58_G6/U_78/CO (FADDX2_HVT)         3.90    5565.87 r
+  gemm/core/add_58_G6/U_81/CO (FADDX2_RVT)         1.07    5566.94 r
+  gemm/core/add_58_G6/U_83/CO (FADDX2_HVT)         3.75    5570.68 r
+  gemm/core/add_58_G6/U_86/CO (FADDX2_HVT)         3.81    5574.49 r
+  gemm/core/add_58_G6/U_88/S (FADDX2_HVT)          6.71    5581.20 r
+  gemm/core/accumulator/bank[0].part[5].d.m/I2[30] (SRAM2RW128x32)
+                                                   0.00    5581.20 r
+  data arrival time                                        5581.20
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[0].part[5].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                              -1.24      8.51
+  data required time                                         8.51
+  ------------------------------------------------------------------------
+  data required time                                         8.51
+  data arrival time                                        -5581.20
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5572.69
+
+
+
+  Startpoint: gemm/core/accumulator/rsel_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm/core/accumulator/bank[1].part[5].d.m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ss125
+  Scenario: func_ss125
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gemm/core/accumulator/rsel_reg[0]/CLK (SDFFSSRX2_LVT)
+                                                   0.00      0.00 r
+  gemm/core/accumulator/rsel_reg[0]/QN (SDFFSSRX2_LVT)
+                                                 3492.40   3492.40 f
+  gemm/core/ctmi_21173/Y (AO22X2_RVT)            1096.04   4588.44 f
+  gemm/core/ctmi_94919/Y (NAND2X0_RVT)           775.44    5363.88 r
+  gemm/core/add_58_G6/U_63/CO (FADDX2_HVT)       183.15    5547.03 r
+  gemm/core/add_58_G6/U_66/CO (FADDX2_RVT)         1.81    5548.84 r
+  gemm/core/add_58_G6/U_68/CO (FADDX2_HVT)         4.01    5552.85 r
+  gemm/core/add_58_G6/U_71/CO (FADDX2_HVT)         4.14    5556.99 r
+  gemm/core/add_58_G6/U_73/CO (FADDX2_RVT)         1.10    5558.09 r
+  gemm/core/add_58_G6/U_76/CO (FADDX2_HVT)         3.88    5561.97 r
+  gemm/core/add_58_G6/U_78/CO (FADDX2_HVT)         3.90    5565.87 r
+  gemm/core/add_58_G6/U_81/CO (FADDX2_RVT)         1.07    5566.94 r
+  gemm/core/add_58_G6/U_83/CO (FADDX2_HVT)         3.75    5570.68 r
+  gemm/core/add_58_G6/U_86/S (FADDX2_HVT)          6.33    5577.01 r
+  gemm/core/accumulator/bank[1].part[5].d.m/I2[29] (SRAM2RW128x32)
+                                                   0.00    5577.01 r
+  data arrival time                                        5577.01
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  gemm/core/accumulator/bank[1].part[5].d.m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.00 r
+  clock uncertainty                               -0.25      9.75
+  library setup time                              -1.33      8.42
+  data required time                                         8.42
+  ------------------------------------------------------------------------
+  data required time                                         8.42
+  data arrival time                                        -5577.01
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                         -5568.59
+
+
+1

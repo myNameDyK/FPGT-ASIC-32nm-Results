@@ -1,0 +1,2 @@
+PASS
+setup=0.111575 hold=-8.2e-05 | setup_ss125=1.78562 setup_ssm40=0.111575 hold_ffm40=-8.2e-05 hold_ff125=0.00023 DRC=0 antenna=0 DRV=0 LVS=0 PG_floating=0 die=4.656 mm2

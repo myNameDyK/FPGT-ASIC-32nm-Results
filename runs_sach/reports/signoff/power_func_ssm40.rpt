@@ -1,0 +1,9 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : gemm_io
+Version: W-2024.09
+Date   : Wed Dec 23 12:47:15 2026
+****************************************
+Warning: Power analysis is disabled for scenario 'func_ssm40' as leakage/swcap/internal mode power app options can be off and/or leakage_power/dynamic_power scenario flags are set to false. (POW-009)
+0

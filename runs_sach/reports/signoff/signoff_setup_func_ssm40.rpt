@@ -1,0 +1,1728 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 20
+        -report_by design
+Design : gemm_io
+Version: W-2024.09
+Date   : Wed Dec 23 12:44:51 2026
+****************************************
+Information: Timer using 'SI, Timing Window Analysis, CRPR'. (TIM-050)
+
+  Startpoint: gemm_core_accumulator_rsel_reg_0_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_12__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.62      0.62
+
+  gemm_core_accumulator_rsel_reg_0_/CLK (SDFFSSRX2_HVT)
+                                                   0.00      0.62 r
+  gemm_core_accumulator_rsel_reg_0_/QN (SDFFSSRX2_HVT)
+                                                   0.27      0.89 r
+  HFSINV_15098_15955/Y (INVX4_HVT)                 0.13      1.02 f
+  copt_gre_mt_inst_119044/Y (NBUFFX4_HVT)          0.18      1.20 f
+  copt_gre_mt_inst_119043/Y (NBUFFX2_HVT)          0.16      1.36 f
+  copt_gre_mt_inst_119042/Y (NBUFFX2_HVT)          0.18      1.55 f
+  copt_gre_mt_inst_119041/Y (NBUFFX4_HVT)          0.15      1.70 f
+  HFSINV_12988_15954/Y (INVX4_HVT)                 0.10      1.79 r
+  copt_gre_mt_inst_127108/Y (NBUFFX4_HVT)          0.16      1.95 r
+  copt_gre_mt_inst_127106/Y (NBUFFX8_HVT)          0.18      2.13 r
+  copt_gre_mt_inst_127981/Y (NBUFFX8_HVT)          0.18      2.31 r
+  copt_gre_mt_inst_127979/Y (NBUFFX8_HVT)          0.18      2.49 r
+  copt_gre_mt_inst_119125/Y (NBUFFX4_HVT)          0.17      2.66 r
+  gemm_core_ctmi_21783/Y (AO22X1_HVT)              0.24      2.90 r
+  HFSBUF_32_7216/Y (NBUFFX16_HVT)                  0.19      3.09 r
+  gemm_core_ctmi_21782/Y (AND2X1_RVT)              0.10      3.18 r
+  gemm_core_add_58_G13_U_13/C1 (HADDX1_HVT)        0.13      3.32 r
+  gemm_core_add_58_G13_U_16/CO (FADDX2_HVT)        0.21      3.53 r
+  gemm_core_add_58_G13_U_18/CO (FADDX1_RVT)        0.13      3.66 r
+  gemm_core_add_58_G13_U_21/CO (FADDX1_HVT)        0.20      3.86 r
+  gemm_core_add_58_G13_U_23/CO (FADDX1_HVT)        0.21      4.07 r
+  gemm_core_add_58_G13_U_26/CO (FADDX1_HVT)        0.21      4.28 r
+  gemm_core_add_58_G13_U_28/CO (FADDX1_RVT)        0.14      4.42 r
+  gemm_core_add_58_G13_U_31/CO (FADDX1_HVT)        0.21      4.63 r
+  gemm_core_add_58_G13_U_33/CO (FADDX1_RVT)        0.15      4.77 r
+  gemm_core_add_58_G13_U_36/CO (FADDX1_HVT)        0.20      4.97 r
+  gemm_core_add_58_G13_U_38/CO (FADDX2_HVT)        0.22      5.19 r
+  gemm_core_add_58_G13_U_41/CO (FADDX1_RVT)        0.14      5.33 r
+  gemm_core_add_58_G13_U_43/CO (FADDX1_RVT)        0.12      5.45 r
+  gemm_core_add_58_G13_U_46/CO (FADDX1_HVT)        0.19      5.65 r
+  gemm_core_add_58_G13_U_48/CO (FADDX1_RVT)        0.14      5.78 r
+  gemm_core_add_58_G13_U_51/CO (FADDX1_RVT)        0.12      5.90 r
+  gemm_core_add_58_G13_U_53/CO (FADDX1_HVT)        0.19      6.10 r
+  gemm_core_add_58_G13_U_56/CO (FADDX2_HVT)        0.23      6.33 r
+  gemm_core_add_58_G13_U_58/CO (FADDX1_RVT)        0.15      6.48 r
+  gemm_core_add_58_G13_U_61/CO (FADDX1_RVT)        0.14      6.62 r
+  gemm_core_add_58_G13_U_63/CO (FADDX1_RVT)        0.14      6.76 r
+  gemm_core_add_58_G13_U_66/CO (FADDX2_HVT)        0.23      6.99 r
+  gemm_core_add_58_G13_U_68/CO (FADDX2_HVT)        0.26      7.25 r
+  gemm_core_add_58_G13_U_71/CO (FADDX2_HVT)        0.25      7.50 r
+  gemm_core_add_58_G13_U_73/CO (FADDX1_HVT)        0.23      7.73 r
+  gemm_core_add_58_G13_U_76/CO (FADDX1_HVT)        0.22      7.95 r
+  gemm_core_add_58_G13_U_78/CO (FADDX2_HVT)        0.22      8.17 r
+  gemm_core_add_58_G13_U_81/CO (FADDX1_HVT)        0.23      8.40 r
+  gemm_core_add_58_G13_U_83/CO (FADDX1_HVT)        0.25      8.65 r
+  gemm_core_add_58_G13_U_86/CO (FADDX1_HVT)        0.26      8.91 r
+  gemm_core_add_58_G13_U_88/CO (FADDX1_HVT)        0.23      9.14 r
+  gemm_core_ctmi_95457/Y (XOR3X2_HVT)              0.38      9.52 r
+  copt_gre_mt_inst_125433/Y (NBUFFX8_HVT)          0.20      9.72 r
+  copt_gre_mt_inst_125430/Y (NBUFFX4_HVT)          0.19      9.91 r
+  copt_gre_mt_inst_125428/Y (NBUFFX2_HVT)          0.17     10.09 r
+  gemm_core_accumulator_bank_0__part_12__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.00     10.09 r
+  data arrival time                                         10.09
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.40     10.40
+  clock reconvergence pessimism                    0.01     10.41
+  gemm_core_accumulator_bank_0__part_12__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.41 r
+  clock uncertainty                               -0.25     10.16
+  library setup time                               0.04     10.20
+  data required time                                        10.20
+  ------------------------------------------------------------------------
+  data required time                                        10.20
+  data arrival time                                        -10.09
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.11
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_31__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146299/Y (NBUFFX2_RVT)              0.12      2.53 r
+  copt_gre_mt_inst_119066/Y (NBUFFX8_HVT)          0.15      2.69 r
+  copt_gre_mt_inst_119064/Y (NBUFFX8_HVT)          0.17      2.86 r
+  HFSBUF_7615_15872/Y (NBUFFX4_HVT)                0.16      3.02 r
+  gemm_core_ctmi_22902/Y (OA221X1_HVT)             0.20      3.22 r
+  gemm_core_add_58_G32_U_13/C1 (HADDX1_HVT)        0.17      3.39 r
+  gemm_core_add_58_G32_U_16/CO (FADDX1_HVT)        0.20      3.59 r
+  gemm_core_add_58_G32_U_18/CO (FADDX1_RVT)        0.13      3.73 r
+  gemm_core_add_58_G32_U_21/CO (FADDX2_HVT)        0.20      3.93 r
+  gemm_core_add_58_G32_U_23/CO (FADDX1_RVT)        0.13      4.06 r
+  gemm_core_add_58_G32_U_26/CO (FADDX1_HVT)        0.20      4.26 r
+  gemm_core_add_58_G32_U_28/CO (FADDX1_RVT)        0.15      4.41 r
+  gemm_core_add_58_G32_U_31/CO (FADDX2_HVT)        0.21      4.62 r
+  gemm_core_add_58_G32_U_33/CO (FADDX2_HVT)        0.22      4.84 r
+  gemm_core_add_58_G32_U_36/CO (FADDX1_RVT)        0.14      4.98 r
+  gemm_core_add_58_G32_U_38/CO (FADDX1_RVT)        0.12      5.10 r
+  gemm_core_add_58_G32_U_41/CO (FADDX1_RVT)        0.12      5.22 r
+  gemm_core_add_58_G32_U_43/CO (FADDX1_RVT)        0.13      5.34 r
+  gemm_core_add_58_G32_U_46/CO (FADDX2_HVT)        0.21      5.55 r
+  gemm_core_add_58_G32_U_48/CO (FADDX2_HVT)        0.23      5.78 r
+  gemm_core_add_58_G32_U_51/CO (FADDX1_HVT)        0.25      6.04 r
+  gemm_core_add_58_G32_U_53/CO (FADDX1_RVT)        0.15      6.18 r
+  gemm_core_add_58_G32_U_56/CO (FADDX1_HVT)        0.19      6.38 r
+  gemm_core_add_58_G32_U_58/CO (FADDX1_HVT)        0.22      6.59 r
+  gemm_core_add_58_G32_U_61/CO (FADDX2_HVT)        0.24      6.83 r
+  gemm_core_add_58_G32_U_63/CO (FADDX1_HVT)        0.27      7.11 r
+  gemm_core_add_58_G32_U_66/CO (FADDX1_RVT)        0.18      7.28 r
+  gemm_core_add_58_G32_U_68/CO (FADDX1_HVT)        0.20      7.48 r
+  gemm_core_add_58_G32_U_71/CO (FADDX1_HVT)        0.22      7.71 r
+  gemm_core_add_58_G32_U_73/CO (FADDX1_HVT)        0.22      7.92 r
+  gemm_core_add_58_G32_U_76/CO (FADDX1_HVT)        0.22      8.14 r
+  gemm_core_add_58_G32_U_78/CO (FADDX1_HVT)        0.22      8.36 r
+  gemm_core_add_58_G32_U_81/CO (FADDX1_HVT)        0.23      8.59 r
+  gemm_core_add_58_G32_U_83/CO (FADDX1_HVT)        0.24      8.83 r
+  gemm_core_add_58_G32_U_86/CO (FADDX1_HVT)        0.24      9.07 r
+  gemm_core_add_58_G32_U_88/CO (FADDX1_HVT)        0.22      9.29 r
+  gemm_core_add_58_G32_ctmi_24818/Y (XNOR3X2_HVT)
+                                                   0.43      9.71 r
+  HFSBUF_51_6711/Y (NBUFFX8_HVT)                   0.17      9.89 r
+  ZBUF_75_inst_32723/Y (NBUFFX4_HVT)               0.20     10.09 r
+  gemm_core_accumulator_bank_0__part_31__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.01     10.10 r
+  data arrival time                                         10.10
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.43     10.43
+  clock reconvergence pessimism                    0.01     10.44
+  gemm_core_accumulator_bank_0__part_31__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.44 r
+  clock uncertainty                               -0.25     10.19
+  library setup time                               0.03     10.21
+  data required time                                        10.21
+  ------------------------------------------------------------------------
+  data required time                                        10.21
+  data arrival time                                        -10.10
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.12
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_1__part_0__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149747/Y (NBUFFX8_HVT)              0.10      2.96 r
+  ropt_mt_inst_149746/Y (NBUFFX8_HVT)              0.10      3.07 r
+  HFSBUF_28979_15886/Y (NBUFFX8_HVT)               0.12      3.19 r
+  gemm_core_ctmi_20794/Y (AND2X1_RVT)              0.11      3.30 r
+  copt_gre_mt_inst_142463/Y (NBUFFX4_HVT)          0.13      3.44 r
+  gemm_core_add_58_U_13/C1 (HADDX1_RVT)            0.11      3.55 r
+  gemm_core_add_58_U_16/CO (FADDX1_RVT)            0.12      3.67 r
+  gemm_core_add_58_U_18/CO (FADDX1_HVT)            0.21      3.87 r
+  gemm_core_add_58_U_21/CO (FADDX1_RVT)            0.14      4.02 r
+  gemm_core_add_58_U_23/CO (FADDX1_HVT)            0.20      4.22 r
+  gemm_core_add_58_U_26/CO (FADDX1_RVT)            0.15      4.37 r
+  gemm_core_add_58_U_28/CO (FADDX1_RVT)            0.13      4.50 r
+  gemm_core_add_58_U_31/CO (FADDX1_RVT)            0.13      4.63 r
+  gemm_core_add_58_U_33/CO (FADDX1_HVT)            0.21      4.85 r
+  gemm_core_add_58_U_36/CO (FADDX1_RVT)            0.15      5.00 r
+  gemm_core_add_58_U_38/CO (FADDX1_RVT)            0.14      5.13 r
+  gemm_core_add_58_U_41/CO (FADDX2_HVT)            0.22      5.35 r
+  gemm_core_add_58_U_43/CO (FADDX1_RVT)            0.14      5.49 r
+  gemm_core_add_58_U_46/CO (FADDX1_RVT)            0.12      5.61 r
+  gemm_core_add_58_U_48/CO (FADDX1_RVT)            0.13      5.74 r
+  gemm_core_add_58_U_51/CO (FADDX1_HVT)            0.19      5.93 r
+  gemm_core_add_58_U_53/CO (FADDX1_RVT)            0.16      6.09 r
+  gemm_core_add_58_U_56/CO (FADDX1_HVT)            0.21      6.30 r
+  gemm_core_add_58_U_58/CO (FADDX1_HVT)            0.25      6.55 r
+  gemm_core_add_58_U_61/CO (FADDX1_HVT)            0.23      6.79 r
+  gemm_core_add_58_U_63/CO (FADDX1_HVT)            0.22      7.00 r
+  gemm_core_add_58_U_66/CO (FADDX1_HVT)            0.22      7.23 r
+  gemm_core_add_58_U_68/CO (FADDX1_HVT)            0.24      7.46 r
+  gemm_core_add_58_U_71/CO (FADDX1_HVT)            0.22      7.68 r
+  gemm_core_add_58_U_73/CO (FADDX1_HVT)            0.22      7.90 r
+  gemm_core_add_58_U_76/CO (FADDX1_HVT)            0.24      8.14 r
+  gemm_core_add_58_U_78/CO (FADDX1_HVT)            0.23      8.37 r
+  gemm_core_add_58_U_81/CO (FADDX1_HVT)            0.24      8.61 r
+  gemm_core_add_58_U_83/CO (FADDX1_HVT)            0.25      8.86 r
+  gemm_core_add_58_U_86/CO (FADDX1_HVT)            0.22      9.08 r
+  gemm_core_add_58_U_88/CO (FADDX1_HVT)            0.22      9.29 r
+  gemm_core_ctmi_95481_roptpi_44249/Y (XNOR3X1_HVT)
+                                                   0.54      9.83 r
+  ZBUF_28_inst_46373/Y (NBUFFX32_HVT)              0.22     10.05 r
+  ZINV_6_inst_32907/Y (INVX0_HVT)                  0.08     10.13 f
+  gemm_core_accumulator_bank_1__part_0__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.00     10.13 f
+  data arrival time                                         10.13
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.33     10.33
+  clock reconvergence pessimism                    0.01     10.34
+  gemm_core_accumulator_bank_1__part_0__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.34 r
+  clock uncertainty                               -0.25     10.09
+  library setup time                               0.16     10.25
+  data required time                                        10.25
+  ------------------------------------------------------------------------
+  data required time                                        10.25
+  data arrival time                                        -10.13
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.12
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_1__part_19__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149748/Y (NBUFFX4_HVT)              0.14      3.00 r
+  gemm_core_ctmi_22232/Y (AND2X1_HVT)              0.16      3.16 r
+  gemm_core_add_58_G20_U_13/C1 (HADDX1_HVT)        0.14      3.29 r
+  gemm_core_add_58_G20_U_16/CO (FADDX1_RVT)        0.13      3.43 r
+  gemm_core_add_58_G20_U_18/CO (FADDX2_HVT)        0.21      3.64 r
+  gemm_core_add_58_G20_U_21/CO (FADDX1_RVT)        0.14      3.78 r
+  gemm_core_add_58_G20_U_23/CO (FADDX1_RVT)        0.13      3.91 r
+  gemm_core_add_58_G20_U_26/CO (FADDX2_RVT)        0.17      4.08 r
+  gemm_core_add_58_G20_U_28/CO (FADDX1_RVT)        0.15      4.23 r
+  gemm_core_add_58_G20_U_31/CO (FADDX1_RVT)        0.13      4.36 r
+  gemm_core_add_58_G20_U_33/CO (FADDX1_RVT)        0.13      4.50 r
+  gemm_core_add_58_G20_U_36/CO (FADDX2_RVT)        0.17      4.67 r
+  gemm_core_add_58_G20_U_38/CO (FADDX2_HVT)        0.26      4.93 r
+  gemm_core_add_58_G20_U_41/CO (FADDX2_HVT)        0.24      5.17 r
+  gemm_core_add_58_G20_U_43/CO (FADDX1_RVT)        0.15      5.32 r
+  gemm_core_add_58_G20_U_46/CO (FADDX1_RVT)        0.13      5.45 r
+  gemm_core_add_58_G20_U_48/CO (FADDX1_HVT)        0.21      5.66 r
+  gemm_core_add_58_G20_U_51/CO (FADDX1_HVT)        0.23      5.89 r
+  gemm_core_add_58_G20_U_53/CO (FADDX1_HVT)        0.23      6.12 r
+  gemm_core_add_58_G20_U_56/CO (FADDX2_RVT)        0.14      6.26 r
+  gemm_core_add_58_G20_U_58/CO (FADDX1_HVT)        0.20      6.46 r
+  gemm_core_add_58_G20_U_61/CO (FADDX1_HVT)        0.25      6.71 r
+  HFSBUF_2_2880/Y (NBUFFX2_HVT)                    0.19      6.91 r
+  gemm_core_add_58_G20_U_63/CO (FADDX1_HVT)        0.29      7.19 r
+  gemm_core_add_58_G20_U_66/CO (FADDX1_HVT)        0.25      7.44 r
+  gemm_core_add_58_G20_U_68/CO (FADDX1_HVT)        0.23      7.67 r
+  gemm_core_add_58_G20_U_71/CO (FADDX1_HVT)        0.22      7.89 r
+  gemm_core_add_58_G20_U_73/CO (FADDX1_HVT)        0.23      8.12 r
+  gemm_core_add_58_G20_U_76/CO (FADDX1_HVT)        0.22      8.34 r
+  gemm_core_add_58_G20_U_78/CO (FADDX1_HVT)        0.22      8.56 r
+  gemm_core_add_58_G20_U_81/CO (FADDX1_HVT)        0.22      8.78 r
+  gemm_core_add_58_G20_U_83/CO (FADDX1_HVT)        0.22      9.00 r
+  gemm_core_add_58_G20_U_86/CO (FADDX1_HVT)        0.22      9.22 r
+  gemm_core_add_58_G20_U_88/CO (FADDX1_HVT)        0.21      9.43 r
+  gemm_core_ctmi_95443/Y (XOR3X2_HVT)              0.35      9.77 r
+  HFSBUF_8_7605/Y (NBUFFX32_HVT)                   0.14      9.92 r
+  gemm_core_accumulator_bank_1__part_19__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.02      9.94 r
+  data arrival time                                          9.94
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.31     10.31
+  clock reconvergence pessimism                    0.01     10.32
+  gemm_core_accumulator_bank_1__part_19__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.32 r
+  clock uncertainty                               -0.25     10.07
+  library setup time                               0.01     10.07
+  data required time                                        10.07
+  ------------------------------------------------------------------------
+  data required time                                        10.07
+  data arrival time                                         -9.94
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.13
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_0__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149747/Y (NBUFFX8_HVT)              0.10      2.96 r
+  ropt_mt_inst_149746/Y (NBUFFX8_HVT)              0.10      3.07 r
+  HFSBUF_28979_15886/Y (NBUFFX8_HVT)               0.12      3.19 r
+  gemm_core_ctmi_20794/Y (AND2X1_RVT)              0.11      3.30 r
+  copt_gre_mt_inst_142463/Y (NBUFFX4_HVT)          0.13      3.44 r
+  gemm_core_add_58_U_13/C1 (HADDX1_RVT)            0.11      3.55 r
+  gemm_core_add_58_U_16/CO (FADDX1_RVT)            0.12      3.67 r
+  gemm_core_add_58_U_18/CO (FADDX1_HVT)            0.21      3.87 r
+  gemm_core_add_58_U_21/CO (FADDX1_RVT)            0.14      4.02 r
+  gemm_core_add_58_U_23/CO (FADDX1_HVT)            0.20      4.22 r
+  gemm_core_add_58_U_26/CO (FADDX1_RVT)            0.15      4.37 r
+  gemm_core_add_58_U_28/CO (FADDX1_RVT)            0.13      4.50 r
+  gemm_core_add_58_U_31/CO (FADDX1_RVT)            0.13      4.63 r
+  gemm_core_add_58_U_33/CO (FADDX1_HVT)            0.21      4.85 r
+  gemm_core_add_58_U_36/CO (FADDX1_RVT)            0.15      5.00 r
+  gemm_core_add_58_U_38/CO (FADDX1_RVT)            0.14      5.13 r
+  gemm_core_add_58_U_41/CO (FADDX2_HVT)            0.22      5.35 r
+  gemm_core_add_58_U_43/CO (FADDX1_RVT)            0.14      5.49 r
+  gemm_core_add_58_U_46/CO (FADDX1_RVT)            0.12      5.61 r
+  gemm_core_add_58_U_48/CO (FADDX1_RVT)            0.13      5.74 r
+  gemm_core_add_58_U_51/CO (FADDX1_HVT)            0.19      5.93 r
+  gemm_core_add_58_U_53/CO (FADDX1_RVT)            0.16      6.09 r
+  gemm_core_add_58_U_56/CO (FADDX1_HVT)            0.21      6.30 r
+  gemm_core_add_58_U_58/CO (FADDX1_HVT)            0.25      6.55 r
+  gemm_core_add_58_U_61/CO (FADDX1_HVT)            0.23      6.79 r
+  gemm_core_add_58_U_63/CO (FADDX1_HVT)            0.22      7.00 r
+  gemm_core_add_58_U_66/CO (FADDX1_HVT)            0.22      7.23 r
+  gemm_core_add_58_U_68/CO (FADDX1_HVT)            0.24      7.46 r
+  gemm_core_add_58_U_71/CO (FADDX1_HVT)            0.22      7.68 r
+  gemm_core_add_58_U_73/CO (FADDX1_HVT)            0.22      7.90 r
+  gemm_core_add_58_U_76/CO (FADDX1_HVT)            0.24      8.14 r
+  gemm_core_add_58_U_78/CO (FADDX1_HVT)            0.23      8.37 r
+  gemm_core_add_58_U_81/CO (FADDX1_HVT)            0.24      8.61 r
+  gemm_core_add_58_U_83/CO (FADDX1_HVT)            0.25      8.86 r
+  gemm_core_add_58_U_86/CO (FADDX1_HVT)            0.22      9.08 r
+  gemm_core_add_58_U_88/CO (FADDX1_HVT)            0.22      9.29 r
+  gemm_core_ctmi_95481_roptpi_44249/Y (XNOR3X1_HVT)
+                                                   0.54      9.83 r
+  ZBUF_28_inst_46373/Y (NBUFFX32_HVT)              0.22     10.05 r
+  ZINV_34_inst_32906/Y (INVX8_HVT)                 0.10     10.15 f
+  gemm_core_accumulator_bank_0__part_0__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.03     10.18 f
+  data arrival time                                         10.18
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.43     10.43
+  clock reconvergence pessimism                    0.01     10.44
+  gemm_core_accumulator_bank_0__part_0__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.44 r
+  clock uncertainty                               -0.25     10.19
+  library setup time                               0.13     10.32
+  data required time                                        10.32
+  ------------------------------------------------------------------------
+  data required time                                        10.32
+  data arrival time                                        -10.18
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.14
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_15__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149747/Y (NBUFFX8_HVT)              0.10      2.96 r
+  ropt_mt_inst_149746/Y (NBUFFX8_HVT)              0.10      3.07 r
+  ropt_mt_inst_149745/Y (NBUFFX2_HVT)              0.14      3.21 r
+  HFSBUF_27324_15884/Y (NBUFFX8_HVT)               0.17      3.38 r
+  gemm_core_ctmi_21978/Y (AND2X1_RVT)              0.12      3.50 r
+  gemm_core_add_58_G16_U_13/C1 (HADDX1_RVT)        0.10      3.60 r
+  gemm_core_add_58_G16_U_16/CO (FADDX1_RVT)        0.12      3.72 r
+  gemm_core_add_58_G16_U_18/CO (FADDX1_RVT)        0.13      3.84 r
+  gemm_core_add_58_G16_U_21/CO (FADDX1_RVT)        0.13      3.98 r
+  gemm_core_add_58_G16_U_23/CO (FADDX1_RVT)        0.13      4.11 r
+  gemm_core_add_58_G16_U_26/CO (FADDX1_RVT)        0.13      4.23 r
+  gemm_core_add_58_G16_U_28/CO (FADDX1_RVT)        0.14      4.37 r
+  gemm_core_add_58_G16_U_31/CO (FADDX1_RVT)        0.13      4.49 r
+  gemm_core_add_58_G16_U_33/CO (FADDX1_RVT)        0.13      4.62 r
+  gemm_core_add_58_G16_U_36/CO (FADDX1_RVT)        0.14      4.76 r
+  gemm_core_add_58_G16_U_38/CO (FADDX1_RVT)        0.14      4.90 r
+  gemm_core_add_58_G16_U_41/CO (FADDX1_RVT)        0.13      5.03 r
+  gemm_core_add_58_G16_U_43/CO (FADDX1_RVT)        0.12      5.15 r
+  gemm_core_add_58_G16_U_46/CO (FADDX1_RVT)        0.13      5.28 r
+  gemm_core_add_58_G16_U_48/CO (FADDX1_RVT)        0.13      5.41 r
+  gemm_core_add_58_G16_U_51/CO (FADDX1_RVT)        0.15      5.56 r
+  gemm_core_add_58_G16_U_53/CO (FADDX1_RVT)        0.14      5.70 r
+  gemm_core_add_58_G16_U_56/CO (FADDX1_RVT)        0.12      5.82 r
+  gemm_core_add_58_G16_U_58/CO (FADDX1_RVT)        0.12      5.95 r
+  gemm_core_add_58_G16_U_61/CO (FADDX1_RVT)        0.12      6.07 r
+  gemm_core_add_58_G16_U_63/CO (FADDX1_RVT)        0.13      6.20 r
+  gemm_core_add_58_G16_U_66/CO (FADDX1_HVT)        0.21      6.41 r
+  gemm_core_add_58_G16_U_68/CO (FADDX1_HVT)        0.23      6.63 r
+  gemm_core_add_58_G16_U_71/CO (FADDX1_HVT)        0.23      6.87 r
+  gemm_core_add_58_G16_U_73/CO (FADDX1_HVT)        0.23      7.10 r
+  gemm_core_add_58_G16_U_76/CO (FADDX1_HVT)        0.22      7.31 r
+  gemm_core_add_58_G16_U_78/CO (FADDX1_HVT)        0.23      7.54 r
+  gemm_core_add_58_G16_U_81/CO (FADDX1_HVT)        0.25      7.79 r
+  gemm_core_add_58_G16_U_83/CO (FADDX1_HVT)        0.23      8.02 r
+  gemm_core_add_58_G16_U_86/CO (FADDX1_HVT)        0.22      8.24 r
+  gemm_core_add_58_G16_U_88/CO (FADDX1_HVT)        0.22      8.47 r
+  gemm_core_ctmi_95451/Y (XOR3X2_HVT)              0.32      8.79 r
+  HFSBUF_8_7610/Y (NBUFFX4_HVT)                    0.15      8.94 r
+  copt_gre_mt_inst_124107/Y (NBUFFX4_HVT)          0.17      9.12 r
+  copt_gre_mt_inst_124105/Y (NBUFFX16_HVT)         0.17      9.28 r
+  ZBUF_13_inst_33464/Y (NBUFFX4_HVT)               0.19      9.48 r
+  copt_gre_mt_inst_127896/Y (NBUFFX4_HVT)          0.18      9.65 r
+  copt_gre_mt_inst_127894/Y (NBUFFX2_HVT)          0.17      9.82 r
+  copt_gre_mt_inst_127893/Y (NBUFFX4_HVT)          0.16      9.98 r
+  gemm_core_accumulator_bank_0__part_15__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.01      9.99 r
+  data arrival time                                          9.99
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.33     10.33
+  clock reconvergence pessimism                    0.01     10.34
+  gemm_core_accumulator_bank_0__part_15__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.34 r
+  clock uncertainty                               -0.25     10.09
+  library setup time                               0.04     10.13
+  data required time                                        10.13
+  ------------------------------------------------------------------------
+  data required time                                        10.13
+  data arrival time                                         -9.99
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.14
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_6__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149747/Y (NBUFFX8_HVT)              0.10      2.96 r
+  ropt_mt_inst_149746/Y (NBUFFX8_HVT)              0.10      3.07 r
+  ropt_mt_inst_149745/Y (NBUFFX2_HVT)              0.14      3.21 r
+  HFSBUF_26781_15883/Y (NBUFFX8_HVT)               0.14      3.35 r
+  ZBUF_1197_inst_31293/Y (NBUFFX8_HVT)             0.13      3.48 r
+  gemm_core_ctmi_21197/Y (AND2X1_RVT)              0.13      3.61 r
+  gemm_core_add_58_G7_U_13/C1 (HADDX1_HVT)         0.17      3.78 r
+  gemm_core_add_58_G7_U_16/CO (FADDX1_RVT)         0.14      3.92 r
+  gemm_core_add_58_G7_U_18/CO (FADDX1_RVT)         0.13      4.05 r
+  gemm_core_add_58_G7_U_21/CO (FADDX1_RVT)         0.12      4.17 r
+  gemm_core_add_58_G7_U_23/CO (FADDX1_RVT)         0.12      4.29 r
+  gemm_core_add_58_G7_U_26/CO (FADDX1_RVT)         0.13      4.43 r
+  gemm_core_add_58_G7_U_28/CO (FADDX1_RVT)         0.13      4.56 r
+  gemm_core_add_58_G7_U_31/CO (FADDX1_RVT)         0.13      4.69 r
+  gemm_core_add_58_G7_U_33/CO (FADDX1_RVT)         0.13      4.82 r
+  gemm_core_add_58_G7_U_36/CO (FADDX1_HVT)         0.21      5.03 r
+  gemm_core_add_58_G7_U_38/CO (FADDX1_HVT)         0.24      5.27 r
+  gemm_core_add_58_G7_U_41/CO (FADDX1_HVT)         0.22      5.49 r
+  gemm_core_add_58_G7_U_43/CO (FADDX1_RVT)         0.14      5.62 r
+  gemm_core_add_58_G7_U_46/CO (FADDX1_RVT)         0.13      5.75 r
+  gemm_core_add_58_G7_U_48/CO (FADDX1_RVT)         0.12      5.87 r
+  gemm_core_add_58_G7_U_51/CO (FADDX1_RVT)         0.12      5.99 r
+  gemm_core_add_58_G7_U_53/CO (FADDX1_HVT)         0.20      6.19 r
+  gemm_core_add_58_G7_U_56/CO (FADDX1_HVT)         0.22      6.41 r
+  gemm_core_add_58_G7_U_58/CO (FADDX1_HVT)         0.22      6.63 r
+  gemm_core_add_58_G7_U_61/CO (FADDX1_HVT)         0.22      6.85 r
+  gemm_core_add_58_G7_U_63/CO (FADDX1_HVT)         0.22      7.07 r
+  gemm_core_add_58_G7_U_66/CO (FADDX1_HVT)         0.22      7.30 r
+  gemm_core_add_58_G7_U_68/CO (FADDX1_RVT)         0.14      7.44 r
+  gemm_core_add_58_G7_U_71/CO (FADDX2_HVT)         0.21      7.65 r
+  gemm_core_add_58_G7_U_73/CO (FADDX1_HVT)         0.22      7.86 r
+  gemm_core_add_58_G7_U_76/CO (FADDX1_HVT)         0.22      8.08 r
+  gemm_core_add_58_G7_U_78/CO (FADDX1_HVT)         0.21      8.29 r
+  gemm_core_add_58_G7_U_81/CO (FADDX1_HVT)         0.22      8.52 r
+  gemm_core_add_58_G7_U_83/CO (FADDX1_HVT)         0.23      8.75 r
+  gemm_core_add_58_G7_U_86/CO (FADDX1_HVT)         0.23      8.98 r
+  gemm_core_add_58_G7_U_88/S (FADDX1_HVT)          0.33      9.32 f
+  copt_gre_mt_inst_124584/Y (NBUFFX4_HVT)          0.17      9.48 f
+  copt_gre_mt_inst_124582/Y (NBUFFX8_HVT)          0.18      9.66 f
+  copt_gre_mt_inst_124580/Y (NBUFFX4_HVT)          0.20      9.86 f
+  copt_gre_mt_inst_124578/Y (NBUFFX8_HVT)          0.19     10.05 f
+  gemm_core_accumulator_bank_0__part_6__d_m/I2[30] (SRAM2RW128x32)
+                                                   0.02     10.07 f
+  data arrival time                                         10.07
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.34     10.34
+  clock reconvergence pessimism                    0.01     10.35
+  gemm_core_accumulator_bank_0__part_6__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.35 r
+  clock uncertainty                               -0.25     10.10
+  library setup time                               0.13     10.23
+  data required time                                        10.23
+  ------------------------------------------------------------------------
+  data required time                                        10.23
+  data arrival time                                        -10.07
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.16
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_14__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149747/Y (NBUFFX8_HVT)              0.10      2.96 r
+  ropt_mt_inst_149746/Y (NBUFFX8_HVT)              0.10      3.07 r
+  ropt_mt_inst_149745/Y (NBUFFX2_HVT)              0.14      3.21 r
+  HFSBUF_26781_15883/Y (NBUFFX8_HVT)               0.14      3.35 r
+  gemm_core_ctmi_21914/Y (AND2X1_RVT)              0.09      3.44 r
+  gemm_core_add_58_G15_U_13/C1 (HADDX1_RVT)        0.09      3.54 r
+  gemm_core_add_58_G15_U_16/CO (FADDX1_RVT)        0.12      3.66 r
+  gemm_core_add_58_G15_U_18/CO (FADDX1_RVT)        0.12      3.78 r
+  gemm_core_add_58_G15_U_21/CO (FADDX1_RVT)        0.13      3.91 r
+  gemm_core_add_58_G15_U_23/CO (FADDX1_RVT)        0.14      4.05 r
+  gemm_core_add_58_G15_U_26/CO (FADDX2_HVT)        0.21      4.26 r
+  gemm_core_add_58_G15_U_28/CO (FADDX1_RVT)        0.15      4.41 r
+  gemm_core_add_58_G15_U_31/CO (FADDX1_RVT)        0.14      4.55 r
+  gemm_core_add_58_G15_U_33/CO (FADDX1_RVT)        0.13      4.68 r
+  gemm_core_add_58_G15_U_36/CO (FADDX1_RVT)        0.12      4.80 r
+  gemm_core_add_58_G15_U_38/CO (FADDX1_RVT)        0.12      4.93 r
+  gemm_core_add_58_G15_U_41/CO (FADDX1_RVT)        0.13      5.05 r
+  gemm_core_add_58_G15_U_43/CO (FADDX1_RVT)        0.12      5.18 r
+  gemm_core_add_58_G15_U_46/CO (FADDX1_RVT)        0.12      5.30 r
+  gemm_core_add_58_G15_U_48/CO (FADDX1_HVT)        0.20      5.50 r
+  gemm_core_add_58_G15_U_51/CO (FADDX1_HVT)        0.22      5.72 r
+  gemm_core_add_58_G15_U_53/CO (FADDX1_HVT)        0.21      5.94 r
+  gemm_core_add_58_G15_U_56/CO (FADDX1_HVT)        0.21      6.15 r
+  gemm_core_add_58_G15_U_58/CO (FADDX1_HVT)        0.23      6.38 r
+  gemm_core_add_58_G15_U_61/CO (FADDX1_HVT)        0.23      6.61 r
+  gemm_core_add_58_G15_U_63/CO (FADDX1_HVT)        0.23      6.84 r
+  gemm_core_add_58_G15_U_66/CO (FADDX1_HVT)        0.22      7.06 r
+  gemm_core_add_58_G15_U_68/CO (FADDX1_HVT)        0.22      7.28 r
+  gemm_core_add_58_G15_U_71/CO (FADDX1_HVT)        0.22      7.51 r
+  gemm_core_add_58_G15_U_73/CO (FADDX1_HVT)        0.21      7.72 r
+  gemm_core_add_58_G15_U_76/CO (FADDX1_HVT)        0.22      7.93 r
+  gemm_core_add_58_G15_U_78/CO (FADDX1_HVT)        0.22      8.15 r
+  gemm_core_add_58_G15_U_81/CO (FADDX1_HVT)        0.22      8.37 r
+  gemm_core_add_58_G15_U_83/CO (FADDX1_HVT)        0.22      8.59 r
+  gemm_core_add_58_G15_U_86/CO (FADDX1_HVT)        0.22      8.81 r
+  gemm_core_add_58_G15_U_88/CO (FADDX1_HVT)        0.21      9.02 r
+  gemm_core_ctmi_95453/Y (XOR3X2_HVT)              0.33      9.35 r
+  HFSBUF_8_7611/Y (NBUFFX8_HVT)                    0.16      9.52 r
+  copt_gre_mt_inst_125321/Y (NBUFFX4_HVT)          0.19      9.71 r
+  copt_gre_mt_inst_125319/Y (NBUFFX4_HVT)          0.17      9.88 r
+  copt_gre_mt_inst_125317/Y (NBUFFX4_HVT)          0.16     10.04 r
+  gemm_core_accumulator_bank_0__part_14__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.02     10.07 r
+  data arrival time                                         10.07
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.43     10.43
+  clock reconvergence pessimism                    0.01     10.44
+  gemm_core_accumulator_bank_0__part_14__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.44 r
+  clock uncertainty                               -0.25     10.19
+  library setup time                               0.04     10.23
+  data required time                                        10.23
+  ------------------------------------------------------------------------
+  data required time                                        10.23
+  data arrival time                                        -10.07
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.17
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_5__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149748/Y (NBUFFX4_HVT)              0.14      3.00 r
+  HFSBUF_34616_15891/Y (NBUFFX4_HVT)               0.19      3.18 r
+  gemm_core_ctmi_21132/Y (AND2X1_RVT)              0.12      3.31 r
+  gemm_core_add_58_G6_U_13/C1 (HADDX1_HVT)         0.14      3.45 r
+  gemm_core_add_58_G6_U_16/CO (FADDX1_RVT)         0.13      3.58 r
+  gemm_core_add_58_G6_U_18/CO (FADDX1_RVT)         0.13      3.70 r
+  gemm_core_add_58_G6_U_21/CO (FADDX1_RVT)         0.13      3.83 r
+  gemm_core_add_58_G6_U_23/CO (FADDX1_RVT)         0.13      3.97 r
+  gemm_core_add_58_G6_U_26/CO (FADDX1_RVT)         0.13      4.09 r
+  gemm_core_add_58_G6_U_28/CO (FADDX1_RVT)         0.13      4.22 r
+  gemm_core_add_58_G6_U_31/CO (FADDX1_RVT)         0.14      4.35 r
+  gemm_core_add_58_G6_U_33/CO (FADDX1_RVT)         0.13      4.48 r
+  gemm_core_add_58_G6_U_36/CO (FADDX1_RVT)         0.12      4.60 r
+  gemm_core_add_58_G6_U_38/CO (FADDX1_RVT)         0.13      4.73 r
+  gemm_core_add_58_G6_U_41/CO (FADDX1_HVT)         0.21      4.95 r
+  gemm_core_add_58_G6_U_43/CO (FADDX1_HVT)         0.23      5.18 r
+  gemm_core_add_58_G6_U_46/CO (FADDX1_HVT)         0.23      5.40 r
+  gemm_core_add_58_G6_U_48/CO (FADDX1_HVT)         0.24      5.64 r
+  gemm_core_add_58_G6_U_51/CO (FADDX1_HVT)         0.24      5.88 r
+  gemm_core_add_58_G6_U_53/CO (FADDX1_HVT)         0.23      6.11 r
+  gemm_core_add_58_G6_U_56/CO (FADDX1_HVT)         0.21      6.32 r
+  gemm_core_add_58_G6_U_58/CO (FADDX1_HVT)         0.23      6.55 r
+  gemm_core_add_58_G6_U_61/CO (FADDX1_HVT)         0.22      6.77 r
+  gemm_core_add_58_G6_U_63/CO (FADDX1_HVT)         0.22      6.99 r
+  gemm_core_add_58_G6_U_66/CO (FADDX1_HVT)         0.24      7.23 r
+  gemm_core_add_58_G6_U_68/CO (FADDX1_HVT)         0.26      7.49 r
+  gemm_core_add_58_G6_U_71/CO (FADDX1_HVT)         0.22      7.72 r
+  gemm_core_add_58_G6_U_73/CO (FADDX1_HVT)         0.22      7.93 r
+  gemm_core_add_58_G6_U_76/CO (FADDX1_HVT)         0.23      8.16 r
+  gemm_core_add_58_G6_U_78/CO (FADDX1_HVT)         0.24      8.40 r
+  gemm_core_add_58_G6_U_81/CO (FADDX1_HVT)         0.22      8.62 r
+  gemm_core_add_58_G6_U_83/CO (FADDX1_HVT)         0.22      8.84 r
+  gemm_core_add_58_G6_U_86/CO (FADDX1_HVT)         0.23      9.07 r
+  gemm_core_add_58_G6_U_88/CO (FADDX1_HVT)         0.22      9.29 r
+  gemm_core_ctmi_95471/Y (XOR3X2_HVT)              0.36      9.66 r
+  HFSBUF_28_7620/Y (NBUFFX8_HVT)                   0.18      9.84 r
+  gemm_core_accumulator_bank_0__part_5__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.01      9.85 r
+  data arrival time                                          9.85
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.22     10.22
+  clock reconvergence pessimism                    0.01     10.23
+  gemm_core_accumulator_bank_0__part_5__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.23 r
+  clock uncertainty                               -0.25      9.98
+  library setup time                               0.04     10.02
+  data required time                                        10.02
+  ------------------------------------------------------------------------
+  data required time                                        10.02
+  data arrival time                                         -9.85
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.17
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_1__part_5__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149748/Y (NBUFFX4_HVT)              0.14      3.00 r
+  HFSBUF_34616_15891/Y (NBUFFX4_HVT)               0.19      3.18 r
+  gemm_core_ctmi_21132/Y (AND2X1_RVT)              0.12      3.31 r
+  gemm_core_add_58_G6_U_13/C1 (HADDX1_HVT)         0.14      3.45 r
+  gemm_core_add_58_G6_U_16/CO (FADDX1_RVT)         0.13      3.58 r
+  gemm_core_add_58_G6_U_18/CO (FADDX1_RVT)         0.13      3.70 r
+  gemm_core_add_58_G6_U_21/CO (FADDX1_RVT)         0.13      3.83 r
+  gemm_core_add_58_G6_U_23/CO (FADDX1_RVT)         0.13      3.97 r
+  gemm_core_add_58_G6_U_26/CO (FADDX1_RVT)         0.13      4.09 r
+  gemm_core_add_58_G6_U_28/CO (FADDX1_RVT)         0.13      4.22 r
+  gemm_core_add_58_G6_U_31/CO (FADDX1_RVT)         0.14      4.35 r
+  gemm_core_add_58_G6_U_33/CO (FADDX1_RVT)         0.13      4.48 r
+  gemm_core_add_58_G6_U_36/CO (FADDX1_RVT)         0.12      4.60 r
+  gemm_core_add_58_G6_U_38/CO (FADDX1_RVT)         0.13      4.73 r
+  gemm_core_add_58_G6_U_41/CO (FADDX1_HVT)         0.21      4.95 r
+  gemm_core_add_58_G6_U_43/CO (FADDX1_HVT)         0.23      5.18 r
+  gemm_core_add_58_G6_U_46/CO (FADDX1_HVT)         0.23      5.40 r
+  gemm_core_add_58_G6_U_48/CO (FADDX1_HVT)         0.24      5.64 r
+  gemm_core_add_58_G6_U_51/CO (FADDX1_HVT)         0.24      5.88 r
+  gemm_core_add_58_G6_U_53/CO (FADDX1_HVT)         0.23      6.11 r
+  gemm_core_add_58_G6_U_56/CO (FADDX1_HVT)         0.21      6.32 r
+  gemm_core_add_58_G6_U_58/CO (FADDX1_HVT)         0.23      6.55 r
+  gemm_core_add_58_G6_U_61/CO (FADDX1_HVT)         0.22      6.77 r
+  gemm_core_add_58_G6_U_63/CO (FADDX1_HVT)         0.22      6.99 r
+  gemm_core_add_58_G6_U_66/CO (FADDX1_HVT)         0.24      7.23 r
+  gemm_core_add_58_G6_U_68/CO (FADDX1_HVT)         0.26      7.49 r
+  gemm_core_add_58_G6_U_71/CO (FADDX1_HVT)         0.22      7.72 r
+  gemm_core_add_58_G6_U_73/CO (FADDX1_HVT)         0.22      7.93 r
+  gemm_core_add_58_G6_U_76/CO (FADDX1_HVT)         0.23      8.16 r
+  gemm_core_add_58_G6_U_78/CO (FADDX1_HVT)         0.24      8.40 r
+  gemm_core_add_58_G6_U_81/CO (FADDX1_HVT)         0.22      8.62 r
+  gemm_core_add_58_G6_U_83/CO (FADDX1_HVT)         0.22      8.84 r
+  gemm_core_add_58_G6_U_86/CO (FADDX1_HVT)         0.23      9.07 r
+  gemm_core_add_58_G6_U_88/CO (FADDX1_HVT)         0.22      9.29 r
+  gemm_core_ctmi_95471/Y (XOR3X2_HVT)              0.36      9.66 r
+  HFSBUF_28_7620/Y (NBUFFX8_HVT)                   0.18      9.84 r
+  gemm_core_accumulator_bank_1__part_5__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.01      9.85 r
+  data arrival time                                          9.85
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.22     10.22
+  clock reconvergence pessimism                    0.01     10.23
+  gemm_core_accumulator_bank_1__part_5__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.23 r
+  clock uncertainty                               -0.25      9.98
+  library setup time                               0.04     10.02
+  data required time                                        10.02
+  ------------------------------------------------------------------------
+  data required time                                        10.02
+  data arrival time                                         -9.85
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.17
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_17__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149747/Y (NBUFFX8_HVT)              0.10      2.96 r
+  ropt_mt_inst_149746/Y (NBUFFX8_HVT)              0.10      3.07 r
+  HFSBUF_25944_15889/Y (NBUFFX4_HVT)               0.13      3.19 r
+  gemm_core_ctmi_22104/Y (AND2X1_HVT)              0.15      3.34 r
+  gemm_core_add_58_G18_U_13/C1 (HADDX2_HVT)        0.15      3.49 r
+  gemm_core_add_58_G18_U_16/CO (FADDX2_HVT)        0.22      3.70 r
+  gemm_core_add_58_G18_U_18/CO (FADDX1_HVT)        0.22      3.93 r
+  gemm_core_add_58_G18_U_21/CO (FADDX1_RVT)        0.14      4.07 r
+  gemm_core_add_58_G18_U_23/CO (FADDX1_RVT)        0.13      4.20 r
+  gemm_core_add_58_G18_U_26/CO (FADDX1_RVT)        0.13      4.33 r
+  gemm_core_add_58_G18_U_28/CO (FADDX1_RVT)        0.12      4.45 r
+  gemm_core_add_58_G18_U_31/CO (FADDX1_RVT)        0.13      4.58 r
+  gemm_core_add_58_G18_U_33/CO (FADDX1_RVT)        0.15      4.73 r
+  gemm_core_add_58_G18_U_36/CO (FADDX1_RVT)        0.14      4.87 r
+  gemm_core_add_58_G18_U_38/CO (FADDX1_RVT)        0.13      5.00 r
+  gemm_core_add_58_G18_U_41/CO (FADDX2_HVT)        0.21      5.21 r
+  gemm_core_add_58_G18_U_43/CO (FADDX1_HVT)        0.26      5.47 r
+  gemm_core_add_58_G18_U_46/CO (FADDX1_RVT)        0.16      5.63 r
+  gemm_core_add_58_G18_U_48/CO (FADDX1_RVT)        0.13      5.76 r
+  gemm_core_add_58_G18_U_51/CO (FADDX1_RVT)        0.13      5.88 r
+  gemm_core_add_58_G18_U_53/CO (FADDX1_HVT)        0.21      6.09 r
+  gemm_core_add_58_G18_U_56/CO (FADDX1_HVT)        0.22      6.31 r
+  gemm_core_add_58_G18_U_58/CO (FADDX1_RVT)        0.14      6.45 r
+  gemm_core_add_58_G18_U_61/CO (FADDX1_HVT)        0.20      6.65 r
+  gemm_core_add_58_G18_U_63/CO (FADDX1_HVT)        0.23      6.88 r
+  gemm_core_add_58_G18_U_66/CO (FADDX1_HVT)        0.22      7.09 r
+  gemm_core_add_58_G18_U_68/CO (FADDX1_HVT)        0.21      7.31 r
+  gemm_core_add_58_G18_U_71/CO (FADDX2_HVT)        0.22      7.53 r
+  gemm_core_add_58_G18_U_73/CO (FADDX1_HVT)        0.21      7.75 r
+  gemm_core_add_58_G18_U_76/CO (FADDX1_HVT)        0.22      7.96 r
+  gemm_core_add_58_G18_U_78/CO (FADDX1_HVT)        0.22      8.18 r
+  gemm_core_add_58_G18_U_81/CO (FADDX1_HVT)        0.24      8.42 r
+  gemm_core_add_58_G18_U_83/CO (FADDX2_HVT)        0.24      8.66 r
+  gemm_core_add_58_G18_U_86/CO (FADDX1_HVT)        0.22      8.88 r
+  gemm_core_add_58_G18_U_88/CO (FADDX1_HVT)        0.22      9.10 r
+  gemm_core_ctmi_95447/Y (XOR3X2_HVT)              0.37      9.48 r
+  ropt_mt_inst_146247/Y (NBUFFX4_HVT)              0.19      9.67 r
+  ropt_mt_inst_146245/Y (NBUFFX4_HVT)              0.17      9.83 r
+  ropt_mt_inst_146244/Y (NBUFFX4_HVT)              0.17     10.00 r
+  gemm_core_accumulator_bank_0__part_17__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.03     10.03 r
+  data arrival time                                         10.03
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.43     10.43
+  clock reconvergence pessimism                    0.01     10.44
+  gemm_core_accumulator_bank_0__part_17__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.44 r
+  clock uncertainty                               -0.25     10.19
+  library setup time                               0.03     10.22
+  data required time                                        10.22
+  ------------------------------------------------------------------------
+  data required time                                        10.22
+  data arrival time                                        -10.03
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.19
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_19__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_34903_15892/Y (NBUFFX8_HVT)               0.13      2.86 r
+  ropt_mt_inst_149748/Y (NBUFFX4_HVT)              0.14      3.00 r
+  gemm_core_ctmi_22232/Y (AND2X1_HVT)              0.16      3.16 r
+  gemm_core_add_58_G20_U_13/C1 (HADDX1_HVT)        0.14      3.29 r
+  gemm_core_add_58_G20_U_16/CO (FADDX1_RVT)        0.13      3.43 r
+  gemm_core_add_58_G20_U_18/CO (FADDX2_HVT)        0.21      3.64 r
+  gemm_core_add_58_G20_U_21/CO (FADDX1_RVT)        0.14      3.78 r
+  gemm_core_add_58_G20_U_23/CO (FADDX1_RVT)        0.13      3.91 r
+  gemm_core_add_58_G20_U_26/CO (FADDX2_RVT)        0.17      4.08 r
+  gemm_core_add_58_G20_U_28/CO (FADDX1_RVT)        0.15      4.23 r
+  gemm_core_add_58_G20_U_31/CO (FADDX1_RVT)        0.13      4.36 r
+  gemm_core_add_58_G20_U_33/CO (FADDX1_RVT)        0.13      4.50 r
+  gemm_core_add_58_G20_U_36/CO (FADDX2_RVT)        0.17      4.67 r
+  gemm_core_add_58_G20_U_38/CO (FADDX2_HVT)        0.26      4.93 r
+  gemm_core_add_58_G20_U_41/CO (FADDX2_HVT)        0.24      5.17 r
+  gemm_core_add_58_G20_U_43/CO (FADDX1_RVT)        0.15      5.32 r
+  gemm_core_add_58_G20_U_46/CO (FADDX1_RVT)        0.13      5.45 r
+  gemm_core_add_58_G20_U_48/CO (FADDX1_HVT)        0.21      5.66 r
+  gemm_core_add_58_G20_U_51/CO (FADDX1_HVT)        0.23      5.89 r
+  gemm_core_add_58_G20_U_53/CO (FADDX1_HVT)        0.23      6.12 r
+  gemm_core_add_58_G20_U_56/CO (FADDX2_RVT)        0.14      6.26 r
+  gemm_core_add_58_G20_U_58/CO (FADDX1_HVT)        0.20      6.46 r
+  gemm_core_add_58_G20_U_61/CO (FADDX1_HVT)        0.25      6.71 r
+  HFSBUF_2_2880/Y (NBUFFX2_HVT)                    0.19      6.91 r
+  gemm_core_add_58_G20_U_63/CO (FADDX1_HVT)        0.29      7.19 r
+  gemm_core_add_58_G20_U_66/CO (FADDX1_HVT)        0.25      7.44 r
+  gemm_core_add_58_G20_U_68/CO (FADDX1_HVT)        0.23      7.67 r
+  gemm_core_add_58_G20_U_71/CO (FADDX1_HVT)        0.22      7.89 r
+  gemm_core_add_58_G20_U_73/CO (FADDX1_HVT)        0.23      8.12 r
+  gemm_core_add_58_G20_U_76/CO (FADDX1_HVT)        0.22      8.34 r
+  gemm_core_add_58_G20_U_78/CO (FADDX1_HVT)        0.22      8.56 r
+  gemm_core_add_58_G20_U_81/CO (FADDX1_HVT)        0.22      8.78 r
+  gemm_core_add_58_G20_U_83/CO (FADDX1_HVT)        0.22      9.00 r
+  gemm_core_add_58_G20_U_86/CO (FADDX1_HVT)        0.22      9.22 r
+  gemm_core_add_58_G20_U_88/CO (FADDX1_HVT)        0.21      9.43 r
+  gemm_core_ctmi_95443/Y (XOR3X2_HVT)              0.35      9.77 r
+  HFSBUF_8_7605/Y (NBUFFX32_HVT)                   0.14      9.92 r
+  gemm_core_accumulator_bank_0__part_19__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.09     10.01 r
+  data arrival time                                         10.01
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.43     10.43
+  clock reconvergence pessimism                    0.01     10.44
+  gemm_core_accumulator_bank_0__part_19__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.44 r
+  clock uncertainty                               -0.25     10.19
+  library setup time                               0.01     10.20
+  data required time                                        10.20
+  ------------------------------------------------------------------------
+  data required time                                        10.20
+  data arrival time                                        -10.01
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.19
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_1__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_22901_15903/Y (NBUFFX32_HVT)              0.15      2.88 r
+  HFSBUF_14582_15901/Y (NBUFFX4_HVT)               0.20      3.08 r
+  gemm_core_ctmi_20876/Y (AND2X1_RVT)              0.12      3.20 r
+  gemm_core_add_58_G2_U_13/C1 (HADDX1_RVT)         0.09      3.29 r
+  gemm_core_add_58_G2_U_16/CO (FADDX1_RVT)         0.12      3.40 r
+  gemm_core_add_58_G2_U_18/CO (FADDX1_RVT)         0.12      3.53 r
+  gemm_core_add_58_G2_U_21/CO (FADDX2_RVT)         0.17      3.70 r
+  gemm_core_add_58_G2_U_23/CO (FADDX1_RVT)         0.17      3.87 r
+  gemm_core_add_58_G2_U_26/CO (FADDX2_HVT)         0.22      4.09 r
+  gemm_core_add_58_G2_U_28/CO (FADDX1_RVT)         0.14      4.23 r
+  gemm_core_add_58_G2_U_31/CO (FADDX1_RVT)         0.12      4.35 r
+  gemm_core_add_58_G2_U_33/CO (FADDX1_RVT)         0.12      4.47 r
+  gemm_core_add_58_G2_U_36/CO (FADDX1_RVT)         0.12      4.59 r
+  gemm_core_add_58_G2_U_38/CO (FADDX1_RVT)         0.12      4.71 r
+  gemm_core_add_58_G2_U_41/CO (FADDX2_HVT)         0.20      4.92 r
+  gemm_core_add_58_G2_U_43/CO (FADDX1_RVT)         0.14      5.05 r
+  gemm_core_add_58_G2_U_46/CO (FADDX2_HVT)         0.20      5.26 r
+  gemm_core_add_58_G2_U_48/CO (FADDX1_HVT)         0.21      5.47 r
+  gemm_core_add_58_G2_U_51/CO (FADDX2_HVT)         0.22      5.69 r
+  gemm_core_add_58_G2_U_53/CO (FADDX1_HVT)         0.21      5.90 r
+  gemm_core_add_58_G2_U_56/CO (FADDX1_HVT)         0.22      6.12 r
+  gemm_core_add_58_G2_U_58/CO (FADDX1_HVT)         0.20      6.32 r
+  ZBUF_2_inst_31827/Y (NBUFFX4_HVT)                0.16      6.48 r
+  gemm_core_add_58_G2_U_61/CO (FADDX1_HVT)         0.25      6.73 r
+  gemm_core_add_58_G2_U_63/CO (FADDX1_HVT)         0.23      6.96 r
+  gemm_core_add_58_G2_U_66/CO (FADDX1_HVT)         0.24      7.20 r
+  gemm_core_add_58_G2_U_68/CO (FADDX1_HVT)         0.23      7.43 r
+  gemm_core_add_58_G2_U_71/CO (FADDX1_HVT)         0.22      7.65 r
+  gemm_core_add_58_G2_U_73/CO (FADDX1_HVT)         0.22      7.87 r
+  gemm_core_add_58_G2_U_76/CO (FADDX1_HVT)         0.23      8.10 r
+  gemm_core_add_58_G2_U_78/CO (FADDX1_HVT)         0.23      8.33 r
+  gemm_core_add_58_G2_U_81/CO (FADDX1_HVT)         0.22      8.55 r
+  gemm_core_add_58_G2_U_83/CO (FADDX1_HVT)         0.22      8.77 r
+  gemm_core_add_58_G2_U_86/CO (FADDX1_HVT)         0.22      8.99 r
+  gemm_core_add_58_G2_U_88/CO (FADDX1_HVT)         0.21      9.20 r
+  gemm_core_ctmi_95479_roptpi_44250/Y (XNOR3X1_HVT)
+                                                   0.51      9.72 r
+  ZBUF_32_inst_48850/Y (NBUFFX32_HVT)              0.19      9.91 r
+  ZINV_34_inst_33084/Y (INVX8_HVT)                 0.13     10.03 f
+  gemm_core_accumulator_bank_0__part_1__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.01     10.04 f
+  data arrival time                                         10.04
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.34     10.34
+  clock reconvergence pessimism                    0.01     10.35
+  gemm_core_accumulator_bank_0__part_1__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.35 r
+  clock uncertainty                               -0.25     10.10
+  library setup time                               0.14     10.24
+  data required time                                        10.24
+  ------------------------------------------------------------------------
+  data required time                                        10.24
+  data arrival time                                        -10.04
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.20
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_10__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_22901_15903/Y (NBUFFX32_HVT)              0.15      2.88 r
+  HFSBUF_18540_15897/Y (NBUFFX16_HVT)              0.18      3.05 r
+  gemm_core_ctmi_21451/Y (AND2X1_HVT)              0.14      3.19 r
+  gemm_core_add_58_G11_U_13/C1 (HADDX2_HVT)        0.14      3.34 r
+  gemm_core_add_58_G11_U_16/CO (FADDX1_RVT)        0.13      3.47 r
+  gemm_core_add_58_G11_U_18/CO (FADDX1_RVT)        0.12      3.59 r
+  gemm_core_add_58_G11_U_21/CO (FADDX1_RVT)        0.13      3.71 r
+  gemm_core_add_58_G11_U_23/CO (FADDX1_RVT)        0.13      3.84 r
+  gemm_core_add_58_G11_U_26/CO (FADDX1_HVT)        0.21      4.05 r
+  gemm_core_add_58_G11_U_28/CO (FADDX1_RVT)        0.14      4.20 r
+  gemm_core_add_58_G11_U_31/CO (FADDX1_RVT)        0.14      4.34 r
+  gemm_core_add_58_G11_U_33/CO (FADDX1_RVT)        0.14      4.48 r
+  gemm_core_add_58_G11_U_36/CO (FADDX1_RVT)        0.13      4.61 r
+  gemm_core_add_58_G11_U_38/CO (FADDX1_RVT)        0.13      4.73 r
+  gemm_core_add_58_G11_U_41/CO (FADDX1_RVT)        0.13      4.86 r
+  gemm_core_add_58_G11_U_43/CO (FADDX1_RVT)        0.13      4.99 r
+  gemm_core_add_58_G11_U_46/CO (FADDX1_RVT)        0.12      5.12 r
+  gemm_core_add_58_G11_U_48/CO (FADDX1_RVT)        0.13      5.25 r
+  gemm_core_add_58_G11_U_51/CO (FADDX2_HVT)        0.22      5.47 r
+  gemm_core_add_58_G11_U_53/CO (FADDX1_RVT)        0.14      5.61 r
+  gemm_core_add_58_G11_U_56/CO (FADDX1_HVT)        0.21      5.82 r
+  gemm_core_add_58_G11_U_58/CO (FADDX1_HVT)        0.28      6.09 r
+  gemm_core_add_58_G11_U_61/CO (FADDX2_HVT)        0.30      6.40 r
+  gemm_core_add_58_G11_U_63/CO (FADDX1_HVT)        0.27      6.66 r
+  gemm_core_add_58_G11_U_66/CO (FADDX1_HVT)        0.24      6.91 r
+  gemm_core_add_58_G11_U_68/CO (FADDX1_HVT)        0.23      7.13 r
+  gemm_core_add_58_G11_U_71/CO (FADDX1_HVT)        0.23      7.36 r
+  gemm_core_add_58_G11_U_73/CO (FADDX1_HVT)        0.23      7.59 r
+  gemm_core_add_58_G11_U_76/CO (FADDX1_HVT)        0.22      7.81 r
+  gemm_core_add_58_G11_U_78/CO (FADDX1_HVT)        0.22      8.03 r
+  gemm_core_add_58_G11_U_81/CO (FADDX1_HVT)        0.22      8.25 r
+  gemm_core_add_58_G11_U_83/CO (FADDX1_HVT)        0.22      8.46 r
+  gemm_core_add_58_G11_U_86/CO (FADDX1_HVT)        0.21      8.68 r
+  gemm_core_add_58_G11_U_88/CO (FADDX1_HVT)        0.21      8.89 r
+  gemm_core_ctmi_95461/Y (XOR3X2_HVT)              0.33      9.22 r
+  HFSBUF_28_7615/Y (NBUFFX16_HVT)                  0.14      9.36 r
+  copt_gre_mt_inst_127885/Y (NBUFFX4_HVT)          0.22      9.57 r
+  copt_gre_mt_inst_127883/Y (NBUFFX4_HVT)          0.19      9.77 r
+  copt_gre_mt_inst_127881/Y (NBUFFX2_HVT)          0.17      9.94 r
+  gemm_core_accumulator_bank_0__part_10__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.01      9.95 r
+  data arrival time                                          9.95
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.34     10.34
+  clock reconvergence pessimism                    0.01     10.35
+  gemm_core_accumulator_bank_0__part_10__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.35 r
+  clock uncertainty                               -0.25     10.10
+  library setup time                               0.05     10.15
+  data required time                                        10.15
+  ------------------------------------------------------------------------
+  data required time                                        10.15
+  data arrival time                                         -9.95
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.20
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_9__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146301/Y (NBUFFX2_HVT)              0.17      2.58 r
+  ropt_mt_inst_146300/Y (NBUFFX4_RVT)              0.14      2.72 r
+  HFSBUF_22901_15903/Y (NBUFFX32_HVT)              0.15      2.88 r
+  HFSBUF_18540_15897/Y (NBUFFX16_HVT)              0.18      3.05 r
+  gemm_core_ctmi_21387/Y (AND2X1_HVT)              0.14      3.19 r
+  gemm_core_add_58_G10_U_13/C1 (HADDX1_HVT)        0.15      3.34 r
+  gemm_core_add_58_G10_U_16/CO (FADDX1_RVT)        0.13      3.47 r
+  gemm_core_add_58_G10_U_18/CO (FADDX1_RVT)        0.14      3.61 r
+  gemm_core_add_58_G10_U_21/CO (FADDX1_RVT)        0.14      3.75 r
+  gemm_core_add_58_G10_U_23/CO (FADDX1_RVT)        0.13      3.88 r
+  gemm_core_add_58_G10_U_26/CO (FADDX1_RVT)        0.12      4.01 r
+  gemm_core_add_58_G10_U_28/CO (FADDX1_RVT)        0.13      4.14 r
+  gemm_core_add_58_G10_U_31/CO (FADDX1_RVT)        0.13      4.27 r
+  gemm_core_add_58_G10_U_33/CO (FADDX1_RVT)        0.13      4.40 r
+  gemm_core_add_58_G10_U_36/CO (FADDX1_RVT)        0.13      4.53 r
+  gemm_core_add_58_G10_U_38/CO (FADDX1_RVT)        0.13      4.66 r
+  gemm_core_add_58_G10_U_41/CO (FADDX1_RVT)        0.13      4.79 r
+  gemm_core_add_58_G10_U_43/CO (FADDX1_RVT)        0.12      4.91 r
+  gemm_core_add_58_G10_U_46/CO (FADDX1_RVT)        0.14      5.05 r
+  gemm_core_add_58_G10_U_48/CO (FADDX1_HVT)        0.21      5.27 r
+  gemm_core_add_58_G10_U_51/CO (FADDX1_HVT)        0.24      5.50 r
+  gemm_core_add_58_G10_U_53/CO (FADDX1_HVT)        0.23      5.73 r
+  gemm_core_add_58_G10_U_56/CO (FADDX1_HVT)        0.21      5.95 r
+  gemm_core_add_58_G10_U_58/CO (FADDX1_HVT)        0.22      6.16 r
+  gemm_core_add_58_G10_U_61/CO (FADDX1_HVT)        0.22      6.39 r
+  gemm_core_add_58_G10_U_63/CO (FADDX1_HVT)        0.25      6.63 r
+  gemm_core_add_58_G10_U_66/CO (FADDX1_HVT)        0.23      6.86 r
+  gemm_core_add_58_G10_U_68/CO (FADDX1_HVT)        0.22      7.09 r
+  gemm_core_add_58_G10_U_71/CO (FADDX1_HVT)        0.22      7.31 r
+  gemm_core_add_58_G10_U_73/CO (FADDX1_HVT)        0.22      7.53 r
+  gemm_core_add_58_G10_U_76/CO (FADDX1_HVT)        0.24      7.76 r
+  gemm_core_add_58_G10_U_78/CO (FADDX1_HVT)        0.25      8.01 r
+  gemm_core_add_58_G10_U_81/CO (FADDX1_HVT)        0.24      8.26 r
+  gemm_core_add_58_G10_U_83/CO (FADDX2_HVT)        0.24      8.49 r
+  gemm_core_add_58_G10_U_86/CO (FADDX1_HVT)        0.21      8.70 r
+  gemm_core_add_58_G10_U_88/S (FADDX1_HVT)         0.31      9.01 f
+  HFSBUF_36_5994/Y (NBUFFX8_HVT)                   0.14      9.15 f
+  ZBUF_13_inst_33425/Y (NBUFFX4_HVT)               0.19      9.34 f
+  copt_gre_mt_inst_127839/Y (NBUFFX4_HVT)          0.18      9.52 f
+  copt_gre_mt_inst_127837/Y (NBUFFX2_HVT)          0.18      9.70 f
+  copt_gre_mt_inst_127836/Y (NBUFFX4_HVT)          0.17      9.87 f
+  copt_gre_mt_inst_127834/Y (NBUFFX2_HVT)          0.20     10.07 f
+  gemm_core_accumulator_bank_0__part_9__d_m/I2[30] (SRAM2RW128x32)
+                                                   0.04     10.11 f
+  data arrival time                                         10.11
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.43     10.43
+  clock reconvergence pessimism                    0.01     10.44
+  gemm_core_accumulator_bank_0__part_9__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.44 r
+  clock uncertainty                               -0.25     10.19
+  library setup time                               0.12     10.31
+  data required time                                        10.31
+  ------------------------------------------------------------------------
+  data required time                                        10.31
+  data arrival time                                        -10.11
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.20
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_20__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146299/Y (NBUFFX2_RVT)              0.12      2.53 r
+  ropt_mt_inst_146298/Y (NBUFFX4_HVT)              0.16      2.70 r
+  gemm_core_ctmi_22296/Y (AND2X4_HVT)              0.27      2.96 r
+  gemm_core_add_58_G21_U_13/C1 (HADDX1_HVT)        0.20      3.16 r
+  gemm_core_add_58_G21_U_16/CO (FADDX1_RVT)        0.14      3.31 r
+  gemm_core_add_58_G21_U_18/CO (FADDX1_RVT)        0.14      3.44 r
+  gemm_core_add_58_G21_U_21/CO (FADDX1_RVT)        0.13      3.57 r
+  gemm_core_add_58_G21_U_23/CO (FADDX1_RVT)        0.13      3.70 r
+  gemm_core_add_58_G21_U_26/CO (FADDX1_RVT)        0.13      3.84 r
+  gemm_core_add_58_G21_U_28/CO (FADDX1_RVT)        0.13      3.96 r
+  gemm_core_add_58_G21_U_31/CO (FADDX1_RVT)        0.13      4.09 r
+  gemm_core_add_58_G21_U_33/CO (FADDX1_RVT)        0.14      4.23 r
+  gemm_core_add_58_G21_U_36/CO (FADDX1_RVT)        0.13      4.37 r
+  gemm_core_add_58_G21_U_38/CO (FADDX1_HVT)        0.20      4.57 r
+  gemm_core_add_58_G21_U_41/CO (FADDX1_HVT)        0.23      4.80 r
+  gemm_core_add_58_G21_U_43/CO (FADDX1_HVT)        0.25      5.05 r
+  gemm_core_add_58_G21_U_46/CO (FADDX1_HVT)        0.23      5.28 r
+  gemm_core_add_58_G21_U_48/CO (FADDX1_HVT)        0.22      5.50 r
+  gemm_core_add_58_G21_U_51/CO (FADDX1_HVT)        0.23      5.73 r
+  gemm_core_add_58_G21_U_53/CO (FADDX1_HVT)        0.22      5.95 r
+  gemm_core_add_58_G21_U_56/CO (FADDX1_HVT)        0.21      6.16 r
+  gemm_core_add_58_G21_U_58/CO (FADDX2_HVT)        0.23      6.38 r
+  gemm_core_add_58_G21_U_61/CO (FADDX2_HVT)        0.24      6.62 r
+  gemm_core_add_58_G21_U_63/CO (FADDX1_HVT)        0.23      6.86 r
+  gemm_core_add_58_G21_U_66/CO (FADDX1_HVT)        0.22      7.08 r
+  gemm_core_add_58_G21_U_68/CO (FADDX1_HVT)        0.22      7.30 r
+  gemm_core_add_58_G21_U_71/CO (FADDX1_HVT)        0.24      7.53 r
+  gemm_core_add_58_G21_U_73/CO (FADDX1_HVT)        0.25      7.78 r
+  gemm_core_add_58_G21_U_76/CO (FADDX1_HVT)        0.23      8.01 r
+  gemm_core_add_58_G21_U_78/CO (FADDX1_HVT)        0.23      8.24 r
+  gemm_core_add_58_G21_U_81/CO (FADDX1_HVT)        0.24      8.48 r
+  gemm_core_add_58_G21_U_83/CO (FADDX1_HVT)        0.22      8.70 r
+  gemm_core_add_58_G21_U_86/CO (FADDX1_HVT)        0.22      8.92 r
+  gemm_core_add_58_G21_U_88/CO (FADDX1_HVT)        0.22      9.14 r
+  gemm_core_ctmi_95441/Y (XOR3X2_HVT)              0.33      9.47 r
+  HFSBUF_28_7604/Y (NBUFFX32_HVT)                  0.14      9.61 r
+  gemm_core_accumulator_bank_0__part_20__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.15      9.76 r
+  data arrival time                                          9.76
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.22     10.22
+  clock reconvergence pessimism                    0.01     10.23
+  gemm_core_accumulator_bank_0__part_20__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.23 r
+  clock uncertainty                               -0.25      9.98
+  library setup time                              -0.02      9.96
+  data required time                                         9.96
+  ------------------------------------------------------------------------
+  data required time                                         9.96
+  data arrival time                                         -9.76
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.20
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_21__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146299/Y (NBUFFX2_RVT)              0.12      2.53 r
+  ropt_mt_inst_146298/Y (NBUFFX4_HVT)              0.16      2.70 r
+  gemm_core_ctmi_22360/Y (AND2X4_HVT)              0.26      2.96 r
+  gemm_core_add_58_G22_U_13/C1 (HADDX2_HVT)        0.19      3.15 r
+  gemm_core_add_58_G22_U_16/CO (FADDX1_RVT)        0.13      3.28 r
+  gemm_core_add_58_G22_U_18/CO (FADDX1_HVT)        0.20      3.48 r
+  gemm_core_add_58_G22_U_21/CO (FADDX1_RVT)        0.15      3.63 r
+  gemm_core_add_58_G22_U_23/CO (FADDX1_RVT)        0.13      3.76 r
+  gemm_core_add_58_G22_U_26/CO (FADDX1_RVT)        0.12      3.89 r
+  gemm_core_add_58_G22_U_28/CO (FADDX1_RVT)        0.12      4.01 r
+  gemm_core_add_58_G22_U_31/CO (FADDX1_RVT)        0.12      4.13 r
+  gemm_core_add_58_G22_U_33/CO (FADDX1_RVT)        0.12      4.25 r
+  gemm_core_add_58_G22_U_36/CO (FADDX1_RVT)        0.12      4.37 r
+  gemm_core_add_58_G22_U_38/CO (FADDX2_HVT)        0.20      4.57 r
+  gemm_core_add_58_G22_U_41/CO (FADDX2_HVT)        0.23      4.80 r
+  gemm_core_add_58_G22_U_43/CO (FADDX2_HVT)        0.22      5.02 r
+  gemm_core_add_58_G22_U_46/CO (FADDX1_RVT)        0.14      5.16 r
+  gemm_core_add_58_G22_U_48/CO (FADDX1_RVT)        0.12      5.28 r
+  gemm_core_add_58_G22_U_51/CO (FADDX2_HVT)        0.20      5.48 r
+  gemm_core_add_58_G22_U_53/CO (FADDX1_RVT)        0.14      5.62 r
+  gemm_core_add_58_G22_U_56/CO (FADDX1_HVT)        0.21      5.82 r
+  gemm_core_add_58_G22_U_58/CO (FADDX2_HVT)        0.23      6.05 r
+  gemm_core_add_58_G22_U_61/CO (FADDX1_HVT)        0.23      6.29 r
+  gemm_core_add_58_G22_U_63/CO (FADDX1_HVT)        0.27      6.56 r
+  gemm_core_add_58_G22_U_66/CO (FADDX2_RVT)        0.22      6.78 r
+  gemm_core_add_58_G22_U_68/CO (FADDX1_HVT)        0.25      7.03 r
+  gemm_core_add_58_G22_U_71/CO (FADDX1_HVT)        0.26      7.29 r
+  gemm_core_add_58_G22_U_73/CO (FADDX1_HVT)        0.25      7.54 r
+  gemm_core_add_58_G22_U_76/CO (FADDX1_HVT)        0.26      7.81 r
+  gemm_core_add_58_G22_U_78/CO (FADDX2_HVT)        0.28      8.08 r
+  gemm_core_add_58_G22_U_81/CO (FADDX1_HVT)        0.22      8.31 r
+  gemm_core_add_58_G22_U_83/CO (FADDX1_HVT)        0.27      8.57 r
+  gemm_core_add_58_G22_U_86/CO (FADDX1_HVT)        0.25      8.83 r
+  gemm_core_add_58_G22_U_88/CO (FADDX1_HVT)        0.26      9.09 r
+  gemm_core_ctmi_95439/Y (XOR3X2_HVT)              0.40      9.48 r
+  HFSBUF_28_7603/Y (NBUFFX32_HVT)                  0.18      9.66 r
+  gemm_core_accumulator_bank_0__part_21__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.11      9.77 r
+  data arrival time                                          9.77
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.22     10.22
+  clock reconvergence pessimism                    0.01     10.23
+  gemm_core_accumulator_bank_0__part_21__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.23 r
+  clock uncertainty                               -0.25      9.98
+  library setup time                              -0.01      9.97
+  data required time                                         9.97
+  ------------------------------------------------------------------------
+  data required time                                         9.97
+  data arrival time                                         -9.77
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.21
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_0__part_31__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146299/Y (NBUFFX2_RVT)              0.12      2.53 r
+  copt_gre_mt_inst_119066/Y (NBUFFX8_HVT)          0.15      2.69 r
+  copt_gre_mt_inst_119064/Y (NBUFFX8_HVT)          0.17      2.86 r
+  HFSBUF_7615_15872/Y (NBUFFX4_HVT)                0.16      3.02 r
+  gemm_core_ctmi_22902/Y (OA221X1_HVT)             0.20      3.22 r
+  gemm_core_add_58_G32_U_13/C1 (HADDX1_HVT)        0.17      3.39 r
+  gemm_core_add_58_G32_U_16/CO (FADDX1_HVT)        0.20      3.59 r
+  gemm_core_add_58_G32_U_18/CO (FADDX1_RVT)        0.13      3.73 r
+  gemm_core_add_58_G32_U_21/CO (FADDX2_HVT)        0.20      3.93 r
+  gemm_core_add_58_G32_U_23/CO (FADDX1_RVT)        0.13      4.06 r
+  gemm_core_add_58_G32_U_26/CO (FADDX1_HVT)        0.20      4.26 r
+  gemm_core_add_58_G32_U_28/CO (FADDX1_RVT)        0.15      4.41 r
+  gemm_core_add_58_G32_U_31/CO (FADDX2_HVT)        0.21      4.62 r
+  gemm_core_add_58_G32_U_33/CO (FADDX2_HVT)        0.22      4.84 r
+  gemm_core_add_58_G32_U_36/CO (FADDX1_RVT)        0.14      4.98 r
+  gemm_core_add_58_G32_U_38/CO (FADDX1_RVT)        0.12      5.10 r
+  gemm_core_add_58_G32_U_41/CO (FADDX1_RVT)        0.12      5.22 r
+  gemm_core_add_58_G32_U_43/CO (FADDX1_RVT)        0.13      5.34 r
+  gemm_core_add_58_G32_U_46/CO (FADDX2_HVT)        0.21      5.55 r
+  gemm_core_add_58_G32_U_48/CO (FADDX2_HVT)        0.23      5.78 r
+  gemm_core_add_58_G32_U_51/CO (FADDX1_HVT)        0.25      6.04 r
+  gemm_core_add_58_G32_U_53/CO (FADDX1_RVT)        0.15      6.18 r
+  gemm_core_add_58_G32_U_56/CO (FADDX1_HVT)        0.19      6.38 r
+  gemm_core_add_58_G32_U_58/CO (FADDX1_HVT)        0.22      6.59 r
+  gemm_core_add_58_G32_U_61/CO (FADDX2_HVT)        0.24      6.83 r
+  gemm_core_add_58_G32_U_63/CO (FADDX1_HVT)        0.27      7.11 r
+  gemm_core_add_58_G32_U_66/CO (FADDX1_RVT)        0.18      7.28 r
+  gemm_core_add_58_G32_U_68/CO (FADDX1_HVT)        0.20      7.48 r
+  gemm_core_add_58_G32_U_71/CO (FADDX1_HVT)        0.22      7.71 r
+  gemm_core_add_58_G32_U_73/CO (FADDX1_HVT)        0.22      7.92 r
+  gemm_core_add_58_G32_U_76/CO (FADDX1_HVT)        0.22      8.14 r
+  gemm_core_add_58_G32_U_78/CO (FADDX1_HVT)        0.22      8.36 r
+  gemm_core_add_58_G32_U_81/CO (FADDX1_HVT)        0.23      8.59 r
+  gemm_core_add_58_G32_U_83/CO (FADDX1_HVT)        0.24      8.83 r
+  gemm_core_add_58_G32_U_86/CO (FADDX1_HVT)        0.24      9.07 r
+  gemm_core_add_58_G32_U_88/S (FADDX1_HVT)         0.34      9.41 f
+  HFSBUF_51_6710/Y (NBUFFX32_HVT)                  0.14      9.55 f
+  copt_gre_mt_inst_125847/Y (NBUFFX8_HVT)          0.17      9.72 f
+  copt_gre_mt_inst_125843/Y (NBUFFX4_HVT)          0.21      9.93 f
+  copt_gre_mt_inst_125841/Y (NBUFFX2_HVT)          0.18     10.11 f
+  gemm_core_accumulator_bank_0__part_31__d_m/I2[30] (SRAM2RW128x32)
+                                                   0.00     10.11 f
+  data arrival time                                         10.11
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.43     10.43
+  clock reconvergence pessimism                    0.01     10.44
+  gemm_core_accumulator_bank_0__part_31__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.44 r
+  clock uncertainty                               -0.25     10.19
+  library setup time                               0.13     10.31
+  data required time                                        10.31
+  ------------------------------------------------------------------------
+  data required time                                        10.31
+  data arrival time                                        -10.11
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.21
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_1__part_25__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146299/Y (NBUFFX2_RVT)              0.12      2.53 r
+  copt_gre_mt_inst_119066/Y (NBUFFX8_HVT)          0.15      2.69 r
+  ropt_mt_inst_143846/Y (NBUFFX8_HVT)              0.16      2.85 r
+  gemm_core_ctmi_22614/Y (AND2X2_RVT)              0.14      2.98 r
+  ropt_mt_inst_146338/Y (NBUFFX4_HVT)              0.15      3.13 r
+  ropt_mt_inst_146337/Y (NBUFFX8_HVT)              0.12      3.25 r
+  gemm_core_add_58_G26_U_13/C1 (HADDX1_RVT)        0.09      3.34 r
+  gemm_core_add_58_G26_U_16/CO (FADDX1_RVT)        0.12      3.47 r
+  gemm_core_add_58_G26_U_18/CO (FADDX1_RVT)        0.13      3.60 r
+  copt_gre_mt_inst_137975/Y (NBUFFX8_HVT)          0.11      3.71 r
+  gemm_core_add_58_G26_U_21/CO (FADDX1_RVT)        0.14      3.85 r
+  gemm_core_add_58_G26_U_23/CO (FADDX1_RVT)        0.12      3.97 r
+  gemm_core_add_58_G26_U_26/CO (FADDX1_HVT)        0.19      4.16 r
+  gemm_core_add_58_G26_U_28/CO (FADDX2_HVT)        0.23      4.39 r
+  gemm_core_add_58_G26_U_31/CO (FADDX1_RVT)        0.13      4.52 r
+  gemm_core_add_58_G26_U_33/CO (FADDX1_RVT)        0.15      4.67 r
+  gemm_core_add_58_G26_U_36/CO (FADDX1_RVT)        0.14      4.82 r
+  gemm_core_add_58_G26_U_38/CO (FADDX1_RVT)        0.13      4.95 r
+  gemm_core_add_58_G26_U_41/CO (FADDX1_RVT)        0.14      5.09 r
+  gemm_core_add_58_G26_U_43/CO (FADDX1_HVT)        0.20      5.28 r
+  gemm_core_add_58_G26_U_46/CO (FADDX1_HVT)        0.21      5.50 r
+  gemm_core_add_58_G26_U_48/CO (FADDX1_HVT)        0.21      5.71 r
+  gemm_core_add_58_G26_U_51/CO (FADDX1_HVT)        0.22      5.93 r
+  gemm_core_add_58_G26_U_53/CO (FADDX1_HVT)        0.22      6.15 r
+  gemm_core_add_58_G26_U_56/CO (FADDX1_HVT)        0.23      6.38 r
+  gemm_core_add_58_G26_U_58/CO (FADDX1_HVT)        0.25      6.63 r
+  gemm_core_add_58_G26_U_61/CO (FADDX1_HVT)        0.25      6.88 r
+  gemm_core_add_58_G26_U_63/CO (FADDX2_HVT)        0.29      7.17 r
+  gemm_core_add_58_G26_U_66/CO (FADDX1_HVT)        0.27      7.44 r
+  gemm_core_add_58_G26_U_68/CO (FADDX1_HVT)        0.22      7.66 r
+  gemm_core_add_58_G26_U_71/CO (FADDX1_HVT)        0.24      7.90 r
+  gemm_core_add_58_G26_U_73/CO (FADDX1_HVT)        0.22      8.11 r
+  gemm_core_add_58_G26_U_76/CO (FADDX1_HVT)        0.21      8.33 r
+  gemm_core_add_58_G26_U_78/CO (FADDX1_HVT)        0.21      8.54 r
+  gemm_core_add_58_G26_U_81/CO (FADDX1_HVT)        0.21      8.75 r
+  gemm_core_add_58_G26_U_83/CO (FADDX1_HVT)        0.21      8.97 r
+  gemm_core_add_58_G26_U_86/CO (FADDX1_HVT)        0.22      9.18 r
+  gemm_core_add_58_G26_U_88/CO (FADDX1_HVT)        0.23      9.42 r
+  gemm_core_ctmi_95431/Y (XOR3X2_HVT)              0.36      9.78 r
+  ZBUF_71_inst_33480/Y (NBUFFX32_HVT)              0.15      9.93 r
+  gemm_core_accumulator_bank_1__part_25__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.07     10.00 r
+  data arrival time                                         10.00
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.40     10.40
+  clock reconvergence pessimism                    0.04     10.44
+  gemm_core_accumulator_bank_1__part_25__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.44 r
+  clock uncertainty                               -0.25     10.19
+  library setup time                               0.02     10.21
+  data required time                                        10.21
+  ------------------------------------------------------------------------
+  data required time                                        10.21
+  data arrival time                                        -10.00
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.21
+
+
+
+  Startpoint: gemm_core_block_id_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_1__part_29__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ssm40
+  Scenario: func_ssm40
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.81      0.81
+
+  gemm_core_block_id_reg_2_/CLK (SDFFARX1_HVT)     0.00      0.81 r
+  gemm_core_block_id_reg_2_/Q (SDFFARX1_HVT)       0.37      1.18 r
+  HFSBUF_325_15233/Y (NBUFFX8_HVT)                 0.12      1.30 r
+  gemm_core_ctmi_20799/Y (NOR4X1_RVT)              0.11      1.41 f
+  gemm_core_ctmi_94815/Y (NAND3X0_LVT)             0.05      1.46 r
+  HFSBUF_38061_15906/Y (NBUFFX16_HVT)              0.13      1.59 r
+  ropt_mt_inst_146311/Y (NBUFFX8_HVT)              0.16      1.75 r
+  ropt_mt_inst_146309/Y (NBUFFX16_HVT)             0.13      1.88 r
+  ropt_mt_inst_146306/Y (NBUFFX8_HVT)              0.14      2.03 r
+  ropt_mt_inst_146304/Y (NBUFFX8_HVT)              0.12      2.15 r
+  ropt_mt_inst_146303/Y (NBUFFX4_HVT)              0.12      2.28 r
+  ropt_mt_inst_146302/Y (NBUFFX4_HVT)              0.14      2.42 r
+  ropt_mt_inst_146299/Y (NBUFFX2_RVT)              0.12      2.53 r
+  copt_gre_mt_inst_119066/Y (NBUFFX8_HVT)          0.15      2.69 r
+  copt_gre_mt_inst_119064/Y (NBUFFX8_HVT)          0.17      2.86 r
+  HFSBUF_6956_15870/Y (NBUFFX8_HVT)                0.15      3.01 r
+  gemm_core_ctmi_22839/Y (OA221X2_HVT)             0.25      3.26 r
+  gemm_core_add_58_G30_U_16/CO (FADDX1_RVT)        0.18      3.44 r
+  gemm_core_add_58_G30_U_18/CO (FADDX1_RVT)        0.13      3.57 r
+  gemm_core_add_58_G30_U_21/CO (FADDX1_HVT)        0.20      3.77 r
+  gemm_core_add_58_G30_U_23/CO (FADDX1_HVT)        0.21      3.97 r
+  gemm_core_add_58_G30_U_26/CO (FADDX1_HVT)        0.21      4.18 r
+  gemm_core_add_58_G30_U_28/CO (FADDX1_HVT)        0.21      4.39 r
+  gemm_core_add_58_G30_U_31/CO (FADDX1_HVT)        0.21      4.59 r
+  gemm_core_add_58_G30_U_33/CO (FADDX1_RVT)        0.14      4.73 r
+  gemm_core_add_58_G30_U_36/CO (FADDX1_RVT)        0.12      4.85 r
+  gemm_core_add_58_G30_U_38/CO (FADDX1_RVT)        0.12      4.98 r
+  gemm_core_add_58_G30_U_41/CO (FADDX2_HVT)        0.21      5.19 r
+  gemm_core_add_58_G30_U_43/CO (FADDX1_HVT)        0.21      5.40 r
+  gemm_core_add_58_G30_U_46/CO (FADDX1_HVT)        0.21      5.61 r
+  gemm_core_add_58_G30_U_48/CO (FADDX2_HVT)        0.23      5.84 r
+  gemm_core_add_58_G30_U_51/CO (FADDX1_RVT)        0.15      5.99 r
+  gemm_core_add_58_G30_U_53/CO (FADDX1_RVT)        0.13      6.13 r
+  gemm_core_add_58_G30_U_56/CO (FADDX2_HVT)        0.21      6.34 r
+  gemm_core_add_58_G30_U_58/CO (FADDX1_HVT)        0.23      6.56 r
+  gemm_core_add_58_G30_U_61/CO (FADDX1_HVT)        0.24      6.80 r
+  gemm_core_add_58_G30_U_63/CO (FADDX1_HVT)        0.23      7.02 r
+  gemm_core_add_58_G30_U_66/CO (FADDX1_HVT)        0.21      7.24 r
+  gemm_core_add_58_G30_U_68/CO (FADDX2_HVT)        0.23      7.47 r
+  gemm_core_add_58_G30_U_71/CO (FADDX1_HVT)        0.21      7.68 r
+  gemm_core_add_58_G30_U_73/CO (FADDX1_HVT)        0.21      7.89 r
+  gemm_core_add_58_G30_U_76/CO (FADDX1_HVT)        0.22      8.11 r
+  gemm_core_add_58_G30_U_78/CO (FADDX1_HVT)        0.22      8.33 r
+  gemm_core_add_58_G30_U_81/CO (FADDX2_HVT)        0.23      8.57 r
+  gemm_core_add_58_G30_U_83/CO (FADDX1_HVT)        0.22      8.78 r
+  gemm_core_add_58_G30_U_86/CO (FADDX1_HVT)        0.21      9.00 r
+  gemm_core_add_58_G30_U_88/CO (FADDX1_HVT)        0.21      9.21 r
+  gemm_core_add_58_G30_ctmi_24805/Y (XNOR3X1_HVT)
+                                                   0.49      9.70 r
+  HFSBUF_51_6647/Y (NBUFFX16_HVT)                  0.18      9.88 r
+  ZBUF_2_inst_46407/Y (NBUFFX8_HVT)                0.16     10.04 r
+  copt_gre_mt_inst_126498/Y (NBUFFX4_HVT)          0.21     10.24 r
+  gemm_core_accumulator_bank_1__part_29__d_m/I2[31] (SRAM2RW128x32)
+                                                   0.02     10.26 r
+  data arrival time                                         10.26
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.65     10.65
+  clock reconvergence pessimism                    0.04     10.68
+  gemm_core_accumulator_bank_1__part_29__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00     10.68 r
+  clock uncertainty                               -0.25     10.43
+  library setup time                               0.03     10.47
+  data required time                                        10.47
+  ------------------------------------------------------------------------
+  data required time                                        10.47
+  data arrival time                                        -10.26
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.21
+
+
+1

@@ -1,0 +1,4 @@
+die_mm2=4.6557 clk_ns=10.0 sram=76
+setup=0.111575 hold=-8.2e-05 | setup_ss125=1.78562 setup_ssm40=0.111575 hold_ffm40=-8.2e-05 hold_ff125=0.00023
+drc=0 antenna=0 drv=0 lvs=0 pg_floating=0 decap_cells=0   (-1 = không đọc được số, xem reports/signoff/)
+cells=835002 (xem reports/signoff/)

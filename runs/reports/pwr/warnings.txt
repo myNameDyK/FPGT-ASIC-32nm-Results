@@ -1,0 +1,5 @@
+# mã cảnh báo nhiều nhất (pwr)
+  87123 (PGR-599)
+      1 (PGR-091)
+      1 (DES-028)
+# Error / ERROR_STOP / lệnh lệch version (WARNING_TRY)

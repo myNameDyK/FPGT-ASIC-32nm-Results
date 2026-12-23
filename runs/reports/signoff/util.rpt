@@ -1,0 +1,26 @@
+****************************************
+Report : report_utilization
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 19:09:35 2026
+****************************************
+Utilization Ratio:			0.6756
+Utilization options:
+ - Area calculation based on:		site_row of block gemm_io_route
+ - Categories of objects excluded:	hard_macros macro_keepouts soft_macros io_cells hard_blockages 
+Total Area:				4552675.6380
+Total Capacity Area:			2554701.7422
+Total Area of cells:			1725892.4123
+Area of excluded objects:
+ - hard_macros         :		1888889.4457
+ - macro_keepouts      :		139153.7516
+ - soft_macros         :		0.0000
+ - io_cells            :		0.0000
+ - hard_blockages      :		47458.2955
+Total Area of excluded objects:		2075501.4928
+Ratio of excluded objects:		0.4559
+
+Utilization of site-rows with:
+ - Site 'unit':				0.6756
+
+0.6756

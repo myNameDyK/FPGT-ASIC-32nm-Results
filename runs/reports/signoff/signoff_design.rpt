@@ -1,0 +1,820 @@
+****************************************
+Report : design
+        -library
+        -netlist
+        -floorplan
+        -routing
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 19:07:49 2026
+****************************************
+--------------------------------------------------------------------------------
+                              LIBRARY INFORMATION
+--------------------------------------------------------------------------------
+
+Search path : . /home/synopsys/tools/fusioncompiler/W-2024.09/dw/syn_ver /home/synopsys/tools/fusioncompiler/W-2024.09/dw/sim_ver /home/synopsys/tools/fusioncompiler/W-2024.09/libraries/syn
+
+Units : 
+    time                : 1.00ns
+    resistance          : 1.00MOhm
+    capacitance         : 1.00fF
+    voltage             : 1.00V
+    current             : 1.00uA
+    power               : 1.00pW
+
+Tech file : /home/may04/21122026/systolic_int32/pdk/saed32/tech/saed32nm_1p9m.tf
+
+Total number of standard cells 	= 1025
+
+Total number of dont_use lib cells 	= 71
+Total number of dont_touch lib cells 	= 71
+
+Total number of buffers 	= 69
+Total number of inverters 	= 45
+Total number of flip-flops 	= 318
+Total number of latches 	= 36
+Total number of ICGs 		= 36
+
+
+Library : saed32_rvt|saed32_rvt_std
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_rvt.ndm/L0
+  Source .db libs :
+    saed32rvt_ss0p75v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ss0p75v125c.db
+    saed32rvt_ss0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ss0p95v125c.db
+    saed32rvt_ss0p75vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ss0p75vn40c.db
+    saed32rvt_ss0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ss0p95vn40c.db
+    saed32rvt_ff0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ff0p95v125c.db
+    saed32rvt_ff1p16v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ff1p16v125c.db
+    saed32rvt_ff0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ff0p95vn40c.db
+    saed32rvt_ff1p16vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ff1p16vn40c.db
+
+Library : saed32_rvt|saed32_rvt_lsup
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_rvt.ndm/L1
+  Source .db libs :
+    saed32rvt_ulvl_ss0p95v125c_i0p75v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ulvl_ss0p95v125c_i0p75v.db
+    saed32rvt_ulvl_ss0p95vn40c_i0p75v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ulvl_ss0p95vn40c_i0p75v.db
+    saed32rvt_ulvl_ff1p16v125c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ulvl_ff1p16v125c_i0p95v.db
+    saed32rvt_ulvl_ff1p16vn40c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_ulvl_ff1p16vn40c_i0p95v.db
+
+Library : saed32_rvt|saed32_rvt_lsdn
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_rvt.ndm/L2
+  Source .db libs :
+    saed32rvt_dlvl_ss0p75v125c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_dlvl_ss0p75v125c_i0p95v.db
+    saed32rvt_dlvl_ss0p75vn40c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_dlvl_ss0p75vn40c_i0p95v.db
+    saed32rvt_dlvl_ff0p95v125c_i1p16v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_dlvl_ff0p95v125c_i1p16v.db
+    saed32rvt_dlvl_ff0p95vn40c_i1p16v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_dlvl_ff0p95vn40c_i1p16v.db
+
+Library : saed32_rvt|saed32_rvt_pg
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_rvt.ndm/L3
+  Source .db libs :
+    saed32rvt_pg_ss0p75v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_pg_ss0p75v125c.db
+    saed32rvt_pg_ss0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_pg_ss0p95v125c.db
+    saed32rvt_pg_ss0p75vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_pg_ss0p75vn40c.db
+    saed32rvt_pg_ss0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_pg_ss0p95vn40c.db
+    saed32rvt_pg_ff0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_pg_ff0p95v125c.db
+    saed32rvt_pg_ff1p16v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_pg_ff1p16v125c.db
+    saed32rvt_pg_ff0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_pg_ff0p95vn40c.db
+    saed32rvt_pg_ff1p16vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32rvt_pg_ff1p16vn40c.db
+
+Library : saed32_hvt|saed32_hvt_std
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_hvt.ndm/L0
+  Source .db libs :
+    saed32hvt_ss0p75v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ss0p75v125c.db
+    saed32hvt_ss0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ss0p95v125c.db
+    saed32hvt_ss0p75vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ss0p75vn40c.db
+    saed32hvt_ss0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ss0p95vn40c.db
+    saed32hvt_ff0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ff0p95v125c.db
+    saed32hvt_ff1p16v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ff1p16v125c.db
+    saed32hvt_ff0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ff0p95vn40c.db
+    saed32hvt_ff1p16vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ff1p16vn40c.db
+
+Library : saed32_hvt|saed32_hvt_lsup
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_hvt.ndm/L1
+  Source .db libs :
+    saed32hvt_ulvl_ss0p95v125c_i0p75v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ulvl_ss0p95v125c_i0p75v.db
+    saed32hvt_ulvl_ss0p95vn40c_i0p75v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ulvl_ss0p95vn40c_i0p75v.db
+    saed32hvt_ulvl_ff1p16v125c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ulvl_ff1p16v125c_i0p95v.db
+    saed32hvt_ulvl_ff1p16vn40c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_ulvl_ff1p16vn40c_i0p95v.db
+
+Library : saed32_hvt|saed32_hvt_lsdn
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_hvt.ndm/L2
+  Source .db libs :
+    saed32hvt_dlvl_ss0p75v125c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_dlvl_ss0p75v125c_i0p95v.db
+    saed32hvt_dlvl_ss0p75vn40c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_dlvl_ss0p75vn40c_i0p95v.db
+    saed32hvt_dlvl_ff0p95v125c_i1p16v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_dlvl_ff0p95v125c_i1p16v.db
+    saed32hvt_dlvl_ff0p95vn40c_i1p16v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_dlvl_ff0p95vn40c_i1p16v.db
+
+Library : saed32_hvt|saed32_hvt_pg
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_hvt.ndm/L3
+  Source .db libs :
+    saed32hvt_pg_ss0p75v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_pg_ss0p75v125c.db
+    saed32hvt_pg_ss0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_pg_ss0p95v125c.db
+    saed32hvt_pg_ss0p75vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_pg_ss0p75vn40c.db
+    saed32hvt_pg_ss0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_pg_ss0p95vn40c.db
+    saed32hvt_pg_ff0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_pg_ff0p95v125c.db
+    saed32hvt_pg_ff1p16v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_pg_ff1p16v125c.db
+    saed32hvt_pg_ff0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_pg_ff0p95vn40c.db
+    saed32hvt_pg_ff1p16vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32hvt_pg_ff1p16vn40c.db
+
+Library : saed32_lvt|saed32_lvt_std
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_lvt.ndm/L0
+  Source .db libs :
+    saed32lvt_ss0p75v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ss0p75v125c.db
+    saed32lvt_ss0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ss0p95v125c.db
+    saed32lvt_ss0p75vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ss0p75vn40c.db
+    saed32lvt_ss0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ss0p95vn40c.db
+    saed32lvt_ff0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ff0p95v125c.db
+    saed32lvt_ff1p16v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ff1p16v125c.db
+    saed32lvt_ff0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ff0p95vn40c.db
+    saed32lvt_ff1p16vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ff1p16vn40c.db
+
+Library : saed32_lvt|saed32_lvt_lsup
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_lvt.ndm/L1
+  Source .db libs :
+    saed32lvt_ulvl_ss0p95v125c_i0p75v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ulvl_ss0p95v125c_i0p75v.db
+    saed32lvt_ulvl_ss0p95vn40c_i0p75v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ulvl_ss0p95vn40c_i0p75v.db
+    saed32lvt_ulvl_ff1p16v125c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ulvl_ff1p16v125c_i0p95v.db
+    saed32lvt_ulvl_ff1p16vn40c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_ulvl_ff1p16vn40c_i0p95v.db
+
+Library : saed32_lvt|saed32_lvt_lsdn
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_lvt.ndm/L2
+  Source .db libs :
+    saed32lvt_dlvl_ss0p75v125c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_dlvl_ss0p75v125c_i0p95v.db
+    saed32lvt_dlvl_ss0p75vn40c_i0p95v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_dlvl_ss0p75vn40c_i0p95v.db
+    saed32lvt_dlvl_ff0p95v125c_i1p16v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_dlvl_ff0p95v125c_i1p16v.db
+    saed32lvt_dlvl_ff0p95vn40c_i1p16v : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_dlvl_ff0p95vn40c_i1p16v.db
+
+Library : saed32_lvt|saed32_lvt_pg
+  File path : /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_lvt.ndm/L3
+  Source .db libs :
+    saed32lvt_pg_ss0p75v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_pg_ss0p75v125c.db
+    saed32lvt_pg_ss0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_pg_ss0p95v125c.db
+    saed32lvt_pg_ss0p75vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_pg_ss0p75vn40c.db
+    saed32lvt_pg_ss0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_pg_ss0p95vn40c.db
+    saed32lvt_pg_ff0p95v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_pg_ff0p95v125c.db
+    saed32lvt_pg_ff1p16v125c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_pg_ff1p16v125c.db
+    saed32lvt_pg_ff0p95vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_pg_ff0p95vn40c.db
+    saed32lvt_pg_ff1p16vn40c : /global/gtsna_training/projects/libraries/SAED/SAED32_CES_CUSTOM_STDCELLS/db_nldm/saed32lvt_pg_ff1p16vn40c.db
+
+Library : saed32_sram_big
+  File path : /tmp/may04_gemm76/pd32_icc2/runs_lib/saed32_sram_big.ndm
+  Source .db libs :
+    saed32sram_ss0p95v125c : /home/may04/PDK_SYNOPSYS/32nm/SAED32nm_EDK_08_2025/SAED32_EDK/lib/sram/db_nldm/saed32sram_ss0p95v125c.db
+    saed32sram_ss0p95vn40c : /home/may04/PDK_SYNOPSYS/32nm/SAED32nm_EDK_08_2025/SAED32_EDK/lib/sram/db_nldm/saed32sram_ss0p95vn40c.db
+    saed32sram_ff1p16v125c : /home/may04/PDK_SYNOPSYS/32nm/SAED32nm_EDK_08_2025/SAED32_EDK/lib/sram/db_nldm/saed32sram_ff1p16v125c.db
+    saed32sram_ff1p16vn40c : /home/may04/PDK_SYNOPSYS/32nm/SAED32nm_EDK_08_2025/SAED32_EDK/lib/sram/db_nldm/saed32sram_ff1p16vn40c.db
+
+--------------------------------------------------------------------------------
+                              NETLIST INFORMATION
+--------------------------------------------------------------------------------
+
+CELL INSTANCE INFORMATION
+-----------------------------------------------------------------------------
+Cell Instance Type          Count % of         Area  % of siteAreaPerSite
+                                  total             total
+-----------------------------------------------------------------------------
+TOTAL LEAF CELLS           835296  100  4422735.959   100 unit:17448022  
+
+  Standard cells           339989   40  1725892.412    39 unit:6791002  
+  Filler cells             495231   59   828809.330    18 unit:3261180  
+  Diode cells                   0    0        0.000     0 
+  Hard macro cells             76    0  1868034.217    42 unit:7395840  
+  Soft macro cells              0    0        0.000     0 
+    Black box cells             0    0        0.000     0 
+  Analog block cells            0    0        0.000     0 
+  Pad cells                     0    0        0.000     0 
+    Flip-chip pad cells         0    0        0.000     0 
+  Cover cells                   0    0        0.000     0 
+  Flip-chip driver cells        0    0        0.000     0 
+  Corner pad cells              0    0        0.000     0 
+  Pad spacer cells              0    0        0.000     0 
+  Others                        0    0        0.000     0 
+
+Special cells                5007    0     6362.495     0 unit:25035  
+  Level shifter                 0    0        0.000     0 
+  Isolation                     0    0        0.000     0 
+  Switch                        0    0        0.000     0 
+  Always on                     0    0        0.000     0 
+  Retention                     0    0        0.000     0 
+  Tie off                    5007    0     6362.495     0 unit:25035  
+
+LVT                             0    0        0.000     0 
+HVT                             0    0        0.000     0 
+Normal VT                       0    0        0.000     0 
+Others                     835296  100  4422735.959   100 unit:17448022  
+
+Netlist cells              340065   40  3593926.629    81 unit:14186842  
+Physical only              495231   59   828809.330    18 unit:3261180  
+
+Fixed cells                    76    0  1868034.217    42 unit:7395840  
+Moveable cells             835220   99  2554701.742    57 unit:10052182  
+
+Placed cells               330446   39  1694399.142    38 unit:6667083  
+Combinational              741926   88  1708860.698    38 unit:6723986  
+Sequential                  93370   11  2713875.261    61 unit:10724036  
+Others                          0    0        0.000     0 
+
+Buffer                      82906    9   350380.708     7 unit:1378670  
+Inverter                    10084    1    16743.261     0 unit:65881  
+Buffer/inverter             92990   11   367123.969     8 unit:1444551  
+
+Spare cells                     0    0        0.000     0 
+ICG cells                      57    0      366.730     0 unit:1443  
+Flip-flop cells             93313   11  2713508.531    61 unit:10722593  
+Latch cells                     0    0        0.000     0 
+Antenna cells                   0    0        0.000     0 
+
+Mux logic                      15    0       51.845     0 unit:204  
+Double height                   0    0        0.000     0 
+Triple height                   0    0        0.000     0 
+More than triple height         0    0        0.000     0 
+
+Logic Hierarchies          0
+
+REFERENCE DESIGN INFORMATION
+----------------------------------------------------------------------------------------------
+Number of reference designs used:130  
+----------------------------------------------------------------------------------------------
+Name           Type          Count     Width    Height        Area   PinDens SiteName siteArea
+----------------------------------------------------------------------------------------------
+SHFILL3_RVT    filler       360501      0.46      1.67       0.762     2.623 unit            3
+FADDX1_HVT     lib_cell      68167      2.89      1.67       4.829     1.450 unit           19
+SHFILL1_RVT    filler        61363      0.15      1.67       0.254     7.870 unit            1
+SHFILL2_RVT    filler        56501      0.30      1.67       0.508     3.935 unit            2
+AND2X1_HVT     lib_cell      51917      1.22      1.67       2.033     2.459 unit            8
+SDFFARX1_HVT   lib_cell      45261      5.47      1.67       9.149     0.984 unit           36
+DELLN1X2_HVT   lib_cell      45000      3.04      1.67       5.083     0.787 unit           20
+DFFARX1_HVT    lib_cell      19915      4.26      1.67       7.116     0.984 unit           28
+SDFFX1_HVT     lib_cell      16411      6.84      1.67      11.436     0.700 unit           45
+SHFILL128_RVT  filler        14467     19.46      1.67      32.530     0.061 unit          128
+NBUFFX2_HVT    lib_cell      14286      1.22      1.67       2.033     1.967 unit            8
+NAND2X0_HVT    lib_cell      13515      0.91      1.67       1.525     3.279 unit            6
+NBUFFX4_HVT    lib_cell       9085      1.52      1.67       2.541     1.574 unit           10
+HADDX1_HVT     lib_cell       8167      1.98      1.67       3.304     1.816 unit           13
+INVX0_HVT      lib_cell       7843      0.76      1.67       1.271     3.148 unit            5
+NBUFFX8_HVT    lib_cell       6869      2.28      1.67       3.812     1.049 unit           15
+DFFARX2_HVT    lib_cell       5731      4.71      1.67       7.878     0.888 unit           31
+SDFFARX2_HVT   lib_cell       5556      5.78      1.67       9.657     0.932 unit           38
+TIEL_HVT       lib_cell       4893      0.76      1.67       1.271     2.361 unit            5
+NBUFFX8_RVT    lib_cell       4102      2.28      1.67       3.812     1.049 unit           15
+SHFILL64_RVT   filler         2399      9.73      1.67      16.265     0.123 unit           64
+AO22X1_HVT     lib_cell       2266      1.52      1.67       2.541     2.754 unit           10
+INVX8_RVT      lib_cell       1583      1.82      1.67       3.050     1.312 unit           12
+NBUFFX16_HVT   lib_cell       1367      3.65      1.67       6.099     0.656 unit           24
+NAND4X1_HVT    lib_cell       1025      1.82      1.67       3.050     2.295 unit           12
+NBUFFX32_HVT   lib_cell       1014      6.38      1.67      10.674     0.375 unit           42
+XNOR3X1_HVT    lib_cell        922      3.65      1.67       6.099     0.984 unit           24
+DELLN2X2_HVT   lib_cell        773      3.95      1.67       6.608     0.605 unit           26
+AO22X2_HVT     lib_cell        652      1.67      1.67       2.796     2.504 unit           11
+AO221X1_HVT    lib_cell        444      1.82      1.67       3.050     2.623 unit           12
+FADDX1_RVT     lib_cell        339      2.89      1.67       4.829     1.450 unit           19
+FADDX2_HVT     lib_cell        332      3.19      1.67       5.337     1.312 unit           21
+SDFFX1_RVT     lib_cell        329      5.17      1.67       8.641     0.926 unit           34
+INVX8_HVT      lib_cell        191      1.82      1.67       3.050     1.312 unit           12
+DELLN3X2_HVT   lib_cell        161      5.78      1.67       9.657     0.414 unit           38
+AO221X2_HVT    lib_cell        157      1.98      1.67       3.304     2.421 unit           13
+INVX2_HVT      lib_cell        139      0.91      1.67       1.525     2.623 unit            6
+AND2X2_HVT     lib_cell        130      1.37      1.67       2.287     2.186 unit            9
+INVX4_HVT      lib_cell        123      1.22      1.67       2.033     1.967 unit            8
+TIEH_HVT       lib_cell        114      0.76      1.67       1.271     2.361 unit            5
+NBUFFX32_RVT   lib_cell        113      6.38      1.67      10.674     0.375 unit           42
+NBUFFX8_LVT    lib_cell         71      2.28      1.67       3.812     1.049 unit           15
+OA221X2_HVT    lib_cell         65      1.98      1.67       3.304     2.421 unit           13
+SRAM2RW128x32  macro            64    131.41    144.54   18993.292     0.008
+NBUFFX16_RVT   lib_cell         62      3.65      1.67       6.099     0.656 unit           24
+XNOR3X2_HVT    lib_cell         60      3.80      1.67       6.354     0.944 unit           25
+OA221X1_HVT    lib_cell         53      1.82      1.67       3.050     2.623 unit           12
+IBUFFX8_HVT    lib_cell         52      2.58      1.67       4.320     0.926 unit           17
+INVX16_RVT     lib_cell         44      3.04      1.67       5.083     0.787 unit           20
+OAI221X2_HVT   lib_cell         39      2.28      1.67       3.812     2.099 unit           15
+IBUFFX2_HVT    lib_cell         35      1.52      1.67       2.541     1.574 unit           10
+AND2X4_HVT     lib_cell         34      1.67      1.67       2.796     1.789 unit           11
+INVX16_HVT     lib_cell         31      3.04      1.67       5.083     0.787 unit           20
+CGLPPRX2_HVT   lib_cell         31      3.50      1.67       5.845     1.198 unit           23
+OA21X1_HVT     lib_cell         28      1.52      1.67       2.541     2.361 unit           10
+AO222X1_HVT    lib_cell         25      1.98      1.67       3.304     2.724 unit           13
+SDFFSSRX2_HVT  lib_cell         22      5.78      1.67       9.657     1.035 unit           38
+XOR3X2_HVT     lib_cell         22      4.41      1.67       7.370     0.814 unit           29
+AND3X1_HVT     lib_cell         20      1.37      1.67       2.287     2.623 unit            9
+CGLPPRX8_HVT   lib_cell         19      4.41      1.67       7.370     0.950 unit           29
+HADDX2_HVT     lib_cell         18      2.28      1.67       3.812     1.574 unit           15
+OR2X1_HVT      lib_cell         17      1.22      1.67       2.033     2.459 unit            8
+NAND3X0_HVT    lib_cell         16      1.06      1.67       1.779     3.373 unit            7
+MUX21X1_HVT    lib_cell         14      1.98      1.67       3.304     1.816 unit           13
+IBUFFX4_HVT    lib_cell         13      1.82      1.67       3.050     1.312 unit           12
+OA222X1_HVT    lib_cell         13      1.98      1.67       3.304     2.724 unit           13
+OR3X2_HVT      lib_cell         12      1.52      1.67       2.541     2.361 unit           10
+NOR4X1_HVT     lib_cell         12      1.82      1.67       3.050     2.295 unit           12
+IBUFFX16_HVT   lib_cell         12      3.95      1.67       6.608     0.605 unit           26
+AND2X1_RVT     lib_cell         11      1.22      1.67       2.033     2.459 unit            8
+AND4X1_HVT     lib_cell         11      1.52      1.67       2.541     2.754 unit           10
+OR3X1_HVT      lib_cell         11      1.37      1.67       2.287     2.623 unit            9
+XOR3X1_HVT     lib_cell         11      4.26      1.67       7.116     0.843 unit           28
+AND3X2_HVT     lib_cell         10      1.52      1.67       2.541     2.361 unit           10
+NOR2X0_HVT     lib_cell         10      1.52      1.67       2.541     1.967 unit           10
+AOI22X2_HVT    lib_cell          9      1.98      1.67       3.304     2.119 unit           13
+FADDX2_RVT     lib_cell          9      3.19      1.67       5.337     1.312 unit           21
+HADDX1_RVT     lib_cell          9      1.98      1.67       3.304     1.816 unit           13
+AO21X1_HVT     lib_cell          9      1.52      1.67       2.541     2.361 unit           10
+NAND4X0_HVT    lib_cell          9      1.22      1.67       2.033     3.443 unit            8
+SRAM1RW64x128  macro             8    197.52    130.06   25689.909     0.010
+SDFFARX1_RVT   lib_cell          8      5.47      1.67       9.149     0.984 unit           36
+INVX1_HVT      lib_cell          8      0.76      1.67       1.271     3.148 unit            5
+OAI21X1_HVT    lib_cell          8      1.82      1.67       3.050     1.967 unit           12
+AOI221X1_HVT   lib_cell          8      2.13      1.67       3.558     2.248 unit           14
+OA22X1_HVT     lib_cell          8      1.52      1.67       2.541     2.754 unit           10
+XOR2X1_HVT     lib_cell          7      2.58      1.67       4.320     1.157 unit           17
+AOI22X1_HVT    lib_cell          6      1.82      1.67       3.050     2.295 unit           12
+AND3X4_HVT     lib_cell          6      1.82      1.67       3.050     1.967 unit           12
+INVX32_HVT     lib_cell          6      5.47      1.67       9.149     0.437 unit           36
+AND2X2_RVT     lib_cell          6      1.37      1.67       2.287     2.186 unit            9
+AND4X2_HVT     lib_cell          5      2.28      1.67       3.812     1.836 unit           15
+NAND2X2_HVT    lib_cell          5      1.67      1.67       2.796     1.789 unit           11
+OR2X2_HVT      lib_cell          5      1.37      1.67       2.287     2.186 unit            9
+CGLPPRX2_RVT   lib_cell          4      3.50      1.67       5.845     1.198 unit           23
+AOI222X1_HVT   lib_cell          4      2.28      1.67       3.812     2.361 unit           15
+AOI21X1_HVT    lib_cell          4      1.82      1.67       3.050     1.967 unit           12
+SRAM1RW256x128 macro             4    373.19    299.41  111736.067     0.002
+CGLPPRX8_RVT   lib_cell          3      4.41      1.67       7.370     0.950 unit           29
+NOR2X4_HVT     lib_cell          3      1.98      1.67       3.304     1.513 unit           13
+AO222X2_HVT    lib_cell          3      2.13      1.67       3.558     2.529 unit           14
+XNOR2X1_HVT    lib_cell          3      2.58      1.67       4.320     1.157 unit           17
+NAND3X2_HVT    lib_cell          3      1.82      1.67       3.050     1.967 unit           12
+IBUFFX32_HVT   lib_cell          2      6.99      1.67      11.691     0.342 unit           46
+OA21X2_HVT     lib_cell          2      1.67      1.67       2.796     2.146 unit           11
+OAI22X1_HVT    lib_cell          2      1.82      1.67       3.050     2.295 unit           12
+INVX0_RVT      lib_cell          2      0.76      1.67       1.271     3.148 unit            5
+OA221X2_RVT    lib_cell          2      1.98      1.67       3.304     2.421 unit           13
+OAI221X1_HVT   lib_cell          2      2.13      1.67       3.558     2.248 unit           14
+OAI222X1_HVT   lib_cell          2      2.28      1.67       3.812     2.361 unit           15
+NAND3X1_HVT    lib_cell          2      1.67      1.67       2.796     2.146 unit           11
+NOR2X1_HVT     lib_cell          1      1.52      1.67       2.541     1.967 unit           10
+NOR3X0_HVT     lib_cell          1      1.67      1.67       2.796     2.146 unit           11
+DFFX1_HVT      lib_cell          1      3.95      1.67       6.608     0.908 unit           26
+NAND2X4_HVT    lib_cell          1      1.98      1.67       3.304     1.513 unit           13
+OAI22X2_HVT    lib_cell          1      1.98      1.67       3.304     2.119 unit           13
+MUX41X1_HVT    lib_cell          1      3.34      1.67       5.591     1.610 unit           22
+NOR2X2_HVT     lib_cell          1      1.67      1.67       2.796     1.789 unit           11
+NOR3X2_HVT     lib_cell          1      1.82      1.67       3.050     1.967 unit           12
+DELLN3X2_RVT   lib_cell          1      5.78      1.67       9.657     0.414 unit           38
+SDFFASX1_HVT   lib_cell          1      6.08      1.67      10.166     0.885 unit           40
+SDFFSSRX1_RVT  lib_cell          1      5.32      1.67       8.895     1.124 unit           35
+NAND3X0_LVT    lib_cell          1      1.06      1.67       1.779     3.373 unit            7
+NAND2X1_RVT    lib_cell          1      1.52      1.67       2.541     1.967 unit           10
+SDFFASX2_HVT   lib_cell          1      6.38      1.67      10.674     0.843 unit           42
+NBUFFX2_RVT    lib_cell          1      1.22      1.67       2.033     1.967 unit            8
+NOR4X0_RVT     lib_cell          1      1.82      1.67       3.050     2.295 unit           12
+AO21X2_HVT     lib_cell          1      1.67      1.67       2.796     2.146 unit           11
+NBUFFX4_RVT    lib_cell          1      1.52      1.67       2.541     1.574 unit           10
+NOR4X1_RVT     lib_cell          1      1.82      1.67       3.050     2.295 unit           12
+
+NET INFORMATION
+------------------------------------------------------------------
+NetType                 Count FloatingNets         Vias Nets/Cells
+------------------------------------------------------------------
+Total                  515940        95224      3904138      0.618
+Signal                 509978        95224      3220972      0.611
+Power                       1            0       211752      0.000
+Ground                      1            0       158967      0.000
+Analog Signal               0            0            0      0.000
+Analog Ground               0            0            0      0.000
+Analog Power                0            0            0      0.000
+Clock                    5960            0       312447      0.007
+Tie Low                     0            0            0      0.000
+Tie High                    0            0            0      0.000
+Others                      0            0            0      0.000
+
+NET FANOUT AND PIN COUNT INFORMATION
+---------------------------------------------------
+Fanout        Netcount     netPinCount     NetCount
+---------------------------------------------------
+<2              469915     <2                 95224
+2                11297     2                 374691
+3                 1139     3                  11297
+4                 1053     4                   1139
+5                 1024     5                   1053
+6-10             17677     6-10               17208
+11-20             6518     11-20               7310
+21-30             4243     21-30               4583
+31-50             3072     31-50               3433
+51-100               0     51-100                 0
+101-500              0     101-500                0
+501-1000             0     501-1000               0
+>1000                2     >1000                  2
+
+PORT AND PIN INFORMATION
+------------------------------------------------------------------------------
+Type         Total     Input    Output     Inout      3-st     Power    Ground
+------------------------------------------------------------------------------
+Total      3062975   2547019    515899         0      5632    835296    835296
+Macro        12952      7320      5632         0      5632        76        76
+Ports           62        41        21         0         0         1         1
+------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+                              FLOORPLAN INFORMATION
+--------------------------------------------------------------------------------
+
+CORE AND CHIP AREA INFORMATION
+---------------------------
+Core Area is :  4552675.638
+Chip Area is :  4655669.238
+---------------------------
+
+SITE ROW INFORMATION
+-----------------------------------------------------------------------
+Site Name    Width    Height   Total Rows     Total Tiles          Area
+-----------------------------------------------------------------------
+unit          0.15      1.67         1276        17913764   4552675.638
+-----------------------------------------------------------------------
+
+BLOCKAGE INFORMATION
+------------------------------------------------
+Blockage Type                Count          Area
+------------------------------------------------
+Hard placement                1109     36026.072
+Soft placement                  14    356559.552
+Hard macro                       0         0.000
+Partial placement                0         0.000
+Register                         0         0.000
+Placement allow Buffer Only      0         0.000
+Placement allow RP Group Only
+                                 0         0.000
+RP Group                         0         0.000
+Category                         0         0.000
+Routing                          0         0.000
+Routing for Top                  0         0.000
+Routing For Design Rule          0         0.000
+Shaping                          0         0.000
+------------------------------------------------
+
+POWER DOMAIN INFORMATION
+--------------------------------------------------------------------
+Power Domain Name    VA Name         Primary Power Net Primary Ground Net
+--------------------------------------------------------------------
+DEFAULT_POWER_DOMAIN DEFAULT_VA      VDD               VSS
+--------------------------------------------------------------------
+
+VOLTAGE AREA INFORMATION
+-------------------------------------------------------------------------------------
+VA Name          Number             Area       Target    bbox    bbox    bbox    bbox
+              of shapes                   Utilization     llx     lly     urx     ury
+-------------------------------------------------------------------------------------
+DEFAULT_VA            1      4552675.638         1.00   12.00   12.00 2145.93 2145.47
+-------------------------------------------------------------------------------------
+
+GROUP BOUND INFORMATION
+----------------------------------------
+No Group Bound exists
+
+EXCLUSIVE MOVEBOUND INFORMATION
+----------------------------------------
+No Exclusive MoveBound exists.
+
+HARD AND SOFT MOVEBOUND INFORMATION
+----------------------------------------
+No Hard Or Soft MoveBound exists.
+
+ROUTE GUIDE INFORMATION
+------------------------------------------------
+Route Guide Type             Count          Area
+------------------------------------------------
+Extra Detour Region              0         0.000
+Over icovl CellLayers            0         0.000
+River Routing                    0         0.000
+Area Double Via                  0         0.000
+Access Preference                0         0.000
+Default                          0         0.000
+Switched Direction Only          0         0.000
+Max Patterns                     0         0.000
+Others                           0         0.000
+------------------------------------------------
+
+MULTIBIT REGISTER INFORMATION
+-----------------------------------------------
+No Multibit cells exist
+
+MULTIBIT LS/ISO CELLS INFORMATION
+-----------------------------------------------
+No Multibit cells exist
+
+RP GROUP INFORMATION
+----------------------------------------
+No RP Group exists
+
+LAYER INFORMATION
+--------------------------------------------------------------------------
+Layer Name Direction Ignored Pitch  default minWidth minSpacing    sameNet
+                                      Width                     MinSpacing
+--------------------------------------------------------------------------
+M1         Hor       NO       0.15     0.05     0.05       0.05       0.00
+M2         Ver       NO       0.15     0.06     0.06       0.06       0.06
+M3         Hor       NO       0.30     0.06     0.06       0.06       0.06
+M4         Ver       NO       0.30     0.06     0.06       0.06       0.06
+M5         Hor       NO       0.61     0.06     0.06       0.06       0.06
+M6         Ver       NO       0.61     0.06     0.06       0.06       0.06
+M7         Hor       NO       1.22     0.06     0.06       0.06       0.06
+M8         Ver       NO       1.22     0.06     0.06       0.06       0.06
+M9         Hor       YES      2.43     0.16     0.16       0.16       0.00
+MRDL       Ver       YES      4.86     2.00     2.00       2.00       0.00
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+                              ROUTING INFORMATION
+--------------------------------------------------------------------------------
+
+Total wire length = 13050479.01 micron
+Total number of wires = 3810673
+Total number of contacts = 3904138
+
+FINAL WIRING STATISTICS
+
+Signal Wiring Statistics
+
+Metal layer     Num wires  % of total#  Wire length % of total length
+PO                      0        0.00%         0.00             0.00%
+M1                 446623       12.67%    975601.86             7.92%
+M2                1611016       45.70%   3314649.79            26.91%
+M3                 938736       26.63%   3046916.87            24.74%
+M4                 220857        6.27%   1178060.84             9.57%
+M5                 107704        3.06%   1041571.16             8.46%
+M6                 116413        3.30%   1553521.45            12.61%
+M7                  73535        2.09%   1054429.74             8.56%
+M8                   9644        0.27%    144761.70             1.18%
+M9                    611        0.02%      5783.65             0.05%
+MRDL                    0        0.00%         0.00             0.00%
+
+Clock Wiring Statistics
+
+Metal layer     Num wires  % of total#  Wire length % of total length
+PO                      0        0.00%         0.00             0.00%
+M1                   3135        1.10%       479.35             0.07%
+M2                  89361       31.30%     84800.78            11.53%
+M3                 123065       43.10%    270222.90            36.76%
+M4                  61783       21.64%    226391.05            30.79%
+M5                   6193        2.17%     65210.12             8.87%
+M6                   1305        0.46%     43662.48             5.94%
+M7                    532        0.19%     22786.25             3.10%
+M8                    160        0.06%     21629.05             2.94%
+M9                      0        0.00%         0.00             0.00%
+MRDL                    0        0.00%         0.00             0.00%
+
+P/G Wiring Statistics
+
+Metal layer     Num wires  % of total#  Wire length % of total length
+PO                      0        0.00%         0.00             0.00%
+M1                   1372       12.89%   1547896.11            47.09%
+M2                   1308       12.29%    493240.54            15.01%
+M3                      0        0.00%         0.00             0.00%
+M4                      0        0.00%         0.00             0.00%
+M5                    378        3.55%     33494.27             1.02%
+M6                   7040       66.14%     40916.09             1.24%
+M7                    319        3.00%    684547.03            20.83%
+M8                    223        2.10%    478436.26            14.55%
+M9                      4        0.04%      8583.71             0.26%
+MRDL                    0        0.00%         0.00             0.00%
+
+Shape Pattern Wiring Statistics
+
+Metal layer     Num shapePatterns
+                           % of total#  Wire length % of total length
+PO                      0        0.00%         0.00             0.00%
+M1                      0        0.00%         0.00             0.00%
+M2                      0        0.00%         0.00             0.00%
+M3                      0        0.00%         0.00             0.00%
+M4                      0        0.00%         0.00             0.00%
+M5                      0        0.00%         0.00             0.00%
+M6                      0        0.00%         0.00             0.00%
+M7                      0        0.00%         0.00             0.00%
+M8                      0        0.00%         0.00             0.00%
+M9                      0        0.00%         0.00             0.00%
+MRDL                    0        0.00%         0.00             0.00%
+
+All the PG shape patterns stand for 0 shapes.
+
+Horizontal/Vertical Wire Distribution
+
+Metal layer  Hor. length  % of hor.    Ver. length  % of ver.
+PO                   0.00        0.00%         0.00        0.00%
+M1              963298.74       15.63%     12303.12        0.20%
+M2               45877.84        0.74%   3268771.94       53.12%
+M3             3029282.90       49.17%     17633.98        0.29%
+M4               11943.48        0.19%   1166117.36       18.95%
+M5             1037714.05       16.84%      3857.11        0.06%
+M6               15144.64        0.25%   1538376.81       25.00%
+M7             1048624.24       17.02%      5805.50        0.09%
+M8                3672.84        0.06%    141088.85        2.29%
+M9                5783.65        0.09%         0.00        0.00%
+MRDL                 0.00        0.00%         0.00        0.00%
+
+FINAL VIA STATISTICS
+
+Via layer    Via def name                Count        % of layer vias
+VIA1         VIA12BAR_C                         69798        4.45%
+VIA1         VIA12SQ_C                          34928        2.23%
+VIA1         VIA12SQ_C(rot)                      4188        0.27%
+VIA1         VIA12BAR                               2        0.00%
+VIA1         VIA12BAR(rot)                          2        0.00%
+VIA1         VIA12BAR_C(1X3)                    77549        4.94%
+VIA1         VIA12SQ_C(2X1)                    541807       34.52%
+VIA1         VIA12SQ_C(1X2)                    445501       28.38%
+VIA1         VIA12SQ_C(rot)(2X1)               331021       21.09%
+VIA1         VIA12SQ_C(rot)(1X2)                64419        4.10%
+VIA1         VIA12SQ(rot)(1X2)                      4        0.00%
+VIA1         VIA12SQ(1X2)                         550        0.04%
+  Double via conversion rate for layer VIA1 = 93.06% (1460851 / 1569769 vias)
+    Among them, double via conversion rate of detail route vias for layer VIA1 = 97.25% (1383302 / 1422422 vias)
+
+VIA2         VIA23SQ_C(rot)                       152        0.01%
+VIA2         VIA23SQ_C                             18        0.00%
+VIA2         VIA23LG_C(6X2)                     19977        1.32%
+VIA2         VIA23LG_C(2X2)                       111        0.01%
+VIA2         VIA23LG_C(6X1)                      9883        0.65%
+VIA2         VIA23LG_C(2X1)                        35        0.00%
+VIA2         VIA23SQ_C(rot)(1X2)              1453027       95.80%
+VIA2         VIA23SQ_C(rot)(2X1)                17396        1.15%
+VIA2         VIA23SQ_C(2X1)                     13922        0.92%
+VIA2         VIA23SQ_C(1X2)                      2211        0.15%
+  Double via conversion rate for layer VIA2 = 99.99% (1516562 / 1516732 vias)
+    Among them, double via conversion rate of detail route vias for layer VIA2 = 99.99% (1486556 / 1486726 vias)
+
+VIA3         VIA34SQ_C                             22        0.01%
+VIA3         VIA34LG_C(6X2)                     19977        5.55%
+VIA3         VIA34LG_C(2X2)                       111        0.03%
+VIA3         VIA34LG_C(6X1)                      9883        2.75%
+VIA3         VIA34LG_C(2X1)                        35        0.01%
+VIA3         VIA34SQ_C(1X2)                    301870       83.85%
+VIA3         VIA34SQ_C(2X1)                     24299        6.75%
+VIA3         VIA34SQ_C(rot)(2X1)                 2168        0.60%
+VIA3         VIA34SQ_C(rot)(1X2)                 1648        0.46%
+VIA3         VIA34SQ(rot)(1X2)                      1        0.00%
+  Double via conversion rate for layer VIA3 = 99.99% (359992 / 360014 vias)
+    Among them, double via conversion rate of detail route vias for layer VIA3 = 99.99% (329986 / 330008 vias)
+
+VIA4         VIA45SQ_C(rot)                        42        0.02%
+VIA4         VIA45LG_C(6X2)                     19977       11.33%
+VIA4         VIA45LG_C(2X2)                       111        0.06%
+VIA4         VIA45LG_C(6X1)                      9883        5.61%
+VIA4         VIA45LG_C(2X1)                        35        0.02%
+VIA4         VIA45SQ_C(rot)(1X2)               137299       77.89%
+VIA4         VIA45SQ_C(rot)(2X1)                 8270        4.69%
+VIA4         VIA45SQ_C(1X2)                       200        0.11%
+VIA4         VIA45SQ_C(2X1)                       453        0.26%
+  Double via conversion rate for layer VIA4 = 99.98% (176228 / 176270 vias)
+    Among them, double via conversion rate of detail route vias for layer VIA4 = 99.97% (146222 / 146264 vias)
+
+VIA5         VIA56LG_C                             94        0.09%
+VIA5         VIA56SQ_C                             25        0.02%
+VIA5         VIA56BAR_C                            10        0.01%
+VIA5         VIA56SQ_C(rot)                         1        0.00%
+VIA5         VIA56BAR_C(rot)                        1        0.00%
+VIA5         VIA56LG_C(6X2)                     19977       18.18%
+VIA5         VIA56LG_C(2X2)                       138        0.13%
+VIA5         VIA56LG_C(6X1)                      9883        9.00%
+VIA5         VIA56LG_C(2X1)                     13554       12.34%
+VIA5         VIA56LG_C(5X5)                       294        0.27%
+VIA5         VIA56LG_C(2X5)                        22        0.02%
+VIA5         VIA56LG_C(5X2)                       104        0.09%
+VIA5         VIA56LG_C(3X5)                         1        0.00%
+VIA5         VIA56LG_C(1X2)                         2        0.00%
+VIA5         VIA56LG_C(3X2)                        12        0.01%
+VIA5         VIA56LG_C(5X3)                         4        0.00%
+VIA5         VIA56LG_C(5X25)                     1499        1.36%
+VIA5         VIA56LG_C(5X19)                        1        0.00%
+VIA5         VIA56LG_C(5X20)                        1        0.00%
+VIA5         VIA56LG_C(5X7)                         5        0.00%
+VIA5         VIA56LG_C(5X10)                       10        0.01%
+VIA5         VIA56LG_C(2X7)                         1        0.00%
+VIA5         VIA56LG_C(5X24)                        7        0.01%
+VIA5         VIA56LG_C(5X21)                        4        0.00%
+VIA5         VIA56LG_C(5X13)                        4        0.00%
+VIA5         VIA56LG_C(5X17)                        1        0.00%
+VIA5         VIA56LG_C(5X8)                         4        0.00%
+VIA5         VIA56LG_C(5X16)                        4        0.00%
+VIA5         VIA56LG_C(5X1)                      7183        6.54%
+VIA5         VIA56LG_C(3X1)                         7        0.01%
+VIA5         VIA56SQ_C(1X2)                     47384       43.13%
+VIA5         VIA56SQ_C(2X1)                      8818        8.03%
+VIA5         VIA56SQ_C(rot)(1X2)                  456        0.42%
+VIA5         VIA56SQ_C(rot)(2X1)                  350        0.32%
+VIA5         VIA56SQ(1X2)                           1        0.00%
+  Double via conversion rate for layer VIA5 = 99.88% (109731 / 109862 vias)
+    Among them, double via conversion rate of detail route vias for layer VIA5 = 99.94% (57009 / 57046 vias)
+
+VIA6         VIA67LG_C                              9        0.01%
+VIA6         VIA67SQ_C(rot)                        16        0.01%
+VIA6         VIA67LG_C(6X2)                     19977       17.09%
+VIA6         VIA67LG_C(2X2)                       114        0.10%
+VIA6         VIA67LG_C(6X1)                     10915        9.34%
+VIA6         VIA67LG_C(2X1)                      5165        4.42%
+VIA6         VIA67LG_C(5X25)                     1196        1.02%
+VIA6         VIA67LG_C(6X5)                      1601        1.37%
+VIA6         VIA67LG_C(6X3)                        44        0.04%
+VIA6         VIA67LG_C(1X3)                         1        0.00%
+VIA6         VIA67LG_C(5X19)                        1        0.00%
+VIA6         VIA67LG_C(1X5)                         8        0.01%
+VIA6         VIA67LG_C(4X25)                      186        0.16%
+VIA6         VIA67LG_C(5X5)                        17        0.01%
+VIA6         VIA67LG_C(1X2)                         4        0.00%
+VIA6         VIA67LG_C(3X25)                       80        0.07%
+VIA6         VIA67LG_C(3X5)                         3        0.00%
+VIA6         VIA67LG_C(3X2)                         2        0.00%
+VIA6         VIA67LG_C(4X2)                         4        0.00%
+VIA6         VIA67LG_C(5X24)                        5        0.00%
+VIA6         VIA67LG_C(5X1)                         7        0.01%
+VIA6         VIA67LG_C(4X1)                       134        0.11%
+VIA6         VIA67LG_C(4X21)                        1        0.00%
+VIA6         VIA67LG_C(4X13)                        1        0.00%
+VIA6         VIA67LG_C(4X5)                         6        0.01%
+VIA6         VIA67LG_C(5X21)                        3        0.00%
+VIA6         VIA67LG_C(5X13)                        3        0.00%
+VIA6         VIA67LG_C(5X2)                         6        0.01%
+VIA6         VIA67LG_C(4X17)                        1        0.00%
+VIA6         VIA67LG_C(5X8)                         2        0.00%
+VIA6         VIA67LG_C(5X16)                        2        0.00%
+VIA6         VIA67LG_C(4X8)                         1        0.00%
+VIA6         VIA67LG_C(4X16)                        1        0.00%
+VIA6         VIA67LG_C(4X24)                        1        0.00%
+VIA6         VIA67LG_C(3X8)                         1        0.00%
+VIA6         VIA67LG_C(3X16)                        1        0.00%
+VIA6         VIA67LG_C(3X24)                        1        0.00%
+VIA6         VIA67LG_C(6X4)                        39        0.03%
+VIA6         VIA67LG_C(1X25)                       37        0.03%
+VIA6         VIA67LG_C(3X1)                       270        0.23%
+VIA6         VIA67SQ_C(rot)(1X2)                72325       61.88%
+VIA6         VIA67SQ_C(2X1)                       321        0.27%
+VIA6         VIA67SQ_C(rot)(2X1)                 4341        3.71%
+VIA6         VIA67SQ_C(1X2)                        29        0.02%
+  Double via conversion rate for layer VIA6 = 99.98% (116857 / 116882 vias)
+    Among them, double via conversion rate of detail route vias for layer VIA6 = 99.98% (77016 / 77032 vias)
+
+VIA7         VIA78SQ_C                              1        0.00%
+VIA7         VIA78LG_C(6X25)                    34931       65.24%
+VIA7         VIA78LG_C(6X16)                      638        1.19%
+VIA7         VIA78LG_C(5X25)                      990        1.85%
+VIA7         VIA78LG_C(4X25)                      226        0.42%
+VIA7         VIA78LG_C(5X5)                        12        0.02%
+VIA7         VIA78LG_C(5X2)                         9        0.02%
+VIA7         VIA78LG_C(2X2)                         2        0.00%
+VIA7         VIA78LG_C(3X25)                       80        0.15%
+VIA7         VIA78LG_C(3X5)                         2        0.00%
+VIA7         VIA78LG_C(2X25)                       47        0.09%
+VIA7         VIA78LG_C(5X1)                         6        0.01%
+VIA7         VIA78LG_C(4X1)                         2        0.00%
+VIA7         VIA78LG_C(2X1)                      3231        6.03%
+VIA7         VIA78LG_C(4X21)                        1        0.00%
+VIA7         VIA78LG_C(4X13)                        1        0.00%
+VIA7         VIA78LG_C(4X2)                         2        0.00%
+VIA7         VIA78LG_C(4X5)                         4        0.01%
+VIA7         VIA78LG_C(5X21)                        3        0.01%
+VIA7         VIA78LG_C(5X13)                        3        0.01%
+VIA7         VIA78LG_C(4X17)                        1        0.00%
+VIA7         VIA78LG_C(5X8)                         2        0.00%
+VIA7         VIA78LG_C(5X16)                        2        0.00%
+VIA7         VIA78LG_C(5X24)                        4        0.01%
+VIA7         VIA78LG_C(4X8)                         1        0.00%
+VIA7         VIA78LG_C(4X16)                        1        0.00%
+VIA7         VIA78LG_C(4X24)                        1        0.00%
+VIA7         VIA78LG_C(3X8)                         1        0.00%
+VIA7         VIA78LG_C(3X16)                        1        0.00%
+VIA7         VIA78LG_C(3X24)                        1        0.00%
+VIA7         VIA78LG_C(1X25)                       37        0.07%
+VIA7         VIA78SQ_C(1X2)                     11407       21.31%
+VIA7         VIA78SQ_C(2X1)                      1727        3.23%
+VIA7         VIA78SQ_C(rot)(2X1)                  158        0.30%
+VIA7         VIA78SQ_C(rot)(1X2)                    4        0.01%
+  Double via conversion rate for layer VIA7 = 100.00% (53538 / 53539 vias)
+    Among them, double via conversion rate of detail route vias for layer VIA7 = 99.99% (13296 / 13297 vias)
+
+VIA8         VIA89_C(12X12)                         8        0.75%
+VIA8         VIA89_C(12X18)                       438       40.93%
+VIA8         VIA89_C(rot)(2X1)                    617       57.66%
+VIA8         VIA89(rot)(1X2)                        7        0.65%
+  Double via conversion rate for layer VIA8 = 100.00% (1070 / 1070 vias)
+    Among them, double via conversion rate of detail route vias for layer VIA8 = 100.00% (624 / 624 vias)
+
+
+Custom Via Statistics
+
+No custom vias found in the design.
+Overall double via conversion rate = 97.20%
+  Among them, overall double via conversion rate of detail route vias = 98.88% (3494011 / 3533419 vias)
+  *Detail route vias are vias whose shape_use is detail_route.
+
+Via Matrix Statistics
+
+No via matrices found in the design.
+
+FINAL DRC STATISTICS
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	3
+Total number of nets = 515940, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+	Short : 3
+Total number of DRCs = 3
+Total number of antenna violations = 0
+Total number of tie to rail violations = not checked
+1

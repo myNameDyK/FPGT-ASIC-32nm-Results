@@ -1,0 +1,2 @@
+PASS
+macro đặt + khoá: 76/76, SRAM xoay 90°=0, util=0.5125 (<= 0.80)

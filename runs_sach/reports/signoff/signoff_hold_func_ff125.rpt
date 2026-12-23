@@ -1,0 +1,831 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 20
+        -report_by design
+Design : gemm_io
+Version: W-2024.09
+Date   : Wed Dec 23 12:44:51 2026
+****************************************
+Information: Timer using 'SI, Timing Window Analysis, CRPR'. (TIM-050)
+
+  Startpoint: gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_26__u_processing_element_o_feature_value_reg_3_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_portable_product_reg_3_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.15      0.15
+
+  gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_26__u_processing_element_o_feature_value_reg_3_/CLK (DFFARX2_HVT)
+                                                   0.00      0.15 r
+  gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_26__u_processing_element_o_feature_value_reg_3_/Q (DFFARX2_HVT)
+                                                   0.09      0.24 r
+  gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_mult_44_S2_ctmi_7002/Y (AND2X1_HVT)
+                                                   0.03      0.27 r
+  gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_mult_44_S2_U_82/S (FADDX1_HVT)
+                                                   0.04      0.30 f
+  gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_mult_44_S2_U_128/S (FADDX1_HVT)
+                                                   0.03      0.34 f
+  gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_portable_product_reg_3_/D (SDFFX1_HVT)
+                                                  -0.00      0.34 f
+  data arrival time                                          0.34
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.26      0.26
+  clock reconvergence pessimism                   -0.00      0.26
+  gemm_core_mesh_g_pe_row_30__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_portable_product_reg_3_/CLK (SDFFX1_HVT)
+                                                   0.00      0.26 r
+  clock uncertainty                                0.10      0.36
+  library hold time                               -0.02      0.34
+  data required time                                         0.34
+  ------------------------------------------------------------------------
+  data required time                                         0.34
+  data arrival time                                         -0.34
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_portable_product_reg_7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_o_partial_sum_reg_10_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.17      0.17
+
+  gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_portable_product_reg_7_/CLK (SDFFX1_HVT)
+                                                   0.00      0.17 r
+  gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_portable_product_reg_7_/Q (SDFFX1_HVT)
+                                                   0.07      0.24 f
+  gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_add_45_U_25/CO (FADDX1_HVT)
+                                                   0.04      0.28 f
+  gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_add_45_U_27/CO (FADDX1_HVT)
+                                                   0.03      0.31 f
+  gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_add_45_U_30/CO (FADDX1_HVT)
+                                                   0.03      0.34 f
+  gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_add_45_U_32/S (FADDX1_HVT)
+                                                   0.04      0.38 r
+  gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_o_partial_sum_reg_10_/D (SDFFARX1_HVT)
+                                                  -0.00      0.38 r
+  data arrival time                                          0.38
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.30      0.30
+  clock reconvergence pessimism                   -0.00      0.29
+  gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_o_partial_sum_reg_10_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.29 r
+  clock uncertainty                                0.10      0.39
+  library hold time                               -0.01      0.38
+  data required time                                         0.38
+  ------------------------------------------------------------------------
+  data required time                                         0.38
+  data arrival time                                         -0.38
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_13__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_13__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_14_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.21      0.21
+
+  gemm_core_mesh_g_pe_row_13__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_7_/CLK (SDFFARX2_HVT)
+                                                   0.00      0.21 r
+  gemm_core_mesh_g_pe_row_13__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_7_/Q (SDFFARX2_HVT)
+                                                   0.10      0.31 r
+  gemm_core_mesh_g_pe_row_13__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_mult_44_S2_ctmi_7192/Y (AND2X1_HVT)
+                                                   0.03      0.34 r
+  gemm_core_mesh_g_pe_row_13__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_mult_44_S2_U_155/S (FADDX1_HVT)
+                                                   0.04      0.37 f
+  gemm_core_mesh_g_pe_row_13__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_14_/D (SDFFX1_HVT)
+                                                  -0.00      0.37 f
+  data arrival time                                          0.37
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.29      0.29
+  clock reconvergence pessimism                   -0.00      0.29
+  gemm_core_mesh_g_pe_row_13__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_14_/CLK (SDFFX1_HVT)
+                                                   0.00      0.29 r
+  clock uncertainty                                0.10      0.39
+  library hold time                               -0.02      0.37
+  data required time                                         0.37
+  ------------------------------------------------------------------------
+  data required time                                         0.37
+  data arrival time                                         -0.37
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_3_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.20      0.20
+
+  gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_2_/CLK (SDFFARX2_HVT)
+                                                   0.00      0.20 r
+  gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_2_/Q (SDFFARX2_HVT)
+                                                   0.09      0.29 r
+  gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_mult_44_S2_ctmi_7132/Y (AND2X1_HVT)
+                                                   0.02      0.31 r
+  gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_mult_44_S2_U_81/SO (HADDX1_HVT)
+                                                   0.03      0.33 r
+  gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_mult_44_S2_U_128/S (FADDX1_HVT)
+                                                   0.04      0.37 f
+  gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_3_/D (SDFFX1_HVT)
+                                                  -0.00      0.37 f
+  data arrival time                                          0.37
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.29      0.29
+  clock reconvergence pessimism                   -0.00      0.28
+  gemm_core_mesh_g_pe_row_3__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_3_/CLK (SDFFX1_HVT)
+                                                   0.00      0.28 r
+  clock uncertainty                                0.10      0.38
+  library hold time                               -0.02      0.37
+  data required time                                         0.37
+  ------------------------------------------------------------------------
+  data required time                                         0.37
+  data arrival time                                         -0.37
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_r_weight_value_reg_2_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_portable_product_reg_3_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.20      0.20
+
+  gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_r_weight_value_reg_2_/CLK (SDFFARX2_HVT)
+                                                   0.00      0.20 r
+  gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_r_weight_value_reg_2_/Q (SDFFARX2_HVT)
+                                                   0.09      0.29 r
+  gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_mult_44_S2_ctmi_6868/Y (AND2X1_HVT)
+                                                   0.02      0.31 r
+  gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_mult_44_S2_U_81/SO (HADDX1_HVT)
+                                                   0.03      0.34 r
+  gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_mult_44_S2_U_128/S (FADDX1_HVT)
+                                                   0.03      0.37 f
+  gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_portable_product_reg_3_/D (SDFFX1_HVT)
+                                                  -0.00      0.37 f
+  data arrival time                                          0.37
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.29      0.29
+  clock reconvergence pessimism                   -0.00      0.29
+  gemm_core_mesh_g_pe_row_7__genblk1_u_processing_element_row_g_pe_column_31__u_processing_element_portable_product_reg_3_/CLK (SDFFX1_HVT)
+                                                   0.00      0.29 r
+  clock uncertainty                                0.10      0.39
+  library hold time                               -0.02      0.37
+  data required time                                         0.37
+  ------------------------------------------------------------------------
+  data required time                                         0.37
+  data arrival time                                         -0.37
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_11__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_r_weight_value_reg_7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_11__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_portable_product_reg_14_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.21      0.21
+
+  gemm_core_mesh_g_pe_row_11__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_r_weight_value_reg_7_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.21 r
+  gemm_core_mesh_g_pe_row_11__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_r_weight_value_reg_7_/Q (SDFFARX1_HVT)
+                                                   0.07      0.28 r
+  ropt_mt_inst_145031/Y (NBUFFX2_HVT)              0.03      0.31 r
+  gemm_core_mesh_g_pe_row_11__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_mult_44_S2_ctmi_7126/Y (AND2X1_HVT)
+                                                   0.03      0.33 r
+  gemm_core_mesh_g_pe_row_11__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_mult_44_S2_U_155/S (FADDX1_HVT)
+                                                   0.03      0.37 f
+  gemm_core_mesh_g_pe_row_11__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_portable_product_reg_14_/D (SDFFX1_HVT)
+                                                  -0.00      0.37 f
+  data arrival time                                          0.37
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.29      0.29
+  clock reconvergence pessimism                   -0.00      0.28
+  gemm_core_mesh_g_pe_row_11__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_portable_product_reg_14_/CLK (SDFFX1_HVT)
+                                                   0.00      0.28 r
+  clock uncertainty                                0.10      0.38
+  library hold time                               -0.02      0.37
+  data required time                                         0.37
+  ------------------------------------------------------------------------
+  data required time                                         0.37
+  data arrival time                                         -0.37
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_6__u_processing_element_r_partial_sum_d1_reg_17_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_6__u_processing_element_o_partial_sum_reg_19_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.15      0.15
+
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_6__u_processing_element_r_partial_sum_d1_reg_17_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.15 r
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_6__u_processing_element_r_partial_sum_d1_reg_17_/Q (SDFFARX1_HVT)
+                                                   0.08      0.23 f
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_6__u_processing_element_add_45_U_52/CO (FADDX1_HVT)
+                                                   0.03      0.27 f
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_6__u_processing_element_add_45_U_55/S (FADDX1_HVT)
+                                                   0.04      0.31 r
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_6__u_processing_element_o_partial_sum_reg_19_/D (SDFFARX1_HVT)
+                                                  -0.00      0.31 r
+  data arrival time                                          0.31
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.22      0.22
+  clock reconvergence pessimism                   -0.00      0.22
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_6__u_processing_element_o_partial_sum_reg_19_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.22 r
+  clock uncertainty                                0.10      0.32
+  library hold time                               -0.02      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.31
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_r_partial_sum_d1_reg_5_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_o_partial_sum_reg_5_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.16      0.16
+
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_r_partial_sum_d1_reg_5_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.16 r
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_r_partial_sum_d1_reg_5_/Q (SDFFARX1_HVT)
+                                                   0.08      0.24 r
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_add_45_U_20/S (FADDX1_HVT)
+                                                   0.04      0.28 r
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_o_partial_sum_reg_5_/D (SDFFARX1_HVT)
+                                                  -0.00      0.28 r
+  data arrival time                                          0.28
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.20      0.20
+  clock reconvergence pessimism                   -0.01      0.20
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_o_partial_sum_reg_5_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.20 r
+  clock uncertainty                                0.10      0.30
+  library hold time                               -0.02      0.28
+  data required time                                         0.28
+  ------------------------------------------------------------------------
+  data required time                                         0.28
+  data arrival time                                         -0.28
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_r_weight_value_reg_1_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_portable_product_reg_1_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.23      0.23
+
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_r_weight_value_reg_1_/CLK (SDFFARX2_HVT)
+                                                   0.00      0.23 r
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_r_weight_value_reg_1_/Q (SDFFARX2_HVT)
+                                                   0.10      0.32 r
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_mult_44_S2_ctmi_7255/Y (AND2X1_HVT)
+                                                   0.02      0.35 r
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_mult_44_S2_U_123/SO (HADDX1_HVT)
+                                                   0.02      0.37 r
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_portable_product_reg_1_/D (SDFFX1_HVT)
+                                                  -0.00      0.37 r
+  data arrival time                                          0.37
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.29      0.29
+  clock reconvergence pessimism                   -0.00      0.29
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_portable_product_reg_1_/CLK (SDFFX1_HVT)
+                                                   0.00      0.29 r
+  clock uncertainty                                0.10      0.39
+  library hold time                               -0.02      0.37
+  data required time                                         0.37
+  ------------------------------------------------------------------------
+  data required time                                         0.37
+  data arrival time                                         -0.37
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_5__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_5__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_14_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.23      0.23
+
+  gemm_core_mesh_g_pe_row_5__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_7_/CLK (SDFFARX2_HVT)
+                                                   0.00      0.23 r
+  gemm_core_mesh_g_pe_row_5__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_r_weight_value_reg_7_/Q (SDFFARX2_HVT)
+                                                   0.09      0.32 r
+  gemm_core_mesh_g_pe_row_5__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_mult_44_S2_ctmi_7192/Y (AND2X2_HVT)
+                                                   0.03      0.35 r
+  gemm_core_mesh_g_pe_row_5__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_mult_44_S2_U_155/S (FADDX1_HVT)
+                                                   0.05      0.40 f
+  gemm_core_mesh_g_pe_row_5__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_14_/D (SDFFX1_HVT)
+                                                   0.00      0.40 f
+  data arrival time                                          0.40
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.32      0.32
+  clock reconvergence pessimism                   -0.00      0.32
+  gemm_core_mesh_g_pe_row_5__genblk1_u_processing_element_row_g_pe_column_28__u_processing_element_portable_product_reg_14_/CLK (SDFFX1_HVT)
+                                                   0.00      0.32 r
+  clock uncertainty                                0.10      0.42
+  library hold time                               -0.02      0.40
+  data required time                                         0.40
+  ------------------------------------------------------------------------
+  data required time                                         0.40
+  data arrival time                                         -0.40
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_2__u_processing_element_o_feature_value_reg_1_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_portable_product_reg_1_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.16      0.16
+
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_2__u_processing_element_o_feature_value_reg_1_/CLK (DFFARX2_HVT)
+                                                   0.00      0.16 r
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_2__u_processing_element_o_feature_value_reg_1_/Q (DFFARX2_HVT)
+                                                   0.09      0.25 r
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_mult_44_S2_ctmi_6596/Y (AND2X1_HVT)
+                                                   0.02      0.27 r
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_mult_44_S2_U_123/SO (HADDX1_HVT)
+                                                   0.02      0.29 r
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_portable_product_reg_1_/D (SDFFX1_HVT)
+                                                   0.00      0.29 r
+  data arrival time                                          0.29
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.21      0.21
+  clock reconvergence pessimism                   -0.00      0.21
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_portable_product_reg_1_/CLK (SDFFX1_HVT)
+                                                   0.00      0.21 r
+  clock uncertainty                                0.10      0.31
+  library hold time                               -0.02      0.29
+  data required time                                         0.29
+  ------------------------------------------------------------------------
+  data required time                                         0.29
+  data arrival time                                         -0.29
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_20__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_o_feature_value_reg_0_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_20__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_o_feature_value_reg_0_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.17      0.17
+
+  gemm_core_mesh_g_pe_row_20__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_o_feature_value_reg_0_/CLK (DFFARX1_HVT)
+                                                   0.00      0.17 r
+  gemm_core_mesh_g_pe_row_20__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_o_feature_value_reg_0_/Q (DFFARX1_HVT)
+                                                   0.09      0.25 r
+  HFSBUF_217_12464/Y (DELLN1X2_HVT)                0.09      0.35 r
+  gemm_core_mesh_g_pe_row_20__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_o_feature_value_reg_0_/D (DFFARX2_HVT)
+                                                   0.00      0.35 r
+  data arrival time                                          0.35
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.25      0.25
+  clock reconvergence pessimism                   -0.00      0.25
+  gemm_core_mesh_g_pe_row_20__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_o_feature_value_reg_0_/CLK (DFFARX2_HVT)
+                                                   0.00      0.25 r
+  clock uncertainty                                0.10      0.35
+  library hold time                               -0.00      0.34
+  data required time                                         0.34
+  ------------------------------------------------------------------------
+  data required time                                         0.34
+  data arrival time                                         -0.35
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_r_partial_sum_d1_reg_18_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_o_partial_sum_reg_19_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.15      0.15
+
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_r_partial_sum_d1_reg_18_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.15 r
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_r_partial_sum_d1_reg_18_/Q (SDFFARX1_HVT)
+                                                   0.08      0.23 r
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_add_45_U_55/S (FADDX1_HVT)
+                                                   0.04      0.27 f
+  copt_h_inst_106687/Y (NBUFFX2_HVT)               0.02      0.28 f
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_o_partial_sum_reg_19_/D (SDFFARX1_HVT)
+                                                   0.00      0.28 f
+  data arrival time                                          0.28
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.21      0.21
+  clock reconvergence pessimism                   -0.02      0.20
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_24__u_processing_element_o_partial_sum_reg_19_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.20 r
+  clock uncertainty                                0.10      0.30
+  library hold time                               -0.02      0.28
+  data required time                                         0.28
+  ------------------------------------------------------------------------
+  data required time                                         0.28
+  data arrival time                                         -0.28
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_align_output_column_7__genblk1_r_output_delay_reg_23__12_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_1__part_7__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.16      0.16
+
+  gemm_core_mesh_g_align_output_column_7__genblk1_r_output_delay_reg_23__12_/CLK (DFFARX1_HVT)
+                                                   0.00      0.16 r
+  gemm_core_mesh_g_align_output_column_7__genblk1_r_output_delay_reg_23__12_/Q (DFFARX1_HVT)
+                                                   0.08      0.24 r
+  gemm_core_add_58_G8_U_43/S (FADDX1_RVT)          0.04      0.28 f
+  HFSBUF_52_6879/Y (NBUFFX32_HVT)                  0.03      0.31 f
+  gemm_core_accumulator_bank_1__part_7__d_m/I2[12] (SRAM2RW128x32)
+                                                   0.03      0.33 f
+  data arrival time                                          0.33
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.19      0.19
+  clock reconvergence pessimism                   -0.01      0.18
+  gemm_core_accumulator_bank_1__part_7__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00      0.18 r
+  clock uncertainty                                0.10      0.28
+  library hold time                                0.05      0.33
+  data required time                                         0.33
+  ------------------------------------------------------------------------
+  data required time                                         0.33
+  data arrival time                                         -0.33
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_22__u_processing_element_o_feature_value_reg_1_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_23__u_processing_element_portable_product_reg_1_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.14      0.14
+
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_22__u_processing_element_o_feature_value_reg_1_/CLK (DFFARX1_HVT)
+                                                   0.00      0.14 r
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_22__u_processing_element_o_feature_value_reg_1_/Q (DFFARX1_HVT)
+                                                   0.08      0.23 r
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_23__u_processing_element_mult_44_S2_ctmi_6662/Y (AND2X1_HVT)
+                                                   0.02      0.25 r
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_23__u_processing_element_mult_44_S2_U_123/SO (HADDX1_HVT)
+                                                   0.02      0.27 r
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_23__u_processing_element_portable_product_reg_1_/D (SDFFX1_HVT)
+                                                  -0.00      0.27 r
+  data arrival time                                          0.27
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.20      0.20
+  clock reconvergence pessimism                   -0.01      0.19
+  gemm_core_mesh_g_pe_row_21__genblk1_u_processing_element_row_g_pe_column_23__u_processing_element_portable_product_reg_1_/CLK (SDFFX1_HVT)
+                                                   0.00      0.19 r
+  clock uncertainty                                0.10      0.29
+  library hold time                               -0.02      0.27
+  data required time                                         0.27
+  ------------------------------------------------------------------------
+  data required time                                         0.27
+  data arrival time                                         -0.27
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_o_feature_value_reg_5_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_o_feature_value_reg_5_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.26      0.26
+
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_o_feature_value_reg_5_/CLK (DFFARX1_HVT)
+                                                   0.00      0.26 r
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_29__u_processing_element_o_feature_value_reg_5_/Q (DFFARX1_HVT)
+                                                   0.07      0.33 r
+  copt_gre_mt_inst_120405/Y (NBUFFX4_HVT)          0.03      0.36 r
+  ropt_h_inst_147748/Y (DELLN1X2_HVT)              0.08      0.44 r
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_o_feature_value_reg_5_/D (DFFARX1_HVT)
+                                                  -0.00      0.44 r
+  data arrival time                                          0.44
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.37      0.37
+  clock reconvergence pessimism                   -0.03      0.34
+  gemm_core_mesh_g_pe_row_6__genblk1_u_processing_element_row_g_pe_column_30__u_processing_element_o_feature_value_reg_5_/CLK (DFFARX1_HVT)
+                                                   0.00      0.34 r
+  clock uncertainty                                0.10      0.44
+  library hold time                               -0.00      0.44
+  data required time                                         0.44
+  ------------------------------------------------------------------------
+  data required time                                         0.44
+  data arrival time                                         -0.44
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_align_output_column_29__genblk1_r_output_delay_reg_1__0_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_accumulator_bank_1__part_29__d_m (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.19      0.19
+
+  gemm_core_mesh_g_align_output_column_29__genblk1_r_output_delay_reg_1__0_/CLK (DFFARX1_HVT)
+                                                   0.00      0.19 r
+  gemm_core_mesh_g_align_output_column_29__genblk1_r_output_delay_reg_1__0_/Q (DFFARX1_HVT)
+                                                   0.08      0.27 r
+  gemm_core_add_58_G30_U_13/SO (HADDX1_HVT)        0.04      0.31 f
+  ZBUF_61_inst_32792/Y (NBUFFX32_HVT)              0.03      0.34 f
+  copt_gre_mt_inst_141019/Y (NBUFFX8_HVT)          0.10      0.44 f
+  gemm_core_accumulator_bank_1__part_29__d_m/I2[0] (SRAM2RW128x32)
+                                                  -0.00      0.44 f
+  data arrival time                                          0.44
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.28      0.28
+  clock reconvergence pessimism                   -0.00      0.28
+  gemm_core_accumulator_bank_1__part_29__d_m/CE2 (SRAM2RW128x32)
+                                                   0.00      0.28 r
+  clock uncertainty                                0.10      0.38
+  library hold time                                0.05      0.44
+  data required time                                         0.44
+  ------------------------------------------------------------------------
+  data required time                                         0.44
+  data arrival time                                         -0.44
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_r_partial_sum_d1_reg_7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_o_partial_sum_reg_7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.16      0.16
+
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_r_partial_sum_d1_reg_7_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.16 r
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_r_partial_sum_d1_reg_7_/Q (SDFFARX1_HVT)
+                                                   0.08      0.24 r
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_add_45_U_25/S (FADDX1_HVT)
+                                                   0.04      0.28 r
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_o_partial_sum_reg_7_/D (SDFFARX1_HVT)
+                                                  -0.00      0.28 r
+  data arrival time                                          0.28
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.20      0.20
+  clock reconvergence pessimism                   -0.01      0.20
+  gemm_core_mesh_g_pe_row_9__genblk1_u_processing_element_row_g_pe_column_7__u_processing_element_o_partial_sum_reg_7_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.20 r
+  clock uncertainty                                0.10      0.30
+  library hold time                               -0.02      0.28
+  data required time                                         0.28
+  ------------------------------------------------------------------------
+  data required time                                         0.28
+  data arrival time                                         -0.28
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_portable_product_reg_5_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_o_partial_sum_reg_7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.14      0.14
+
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_portable_product_reg_5_/CLK (SDFFX1_HVT)
+                                                   0.00      0.14 r
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_portable_product_reg_5_/Q (SDFFX1_HVT)
+                                                   0.07      0.21 f
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_add_45_U_20/CO (FADDX1_HVT)
+                                                   0.03      0.25 f
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_add_45_U_22/CO (FADDX1_HVT)
+                                                   0.03      0.28 f
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_add_45_U_25/S (FADDX1_HVT)
+                                                   0.04      0.32 r
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_o_partial_sum_reg_7_/D (SDFFARX1_HVT)
+                                                  -0.00      0.32 r
+  data arrival time                                          0.32
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.23      0.23
+  clock reconvergence pessimism                   -0.00      0.23
+  gemm_core_mesh_g_pe_row_22__genblk1_u_processing_element_row_g_pe_column_25__u_processing_element_o_partial_sum_reg_7_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.23 r
+  clock uncertainty                                0.10      0.33
+  library hold time                               -0.02      0.31
+  data required time                                         0.31
+  ------------------------------------------------------------------------
+  data required time                                         0.31
+  data arrival time                                         -0.32
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_16__u_processing_element_r_partial_sum_d1_reg_18_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_16__u_processing_element_o_partial_sum_reg_19_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.14      0.14
+
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_16__u_processing_element_r_partial_sum_d1_reg_18_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.14 r
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_16__u_processing_element_r_partial_sum_d1_reg_18_/Q (SDFFARX1_HVT)
+                                                   0.08      0.22 r
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_16__u_processing_element_add_45_U_55/S (FADDX1_HVT)
+                                                   0.03      0.26 f
+  copt_h_inst_107744/Y (NBUFFX4_HVT)               0.02      0.27 f
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_16__u_processing_element_o_partial_sum_reg_19_/D (SDFFARX1_HVT)
+                                                   0.00      0.27 f
+  data arrival time                                          0.27
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.20      0.20
+  clock reconvergence pessimism                   -0.01      0.19
+  gemm_core_mesh_g_pe_row_17__genblk1_u_processing_element_row_g_pe_column_16__u_processing_element_o_partial_sum_reg_19_/CLK (SDFFARX1_HVT)
+                                                   0.00      0.19 r
+  clock uncertainty                                0.10      0.29
+  library hold time                               -0.02      0.27
+  data required time                                         0.27
+  ------------------------------------------------------------------------
+  data required time                                         0.27
+  data arrival time                                         -0.27
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+1

@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 15:37:16 2026
+****************************************
+
+Number of ports:                           62
+Number of nets:                        330051
+Number of cells:                       249398
+Number of combinational cells:         156028
+Number of sequential cells:             93370
+Number of macros/black boxes:              76
+Number of buf/inv:                       7326
+Number of references:                     112
+
+Combinational area:                 516529.38
+Buf/Inv area:                         9321.24
+Noncombinational area:              803093.52
+Macro/Black Box area:              1868034.22
+
+Total cell area:                   3187657.11
+1

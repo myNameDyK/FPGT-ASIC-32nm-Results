@@ -1,0 +1,91 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : gemm_io
+Version: W-2024.09
+Date   : Wed Dec 23 12:44:52 2026
+****************************************
+Information: Activity propagation will be performed for scenario func_ss125.
+Information: Doing activity propagation for mode 'func' and corner 'ss125' with effort level 'medium'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_ss125 (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Running switching activity propagation with 16 threads!
+
+ **** Information : No. of simulation cycles = 7 ****
+Mode: func
+Corner: ss125
+Scenario: func_ss125
+Voltage: 0.95
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+Warning: While computing leakage for instance 'xofiller!SHFILL2_RVT!x5239360y5052400', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL3_RVT!x17361360y1875600', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL3_RVT!x5280400y5052400', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL3_RVT!x1927280y13663200', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL3_RVT!x5284960y5052400', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL2_RVT!x5327520y5052400', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL3_RVT!x5360960y5052400', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL2_RVT!x1931840y13663200', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL3_RVT!x5365520y5052400', mismatches in operating condition settings have been found in the design. (POW-039)
+Warning: While computing leakage for instance 'xofiller!SHFILL3_RVT!x10541120y9583520', mismatches in operating condition settings have been found in the design. (POW-039)
+Note - message 'POW-039' limit (10) exceeded. Remainder will be suppressed.
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_4__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_o_partial_sum_reg_16_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.044041 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_r_partial_sum_d1_reg_19_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.037270 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_4__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_o_partial_sum_reg_15_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.044041 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_r_partial_sum_d1_reg_18_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.037270 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_4__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_o_partial_sum_reg_14_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.044041 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_r_partial_sum_d1_reg_17_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.037270 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_4__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_o_partial_sum_reg_13_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.044041 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_r_partial_sum_d1_reg_16_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.037270 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_4__genblk1_u_processing_element_row_g_pe_column_3__u_processing_element_o_partial_sum_reg_12_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.044041 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gemm_core_mesh_g_pe_row_12__genblk1_u_processing_element_row_g_pe_column_27__u_processing_element_r_partial_sum_d1_reg_15_ for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.037270 (POW-046)
+Note - message 'POW-046' limit (10) exceeded. Remainder will be suppressed.
+Warning: Rise-Fall toggles on pin copt_h_inst_55169/Y are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Fall toggles on pin gemm_core_weight_ram_rsel_reg_0_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Rise-Fall toggles on pin copt_h_inst_91569/Y are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin ctmTdsLR_1_44221/Y are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin copt_h_inst_94904/Y are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin ropt_mt_inst_147105/Y are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Fall toggles on pin gemm_core_feature_ram_rsel_reg_0_/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Rise-Fall toggles on pin ropt_mt_inst_149441/Y are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin gemm_core_ctmi_94815/Y are impossible given input states; converted to zero toggles. (POW-069)
+Warning: Rise-Fall toggles on pin HFSINV_15098_15955/Y are impossible given input states; converted to zero toggles. (POW-069)
+Note - message 'POW-069' limit (10) exceeded. Remainder will be suppressed.
+
+  Cell Internal Power    = 5.61e+10 pW ( 80.5%)
+  Net Switching Power    = 1.36e+10 pW ( 19.5%)
+Total Dynamic Power      = 6.96e+10 pW (100.0%)
+
+Cell Leakage Power       = 3.41e+10 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    1.13e+10               3.24e+07               0.00e+00               1.13e+10    ( 10.9%)         
+black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+clock_network             4.37e+10               1.12e+10               4.66e+09               5.96e+10    ( 57.5%)        i
+register                  3.07e+08               1.04e+07               1.39e+10               1.42e+10    ( 13.7%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             7.62e+08               2.35e+09               1.55e+10               1.86e+10    ( 17.9%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     5.61e+10 pW            1.36e+10 pW            3.41e+10 pW            1.04e+11 pW
+1

@@ -1,0 +1,17 @@
+Warning: The congestion map is out dated. Specify -rerun_global_router option to regenerate one.
+
+****************************************
+Report : congestion
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 19:47:07 2026
+****************************************
+
+Layer     |    overflow     |              # GRCs has
+Name      |  total  |  max  | overflow (%)      | max overflow
+---------------------------------------------------------------
+Both Dirs |   44388 |    10 |   32235  ( 0.97%) |       1
+H routing |   38658 |     9 |   27937  ( 1.68%) |       1
+V routing |    5730 |    10 |    4298  ( 0.26%) |       1
+
+1

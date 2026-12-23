@@ -1,0 +1,2 @@
+PASS
+cell sai chỗ: 0, cell treo nguồn: 0, overflow=0.97% (<= 1.0), setup=0.337096 hold=-0.277901 | setup_ss125=2.443188 setup_ssm40=0.337096 hold_ffm40=-0.270132 hold_ff125=-0.277901 (setup ss > -0.5 ns mới đi tiếp, CTS/route sửa phần còn lại), DRV=109

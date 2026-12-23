@@ -1,0 +1,15 @@
+Warning: Scenario func_ffm40 is not configured for setup analysis: skipping. (UIC-058)
+Error: None of the specified scenarios are active for setup analysis. (UIC-057)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 20
+        -report_by design
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 19:07:11 2026
+****************************************
+Information: Timer using 'SI, Timing Window Analysis, CRPR'. (TIM-050)
+No paths.
+1

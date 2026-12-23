@@ -1,0 +1,705 @@
+
+************************
+
+running check_legality
+
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+	place.legalize.num_tracks_for_access_check: 1
+	place.legalize.use_eol_spacing_for_access_check: 0
+	place.legalize.allow_touch_track_for_access_check: 1
+	place.legalize.reduce_conservatism_in_eol_check: 0
+	place.legalize.preroute_shape_merge_distance: 0.0
+	place.legalize.enable_non_preferred_direction_span_check: 0
+
+Layer M1: cached 0 shapes out of 1372 total shapes.
+Layer M2: cached 1308 shapes out of 1308 total shapes.
+Cached 177353 vias out of 370719 total vias.
+
+check_legality for block design gemm_io ... 
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.3154 seconds to build cellmap data
+Information: Creating classic rule checker.
+Warning: Routing direction of metal layer PO is neither "horizontal" nor "vertical".  PDC checks will not be performed on this layer. (PDC-003)
+=====> Processed 131 ref cells (19 fillers) from library
+Design has no advanced rules
+Checking legality
+Checking cell legality:
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Sorting rows.
+Checking spacing rule legality.
+0%....10%....20%....30%....40%....50%....60%....70%....80%....90%....100%
+Checking packing rule legality.
+
+
+****************************************
+  Report : Legality
+****************************************
+
+VIOLATIONS BY CATEGORY:
+   MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+         0          0        142  Two objects overlap.
+         0          0          0  A cell violates a pnet.
+         0          0          0  A cell is illegal at a site.
+         0          0          0  A cell is not aligned with a site.
+         0          0          0  A cell has an illegal orientation.
+         0          0          0  A cell spacing rule is violated.
+         0          0          0  A layer rule is violated.
+         0          0          0  A cell is in the wrong region.
+         0          0          0  Two cells violate cts margins.
+         0          0          0  Two cells violate coloring.
+
+         0          0        142  TOTAL
+
+TOTAL 142 Violations.
+
+VIOLATIONS BY SUBCATEGORY:
+     MOVABLE  APP-FIXED USER-FIXED  DESCRIPTION
+
+         0          0        142    Two objects overlap.
+           0          0        142    Two cells overlap.
+           0          0          0    Two cells have overlapping keepout margins.
+           0          0          0    A cell overlaps a blockage.
+           0          0          0    A cell keepout margin overlaps a blockage.
+
+         0          0          0    A cell violates a pnet.
+
+         0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates pin-track alignment rules.
+           0          0          0    A cell is illegal at a site.
+           0          0          0    A cell violates legal index rule.
+           0          0          0    A cell has the wrong variant for its location.
+
+         0          0          0    A cell is not aligned with a site.
+           0          0          0    A cell is not aligned with the base site.
+           0          0          0    A cell is not aligned with an overlaid site.
+
+         0          0          0    A cell has an illegal orientation.
+
+         0          0          0    A cell spacing rule is violated.
+           0          0          0    A spacing rule is violated in a row.
+           0          0          0    A spacing rule is violated between adjacent rows.
+           0          0          0    A cell violates vertical abutment rule.
+           0          0          0    A cell violates metal spacing rule.
+
+         0          0          0    A layer rule is violated.
+           0          0          0    A layer VTH rule is violated.
+           0          0          0    A layer OD rule is violated.
+           0          0          0    A layer OD max-width rule is violated.
+           0          0          0    A layer ALL_OD corner rule is violated.
+           0          0          0    A layer max-vertical-length rule is violated.
+           0          0          0    A layer TPO rule is violated.
+           0          0          0    Filler cell insertion cannot satisfy layer rules.
+
+         0          0          0    A cell is in the wrong region.
+           0          0          0    A cell is outside its hard bound.
+           0          0          0    A cell is in the wrong voltage area.
+           0          0          0    A cell violates an exclusive movebound.
+
+         0          0          0    Two cells violate cts margins.
+
+         0          0          0    Two cells violate coloring.
+
+****************************************
+  Report : Legality Violations
+****************************************
+
+-----------------------------------------------------------------
+Category:    [user fixed] Two objects overlap.
+Subcategory: [user fixed] Two cells overlap.
+-----------------------------------------------------------------
+
+Cell gemm_core_feature_ram_bank_0__part_0__f_m and Cell gemm_core_feature_ram_bank_1__part_0__f_m overlap.
+Cell gemm_core_feature_ram_bank_0__part_0__f_m rect: { 1768.071 1073.496 2147.256 1378.908 } (um)
+Cell gemm_core_feature_ram_bank_1__part_0__f_m rect: { 1768.071 1376.252 2147.256 1681.664 } (um)
+
+Cell gemm_core_weight_ram_bank_0__part_0__g_m and Cell gemm_core_weight_ram_bank_0__part_1__g_m overlap.
+Cell gemm_core_weight_ram_bank_0__part_0__g_m rect: { 962.089 1359.624 1165.611 1495.685 } (um)
+Cell gemm_core_weight_ram_bank_0__part_1__g_m rect: { 1162.955 1359.624 1366.477 1495.685 } (um)
+
+Cell gemm_core_weight_ram_bank_1__part_0__g_m and Cell gemm_core_weight_ram_bank_2__part_1__g_m overlap.
+Cell gemm_core_weight_ram_bank_1__part_0__g_m rect: { 962.089 1578.621 1165.611 1714.682 } (um)
+Cell gemm_core_weight_ram_bank_2__part_1__g_m rect: { 1162.955 1712.026 1366.477 1848.087 } (um)
+
+Cell gemm_core_weight_ram_bank_1__part_0__g_m and Cell gemm_core_weight_ram_bank_2__part_0__g_m overlap.
+Cell gemm_core_weight_ram_bank_1__part_0__g_m rect: { 962.089 1578.621 1165.611 1714.682 } (um)
+Cell gemm_core_weight_ram_bank_2__part_0__g_m rect: { 962.089 1712.026 1165.611 1848.087 } (um)
+
+Cell gemm_core_weight_ram_bank_1__part_0__g_m and Cell gemm_core_weight_ram_bank_1__part_1__g_m overlap.
+Cell gemm_core_weight_ram_bank_1__part_0__g_m rect: { 962.089 1578.621 1165.611 1714.682 } (um)
+Cell gemm_core_weight_ram_bank_1__part_1__g_m rect: { 1162.955 1578.621 1366.477 1714.682 } (um)
+
+Cell gemm_core_weight_ram_bank_1__part_1__g_m and Cell gemm_core_weight_ram_bank_2__part_1__g_m overlap.
+Cell gemm_core_weight_ram_bank_1__part_1__g_m rect: { 1162.955 1578.621 1366.477 1714.682 } (um)
+Cell gemm_core_weight_ram_bank_2__part_1__g_m rect: { 1162.955 1712.026 1366.477 1848.087 } (um)
+
+Cell gemm_core_weight_ram_bank_1__part_1__g_m and Cell gemm_core_weight_ram_bank_2__part_0__g_m overlap.
+Cell gemm_core_weight_ram_bank_1__part_1__g_m rect: { 1162.955 1578.621 1366.477 1714.682 } (um)
+Cell gemm_core_weight_ram_bank_2__part_0__g_m rect: { 962.089 1712.026 1165.611 1848.087 } (um)
+
+Cell gemm_core_weight_ram_bank_2__part_0__g_m and Cell gemm_core_weight_ram_bank_2__part_1__g_m overlap.
+Cell gemm_core_weight_ram_bank_2__part_0__g_m rect: { 962.089 1712.026 1165.611 1848.087 } (um)
+Cell gemm_core_weight_ram_bank_2__part_1__g_m rect: { 1162.955 1712.026 1366.477 1848.087 } (um)
+
+Cell gemm_core_weight_ram_bank_3__part_0__g_m and Cell gemm_core_weight_ram_bank_3__part_1__g_m overlap.
+Cell gemm_core_weight_ram_bank_3__part_0__g_m rect: { 962.089 1931.023 1165.611 2067.084 } (um)
+Cell gemm_core_weight_ram_bank_3__part_1__g_m rect: { 1162.955 1931.023 1366.477 2067.084 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_0__d_m and Cell gemm_core_accumulator_bank_0__part_1__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_0__d_m rect: { 2009.850 10.672 2147.256 161.211 } (um)
+Cell gemm_core_accumulator_bank_0__part_1__d_m rect: { 1875.100 10.672 2012.506 161.211 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_1__d_m and Cell gemm_core_accumulator_bank_0__part_6__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_1__d_m rect: { 1875.100 10.672 2012.506 161.211 } (um)
+Cell gemm_core_accumulator_bank_0__part_6__d_m rect: { 1740.350 10.672 1877.756 161.211 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_2__d_m and Cell gemm_core_accumulator_bank_1__part_5__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_2__d_m rect: { 1229.071 874.503 1366.477 1025.042 } (um)
+Cell gemm_core_accumulator_bank_1__part_5__d_m rect: { 1094.321 874.503 1231.727 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_2__d_m and Cell gemm_core_accumulator_bank_0__part_3__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_2__d_m rect: { 1229.071 874.503 1366.477 1025.042 } (um)
+Cell gemm_core_accumulator_bank_0__part_3__d_m rect: { 1363.821 874.503 1501.227 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_4__d_m and Cell gemm_core_accumulator_bank_0__part_5__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_4__d_m rect: { 1094.321 685.148 1231.727 835.687 } (um)
+Cell gemm_core_accumulator_bank_0__part_5__d_m rect: { 1229.071 685.148 1366.477 835.687 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_4__d_m and Cell gemm_core_accumulator_bank_1__part_18__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_4__d_m rect: { 1094.321 685.148 1231.727 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_18__d_m rect: { 1201.350 537.265 1338.756 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_4__d_m and Cell gemm_core_accumulator_bank_1__part_19__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_4__d_m rect: { 1094.321 685.148 1231.727 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_19__d_m rect: { 1066.600 537.265 1204.006 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_5__d_m and Cell gemm_core_accumulator_bank_1__part_2__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_5__d_m rect: { 1229.071 685.148 1366.477 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_2__d_m rect: { 1363.821 685.148 1501.227 835.687 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_5__d_m and Cell gemm_core_accumulator_bank_1__part_18__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_5__d_m rect: { 1229.071 685.148 1366.477 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_18__d_m rect: { 1201.350 537.265 1338.756 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_5__d_m and Cell gemm_core_accumulator_bank_1__part_17__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_5__d_m rect: { 1229.071 685.148 1366.477 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_17__d_m rect: { 1336.100 537.265 1473.506 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_6__d_m and Cell gemm_core_accumulator_bank_0__part_7__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_6__d_m rect: { 1740.350 10.672 1877.756 161.211 } (um)
+Cell gemm_core_accumulator_bank_0__part_7__d_m rect: { 1605.600 10.672 1743.006 161.211 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_7__d_m and Cell gemm_core_accumulator_bank_0__part_8__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_7__d_m rect: { 1605.600 10.672 1743.006 161.211 } (um)
+Cell gemm_core_accumulator_bank_0__part_8__d_m rect: { 1470.850 10.672 1608.256 161.211 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_8__d_m and Cell gemm_core_accumulator_bank_1__part_8__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_8__d_m rect: { 1470.850 10.672 1608.256 161.211 } (um)
+Cell gemm_core_accumulator_bank_1__part_8__d_m rect: { 1336.100 10.672 1473.506 161.211 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_10__d_m and Cell gemm_core_accumulator_bank_0__part_16__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_10__d_m rect: { 1875.100 200.027 2012.506 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_16__d_m rect: { 1740.350 347.910 1877.756 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_10__d_m and Cell gemm_core_accumulator_bank_0__part_15__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_10__d_m rect: { 1875.100 200.027 2012.506 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_15__d_m rect: { 1875.100 347.910 2012.506 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_10__d_m and Cell gemm_core_accumulator_bank_0__part_14__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_10__d_m rect: { 1875.100 200.027 2012.506 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_14__d_m rect: { 2009.850 347.910 2147.256 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_10__d_m and Cell gemm_core_accumulator_bank_0__part_11__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_10__d_m rect: { 1875.100 200.027 2012.506 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_11__d_m rect: { 1740.350 200.027 1877.756 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_10__d_m and Cell gemm_core_accumulator_bank_0__part_9__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_10__d_m rect: { 1875.100 200.027 2012.506 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_9__d_m rect: { 2009.850 200.027 2147.256 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_11__d_m and Cell gemm_core_accumulator_bank_0__part_17__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_11__d_m rect: { 1740.350 200.027 1877.756 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_17__d_m rect: { 1605.600 347.910 1743.006 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_11__d_m and Cell gemm_core_accumulator_bank_0__part_16__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_11__d_m rect: { 1740.350 200.027 1877.756 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_16__d_m rect: { 1740.350 347.910 1877.756 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_11__d_m and Cell gemm_core_accumulator_bank_0__part_15__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_11__d_m rect: { 1740.350 200.027 1877.756 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_15__d_m rect: { 1875.100 347.910 2012.506 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_11__d_m and Cell gemm_core_accumulator_bank_0__part_12__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_11__d_m rect: { 1740.350 200.027 1877.756 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_12__d_m rect: { 1605.600 200.027 1743.006 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_12__d_m and Cell gemm_core_accumulator_bank_0__part_18__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_12__d_m rect: { 1605.600 200.027 1743.006 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_18__d_m rect: { 1470.850 347.910 1608.256 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_12__d_m and Cell gemm_core_accumulator_bank_0__part_17__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_12__d_m rect: { 1605.600 200.027 1743.006 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_17__d_m rect: { 1605.600 347.910 1743.006 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_12__d_m and Cell gemm_core_accumulator_bank_0__part_16__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_12__d_m rect: { 1605.600 200.027 1743.006 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_16__d_m rect: { 1740.350 347.910 1877.756 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_12__d_m and Cell gemm_core_accumulator_bank_0__part_13__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_12__d_m rect: { 1605.600 200.027 1743.006 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_13__d_m rect: { 1470.850 200.027 1608.256 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_13__d_m and Cell gemm_core_accumulator_bank_1__part_14__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_13__d_m rect: { 1470.850 200.027 1608.256 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_14__d_m rect: { 1336.100 347.910 1473.506 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_13__d_m and Cell gemm_core_accumulator_bank_0__part_18__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_13__d_m rect: { 1470.850 200.027 1608.256 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_18__d_m rect: { 1470.850 347.910 1608.256 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_13__d_m and Cell gemm_core_accumulator_bank_0__part_17__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_13__d_m rect: { 1470.850 200.027 1608.256 350.566 } (um)
+Cell gemm_core_accumulator_bank_0__part_17__d_m rect: { 1605.600 347.910 1743.006 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_13__d_m and Cell gemm_core_accumulator_bank_1__part_11__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_13__d_m rect: { 1470.850 200.027 1608.256 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_11__d_m rect: { 1336.100 200.027 1473.506 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_14__d_m and Cell gemm_core_accumulator_bank_0__part_15__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_14__d_m rect: { 2009.850 347.910 2147.256 498.449 } (um)
+Cell gemm_core_accumulator_bank_0__part_15__d_m rect: { 1875.100 347.910 2012.506 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_14__d_m and Cell gemm_core_accumulator_bank_0__part_9__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_14__d_m rect: { 2009.850 347.910 2147.256 498.449 } (um)
+Cell gemm_core_accumulator_bank_0__part_9__d_m rect: { 2009.850 200.027 2147.256 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_15__d_m and Cell gemm_core_accumulator_bank_0__part_16__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_15__d_m rect: { 1875.100 347.910 2012.506 498.449 } (um)
+Cell gemm_core_accumulator_bank_0__part_16__d_m rect: { 1740.350 347.910 1877.756 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_15__d_m and Cell gemm_core_accumulator_bank_0__part_9__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_15__d_m rect: { 1875.100 347.910 2012.506 498.449 } (um)
+Cell gemm_core_accumulator_bank_0__part_9__d_m rect: { 2009.850 200.027 2147.256 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_16__d_m and Cell gemm_core_accumulator_bank_0__part_17__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_16__d_m rect: { 1740.350 347.910 1877.756 498.449 } (um)
+Cell gemm_core_accumulator_bank_0__part_17__d_m rect: { 1605.600 347.910 1743.006 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_17__d_m and Cell gemm_core_accumulator_bank_0__part_18__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_17__d_m rect: { 1605.600 347.910 1743.006 498.449 } (um)
+Cell gemm_core_accumulator_bank_0__part_18__d_m rect: { 1470.850 347.910 1608.256 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_18__d_m and Cell gemm_core_accumulator_bank_1__part_14__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_18__d_m rect: { 1470.850 347.910 1608.256 498.449 } (um)
+Cell gemm_core_accumulator_bank_1__part_14__d_m rect: { 1336.100 347.910 1473.506 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_18__d_m and Cell gemm_core_accumulator_bank_1__part_11__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_18__d_m rect: { 1470.850 347.910 1608.256 498.449 } (um)
+Cell gemm_core_accumulator_bank_1__part_11__d_m rect: { 1336.100 200.027 1473.506 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_19__d_m and Cell gemm_core_feature_ram_bank_0__part_1__f_m overlap.
+Cell gemm_core_accumulator_bank_0__part_19__d_m rect: { 2009.850 537.265 2147.256 687.804 } (um)
+Cell gemm_core_feature_ram_bank_0__part_1__f_m rect: { 1768.071 685.148 2147.256 990.560 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_19__d_m and Cell gemm_core_accumulator_bank_1__part_0__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_19__d_m rect: { 2009.850 537.265 2147.256 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_0__d_m rect: { 1875.100 537.265 2012.506 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_20__d_m and Cell gemm_core_accumulator_bank_0__part_25__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_20__d_m rect: { 1498.571 874.503 1635.977 1025.042 } (um)
+Cell gemm_core_accumulator_bank_0__part_25__d_m rect: { 1498.571 1022.386 1635.977 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_20__d_m and Cell gemm_core_accumulator_bank_0__part_24__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_20__d_m rect: { 1498.571 874.503 1635.977 1025.042 } (um)
+Cell gemm_core_accumulator_bank_0__part_24__d_m rect: { 1363.821 1022.386 1501.227 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_20__d_m and Cell gemm_core_accumulator_bank_0__part_26__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_20__d_m rect: { 1498.571 874.503 1635.977 1025.042 } (um)
+Cell gemm_core_accumulator_bank_0__part_26__d_m rect: { 1633.321 1022.386 1770.727 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_20__d_m and Cell gemm_core_accumulator_bank_0__part_21__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_20__d_m rect: { 1498.571 874.503 1635.977 1025.042 } (um)
+Cell gemm_core_accumulator_bank_0__part_21__d_m rect: { 1633.321 874.503 1770.727 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_20__d_m and Cell gemm_core_accumulator_bank_0__part_3__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_20__d_m rect: { 1498.571 874.503 1635.977 1025.042 } (um)
+Cell gemm_core_accumulator_bank_0__part_3__d_m rect: { 1363.821 874.503 1501.227 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_21__d_m and Cell gemm_core_accumulator_bank_0__part_25__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_21__d_m rect: { 1633.321 874.503 1770.727 1025.042 } (um)
+Cell gemm_core_accumulator_bank_0__part_25__d_m rect: { 1498.571 1022.386 1635.977 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_21__d_m and Cell gemm_core_accumulator_bank_0__part_26__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_21__d_m rect: { 1633.321 874.503 1770.727 1025.042 } (um)
+Cell gemm_core_accumulator_bank_0__part_26__d_m rect: { 1633.321 1022.386 1770.727 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_21__d_m and Cell gemm_core_feature_ram_bank_0__part_1__f_m overlap.
+Cell gemm_core_accumulator_bank_0__part_21__d_m rect: { 1633.321 874.503 1770.727 1025.042 } (um)
+Cell gemm_core_feature_ram_bank_0__part_1__f_m rect: { 1768.071 685.148 2147.256 990.560 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_22__d_m and Cell gemm_core_accumulator_bank_0__part_23__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_22__d_m rect: { 1094.321 1022.386 1231.727 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_23__d_m rect: { 1229.071 1022.386 1366.477 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_22__d_m and Cell gemm_core_accumulator_bank_0__part_2__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_22__d_m rect: { 1094.321 1022.386 1231.727 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_2__d_m rect: { 1229.071 874.503 1366.477 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_22__d_m and Cell gemm_core_accumulator_bank_1__part_5__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_22__d_m rect: { 1094.321 1022.386 1231.727 1172.925 } (um)
+Cell gemm_core_accumulator_bank_1__part_5__d_m rect: { 1094.321 874.503 1231.727 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_23__d_m and Cell gemm_core_accumulator_bank_0__part_24__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_23__d_m rect: { 1229.071 1022.386 1366.477 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_24__d_m rect: { 1363.821 1022.386 1501.227 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_23__d_m and Cell gemm_core_accumulator_bank_0__part_2__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_23__d_m rect: { 1229.071 1022.386 1366.477 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_2__d_m rect: { 1229.071 874.503 1366.477 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_23__d_m and Cell gemm_core_accumulator_bank_1__part_5__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_23__d_m rect: { 1229.071 1022.386 1366.477 1172.925 } (um)
+Cell gemm_core_accumulator_bank_1__part_5__d_m rect: { 1094.321 874.503 1231.727 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_23__d_m and Cell gemm_core_accumulator_bank_0__part_3__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_23__d_m rect: { 1229.071 1022.386 1366.477 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_3__d_m rect: { 1363.821 874.503 1501.227 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_24__d_m and Cell gemm_core_accumulator_bank_0__part_25__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_24__d_m rect: { 1363.821 1022.386 1501.227 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_25__d_m rect: { 1498.571 1022.386 1635.977 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_24__d_m and Cell gemm_core_accumulator_bank_0__part_2__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_24__d_m rect: { 1363.821 1022.386 1501.227 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_2__d_m rect: { 1229.071 874.503 1366.477 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_24__d_m and Cell gemm_core_accumulator_bank_0__part_3__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_24__d_m rect: { 1363.821 1022.386 1501.227 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_3__d_m rect: { 1363.821 874.503 1501.227 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_25__d_m and Cell gemm_core_accumulator_bank_0__part_26__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_25__d_m rect: { 1498.571 1022.386 1635.977 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_26__d_m rect: { 1633.321 1022.386 1770.727 1172.925 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_25__d_m and Cell gemm_core_accumulator_bank_0__part_3__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_25__d_m rect: { 1498.571 1022.386 1635.977 1172.925 } (um)
+Cell gemm_core_accumulator_bank_0__part_3__d_m rect: { 1363.821 874.503 1501.227 1025.042 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_26__d_m and Cell gemm_core_feature_ram_bank_0__part_0__f_m overlap.
+Cell gemm_core_accumulator_bank_0__part_26__d_m rect: { 1633.321 1022.386 1770.727 1172.925 } (um)
+Cell gemm_core_feature_ram_bank_0__part_0__f_m rect: { 1768.071 1073.496 2147.256 1378.908 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_27__d_m and Cell gemm_core_weight_ram_bank_0__part_0__g_m overlap.
+Cell gemm_core_accumulator_bank_0__part_27__d_m rect: { 1094.321 1211.741 1231.727 1362.280 } (um)
+Cell gemm_core_weight_ram_bank_0__part_0__g_m rect: { 962.089 1359.624 1165.611 1495.685 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_27__d_m and Cell gemm_core_weight_ram_bank_0__part_1__g_m overlap.
+Cell gemm_core_accumulator_bank_0__part_27__d_m rect: { 1094.321 1211.741 1231.727 1362.280 } (um)
+Cell gemm_core_weight_ram_bank_0__part_1__g_m rect: { 1162.955 1359.624 1366.477 1495.685 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_27__d_m and Cell gemm_core_accumulator_bank_0__part_28__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_27__d_m rect: { 1094.321 1211.741 1231.727 1362.280 } (um)
+Cell gemm_core_accumulator_bank_0__part_28__d_m rect: { 1229.071 1211.741 1366.477 1362.280 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_28__d_m and Cell gemm_core_weight_ram_bank_0__part_1__g_m overlap.
+Cell gemm_core_accumulator_bank_0__part_28__d_m rect: { 1229.071 1211.741 1366.477 1362.280 } (um)
+Cell gemm_core_weight_ram_bank_0__part_1__g_m rect: { 1162.955 1359.624 1366.477 1495.685 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_28__d_m and Cell gemm_core_accumulator_bank_1__part_22__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_28__d_m rect: { 1229.071 1211.741 1366.477 1362.280 } (um)
+Cell gemm_core_accumulator_bank_1__part_22__d_m rect: { 1363.821 1359.624 1501.227 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_28__d_m and Cell gemm_core_accumulator_bank_0__part_29__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_28__d_m rect: { 1229.071 1211.741 1366.477 1362.280 } (um)
+Cell gemm_core_accumulator_bank_0__part_29__d_m rect: { 1363.821 1211.741 1501.227 1362.280 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_29__d_m and Cell gemm_core_weight_ram_bank_0__part_1__g_m overlap.
+Cell gemm_core_accumulator_bank_0__part_29__d_m rect: { 1363.821 1211.741 1501.227 1362.280 } (um)
+Cell gemm_core_weight_ram_bank_0__part_1__g_m rect: { 1162.955 1359.624 1366.477 1495.685 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_29__d_m and Cell gemm_core_accumulator_bank_1__part_22__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_29__d_m rect: { 1363.821 1211.741 1501.227 1362.280 } (um)
+Cell gemm_core_accumulator_bank_1__part_22__d_m rect: { 1363.821 1359.624 1501.227 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_29__d_m and Cell gemm_core_accumulator_bank_1__part_21__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_29__d_m rect: { 1363.821 1211.741 1501.227 1362.280 } (um)
+Cell gemm_core_accumulator_bank_1__part_21__d_m rect: { 1498.571 1359.624 1635.977 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_29__d_m and Cell gemm_core_accumulator_bank_0__part_30__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_29__d_m rect: { 1363.821 1211.741 1501.227 1362.280 } (um)
+Cell gemm_core_accumulator_bank_0__part_30__d_m rect: { 1498.571 1211.741 1635.977 1362.280 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_30__d_m and Cell gemm_core_accumulator_bank_1__part_22__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_30__d_m rect: { 1498.571 1211.741 1635.977 1362.280 } (um)
+Cell gemm_core_accumulator_bank_1__part_22__d_m rect: { 1363.821 1359.624 1501.227 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_30__d_m and Cell gemm_core_accumulator_bank_1__part_20__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_30__d_m rect: { 1498.571 1211.741 1635.977 1362.280 } (um)
+Cell gemm_core_accumulator_bank_1__part_20__d_m rect: { 1633.321 1359.624 1770.727 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_30__d_m and Cell gemm_core_accumulator_bank_1__part_21__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_30__d_m rect: { 1498.571 1211.741 1635.977 1362.280 } (um)
+Cell gemm_core_accumulator_bank_1__part_21__d_m rect: { 1498.571 1359.624 1635.977 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_30__d_m and Cell gemm_core_accumulator_bank_0__part_31__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_30__d_m rect: { 1498.571 1211.741 1635.977 1362.280 } (um)
+Cell gemm_core_accumulator_bank_0__part_31__d_m rect: { 1633.321 1211.741 1770.727 1362.280 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_31__d_m and Cell gemm_core_accumulator_bank_1__part_20__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_31__d_m rect: { 1633.321 1211.741 1770.727 1362.280 } (um)
+Cell gemm_core_accumulator_bank_1__part_20__d_m rect: { 1633.321 1359.624 1770.727 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_31__d_m and Cell gemm_core_accumulator_bank_1__part_21__d_m overlap.
+Cell gemm_core_accumulator_bank_0__part_31__d_m rect: { 1633.321 1211.741 1770.727 1362.280 } (um)
+Cell gemm_core_accumulator_bank_1__part_21__d_m rect: { 1498.571 1359.624 1635.977 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_0__part_31__d_m and Cell gemm_core_feature_ram_bank_0__part_0__f_m overlap.
+Cell gemm_core_accumulator_bank_0__part_31__d_m rect: { 1633.321 1211.741 1770.727 1362.280 } (um)
+Cell gemm_core_feature_ram_bank_0__part_0__f_m rect: { 1768.071 1073.496 2147.256 1378.908 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_0__d_m and Cell gemm_core_feature_ram_bank_0__part_1__f_m overlap.
+Cell gemm_core_accumulator_bank_1__part_0__d_m rect: { 1875.100 537.265 2012.506 687.804 } (um)
+Cell gemm_core_feature_ram_bank_0__part_1__f_m rect: { 1768.071 685.148 2147.256 990.560 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_0__d_m and Cell gemm_core_accumulator_bank_1__part_1__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_0__d_m rect: { 1875.100 537.265 2012.506 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_1__d_m rect: { 1740.350 537.265 1877.756 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_1__d_m and Cell gemm_core_accumulator_bank_1__part_4__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_1__d_m rect: { 1740.350 537.265 1877.756 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_4__d_m rect: { 1633.321 685.148 1770.727 835.687 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_1__d_m and Cell gemm_core_feature_ram_bank_0__part_1__f_m overlap.
+Cell gemm_core_accumulator_bank_1__part_1__d_m rect: { 1740.350 537.265 1877.756 687.804 } (um)
+Cell gemm_core_feature_ram_bank_0__part_1__f_m rect: { 1768.071 685.148 2147.256 990.560 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_1__d_m and Cell gemm_core_accumulator_bank_1__part_6__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_1__d_m rect: { 1740.350 537.265 1877.756 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_6__d_m rect: { 1605.600 537.265 1743.006 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_2__d_m and Cell gemm_core_accumulator_bank_1__part_3__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_2__d_m rect: { 1363.821 685.148 1501.227 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_3__d_m rect: { 1498.571 685.148 1635.977 835.687 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_2__d_m and Cell gemm_core_accumulator_bank_1__part_7__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_2__d_m rect: { 1363.821 685.148 1501.227 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_7__d_m rect: { 1470.850 537.265 1608.256 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_3__d_m and Cell gemm_core_accumulator_bank_1__part_4__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_3__d_m rect: { 1498.571 685.148 1635.977 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_4__d_m rect: { 1633.321 685.148 1770.727 835.687 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_3__d_m and Cell gemm_core_accumulator_bank_1__part_7__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_3__d_m rect: { 1498.571 685.148 1635.977 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_7__d_m rect: { 1470.850 537.265 1608.256 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_3__d_m and Cell gemm_core_accumulator_bank_1__part_6__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_3__d_m rect: { 1498.571 685.148 1635.977 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_6__d_m rect: { 1605.600 537.265 1743.006 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_4__d_m and Cell gemm_core_feature_ram_bank_0__part_1__f_m overlap.
+Cell gemm_core_accumulator_bank_1__part_4__d_m rect: { 1633.321 685.148 1770.727 835.687 } (um)
+Cell gemm_core_feature_ram_bank_0__part_1__f_m rect: { 1768.071 685.148 2147.256 990.560 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_4__d_m and Cell gemm_core_accumulator_bank_1__part_6__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_4__d_m rect: { 1633.321 685.148 1770.727 835.687 } (um)
+Cell gemm_core_accumulator_bank_1__part_6__d_m rect: { 1605.600 537.265 1743.006 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_6__d_m and Cell gemm_core_accumulator_bank_1__part_7__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_6__d_m rect: { 1605.600 537.265 1743.006 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_7__d_m rect: { 1470.850 537.265 1608.256 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_8__d_m and Cell gemm_core_accumulator_bank_1__part_9__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_8__d_m rect: { 1336.100 10.672 1473.506 161.211 } (um)
+Cell gemm_core_accumulator_bank_1__part_9__d_m rect: { 1201.350 10.672 1338.756 161.211 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_10__d_m and Cell gemm_core_accumulator_bank_1__part_9__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_10__d_m rect: { 1066.600 10.672 1204.006 161.211 } (um)
+Cell gemm_core_accumulator_bank_1__part_9__d_m rect: { 1201.350 10.672 1338.756 161.211 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_11__d_m and Cell gemm_core_accumulator_bank_1__part_14__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_11__d_m rect: { 1336.100 200.027 1473.506 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_14__d_m rect: { 1336.100 347.910 1473.506 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_11__d_m and Cell gemm_core_accumulator_bank_1__part_15__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_11__d_m rect: { 1336.100 200.027 1473.506 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_15__d_m rect: { 1201.350 347.910 1338.756 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_11__d_m and Cell gemm_core_accumulator_bank_1__part_12__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_11__d_m rect: { 1336.100 200.027 1473.506 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_12__d_m rect: { 1201.350 200.027 1338.756 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_12__d_m and Cell gemm_core_accumulator_bank_1__part_16__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_12__d_m rect: { 1201.350 200.027 1338.756 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_16__d_m rect: { 1066.600 347.910 1204.006 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_12__d_m and Cell gemm_core_accumulator_bank_1__part_14__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_12__d_m rect: { 1201.350 200.027 1338.756 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_14__d_m rect: { 1336.100 347.910 1473.506 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_12__d_m and Cell gemm_core_accumulator_bank_1__part_15__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_12__d_m rect: { 1201.350 200.027 1338.756 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_15__d_m rect: { 1201.350 347.910 1338.756 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_12__d_m and Cell gemm_core_accumulator_bank_1__part_13__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_12__d_m rect: { 1201.350 200.027 1338.756 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_13__d_m rect: { 1066.600 200.027 1204.006 350.566 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_13__d_m and Cell gemm_core_accumulator_bank_1__part_16__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_13__d_m rect: { 1066.600 200.027 1204.006 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_16__d_m rect: { 1066.600 347.910 1204.006 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_13__d_m and Cell gemm_core_accumulator_bank_1__part_15__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_13__d_m rect: { 1066.600 200.027 1204.006 350.566 } (um)
+Cell gemm_core_accumulator_bank_1__part_15__d_m rect: { 1201.350 347.910 1338.756 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_14__d_m and Cell gemm_core_accumulator_bank_1__part_15__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_14__d_m rect: { 1336.100 347.910 1473.506 498.449 } (um)
+Cell gemm_core_accumulator_bank_1__part_15__d_m rect: { 1201.350 347.910 1338.756 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_15__d_m and Cell gemm_core_accumulator_bank_1__part_16__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_15__d_m rect: { 1201.350 347.910 1338.756 498.449 } (um)
+Cell gemm_core_accumulator_bank_1__part_16__d_m rect: { 1066.600 347.910 1204.006 498.449 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_17__d_m and Cell gemm_core_accumulator_bank_1__part_2__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_17__d_m rect: { 1336.100 537.265 1473.506 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_2__d_m rect: { 1363.821 685.148 1501.227 835.687 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_17__d_m and Cell gemm_core_accumulator_bank_1__part_18__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_17__d_m rect: { 1336.100 537.265 1473.506 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_18__d_m rect: { 1201.350 537.265 1338.756 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_17__d_m and Cell gemm_core_accumulator_bank_1__part_7__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_17__d_m rect: { 1336.100 537.265 1473.506 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_7__d_m rect: { 1470.850 537.265 1608.256 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_18__d_m and Cell gemm_core_accumulator_bank_1__part_19__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_18__d_m rect: { 1201.350 537.265 1338.756 687.804 } (um)
+Cell gemm_core_accumulator_bank_1__part_19__d_m rect: { 1066.600 537.265 1204.006 687.804 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_20__d_m and Cell gemm_core_feature_ram_bank_1__part_0__f_m overlap.
+Cell gemm_core_accumulator_bank_1__part_20__d_m rect: { 1633.321 1359.624 1770.727 1510.163 } (um)
+Cell gemm_core_feature_ram_bank_1__part_0__f_m rect: { 1768.071 1376.252 2147.256 1681.664 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_20__d_m and Cell gemm_core_accumulator_bank_1__part_21__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_20__d_m rect: { 1633.321 1359.624 1770.727 1510.163 } (um)
+Cell gemm_core_accumulator_bank_1__part_21__d_m rect: { 1498.571 1359.624 1635.977 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_20__d_m and Cell gemm_core_feature_ram_bank_0__part_0__f_m overlap.
+Cell gemm_core_accumulator_bank_1__part_20__d_m rect: { 1633.321 1359.624 1770.727 1510.163 } (um)
+Cell gemm_core_feature_ram_bank_0__part_0__f_m rect: { 1768.071 1073.496 2147.256 1378.908 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_21__d_m and Cell gemm_core_accumulator_bank_1__part_22__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_21__d_m rect: { 1498.571 1359.624 1635.977 1510.163 } (um)
+Cell gemm_core_accumulator_bank_1__part_22__d_m rect: { 1363.821 1359.624 1501.227 1510.163 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_22__d_m and Cell gemm_core_weight_ram_bank_0__part_1__g_m overlap.
+Cell gemm_core_accumulator_bank_1__part_22__d_m rect: { 1363.821 1359.624 1501.227 1510.163 } (um)
+Cell gemm_core_weight_ram_bank_0__part_1__g_m rect: { 1162.955 1359.624 1366.477 1495.685 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_23__d_m and Cell gemm_core_accumulator_bank_1__part_27__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_23__d_m rect: { 1633.321 1548.979 1770.727 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_27__d_m rect: { 1498.571 1696.862 1635.977 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_23__d_m and Cell gemm_core_accumulator_bank_1__part_26__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_23__d_m rect: { 1633.321 1548.979 1770.727 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_26__d_m rect: { 1633.321 1696.862 1770.727 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_23__d_m and Cell gemm_core_accumulator_bank_1__part_24__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_23__d_m rect: { 1633.321 1548.979 1770.727 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_24__d_m rect: { 1498.571 1548.979 1635.977 1699.518 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_23__d_m and Cell gemm_core_feature_ram_bank_1__part_0__f_m overlap.
+Cell gemm_core_accumulator_bank_1__part_23__d_m rect: { 1633.321 1548.979 1770.727 1699.518 } (um)
+Cell gemm_core_feature_ram_bank_1__part_0__f_m rect: { 1768.071 1376.252 2147.256 1681.664 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_24__d_m and Cell gemm_core_accumulator_bank_1__part_28__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_24__d_m rect: { 1498.571 1548.979 1635.977 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_28__d_m rect: { 1363.821 1696.862 1501.227 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_24__d_m and Cell gemm_core_accumulator_bank_1__part_27__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_24__d_m rect: { 1498.571 1548.979 1635.977 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_27__d_m rect: { 1498.571 1696.862 1635.977 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_24__d_m and Cell gemm_core_accumulator_bank_1__part_26__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_24__d_m rect: { 1498.571 1548.979 1635.977 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_26__d_m rect: { 1633.321 1696.862 1770.727 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_24__d_m and Cell gemm_core_accumulator_bank_1__part_25__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_24__d_m rect: { 1498.571 1548.979 1635.977 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_25__d_m rect: { 1363.821 1548.979 1501.227 1699.518 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_25__d_m and Cell gemm_core_accumulator_bank_1__part_28__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_25__d_m rect: { 1363.821 1548.979 1501.227 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_28__d_m rect: { 1363.821 1696.862 1501.227 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_25__d_m and Cell gemm_core_accumulator_bank_1__part_27__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_25__d_m rect: { 1363.821 1548.979 1501.227 1699.518 } (um)
+Cell gemm_core_accumulator_bank_1__part_27__d_m rect: { 1498.571 1696.862 1635.977 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_25__d_m and Cell gemm_core_weight_ram_bank_1__part_1__g_m overlap.
+Cell gemm_core_accumulator_bank_1__part_25__d_m rect: { 1363.821 1548.979 1501.227 1699.518 } (um)
+Cell gemm_core_weight_ram_bank_1__part_1__g_m rect: { 1162.955 1578.621 1366.477 1714.682 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_26__d_m and Cell gemm_core_feature_ram_bank_1__part_1__f_m overlap.
+Cell gemm_core_accumulator_bank_1__part_26__d_m rect: { 1633.321 1696.862 1770.727 1847.401 } (um)
+Cell gemm_core_feature_ram_bank_1__part_1__f_m rect: { 1768.071 1764.600 2147.256 2070.012 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_26__d_m and Cell gemm_core_accumulator_bank_1__part_27__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_26__d_m rect: { 1633.321 1696.862 1770.727 1847.401 } (um)
+Cell gemm_core_accumulator_bank_1__part_27__d_m rect: { 1498.571 1696.862 1635.977 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_27__d_m and Cell gemm_core_accumulator_bank_1__part_28__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_27__d_m rect: { 1498.571 1696.862 1635.977 1847.401 } (um)
+Cell gemm_core_accumulator_bank_1__part_28__d_m rect: { 1363.821 1696.862 1501.227 1847.401 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_28__d_m and Cell gemm_core_weight_ram_bank_2__part_1__g_m overlap.
+Cell gemm_core_accumulator_bank_1__part_28__d_m rect: { 1363.821 1696.862 1501.227 1847.401 } (um)
+Cell gemm_core_weight_ram_bank_2__part_1__g_m rect: { 1162.955 1712.026 1366.477 1848.087 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_28__d_m and Cell gemm_core_weight_ram_bank_1__part_1__g_m overlap.
+Cell gemm_core_accumulator_bank_1__part_28__d_m rect: { 1363.821 1696.862 1501.227 1847.401 } (um)
+Cell gemm_core_weight_ram_bank_1__part_1__g_m rect: { 1162.955 1578.621 1366.477 1714.682 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_29__d_m and Cell gemm_core_feature_ram_bank_1__part_1__f_m overlap.
+Cell gemm_core_accumulator_bank_1__part_29__d_m rect: { 1633.321 1886.217 1770.727 2036.756 } (um)
+Cell gemm_core_feature_ram_bank_1__part_1__f_m rect: { 1768.071 1764.600 2147.256 2070.012 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_29__d_m and Cell gemm_core_accumulator_bank_1__part_30__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_29__d_m rect: { 1633.321 1886.217 1770.727 2036.756 } (um)
+Cell gemm_core_accumulator_bank_1__part_30__d_m rect: { 1498.571 1886.217 1635.977 2036.756 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_30__d_m and Cell gemm_core_accumulator_bank_1__part_31__d_m overlap.
+Cell gemm_core_accumulator_bank_1__part_30__d_m rect: { 1498.571 1886.217 1635.977 2036.756 } (um)
+Cell gemm_core_accumulator_bank_1__part_31__d_m rect: { 1363.821 1886.217 1501.227 2036.756 } (um)
+
+Cell gemm_core_accumulator_bank_1__part_31__d_m and Cell gemm_core_weight_ram_bank_3__part_1__g_m overlap.
+Cell gemm_core_accumulator_bank_1__part_31__d_m rect: { 1363.821 1886.217 1501.227 2036.756 } (um)
+Cell gemm_core_weight_ram_bank_3__part_1__g_m rect: { 1162.955 1931.023 1366.477 2067.084 } (um)
+
+
+
+
+check_legality for block design gemm_io succeeded!
+
+
+check_legality succeeded.
+
+**************************
+
+1

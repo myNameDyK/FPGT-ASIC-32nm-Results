@@ -1,0 +1,378 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 10
+        -report_by design
+Design : gemm_io
+Version: W-2024.09
+Date   : Tue Dec 22 19:47:07 2026
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: rst_sync_reg_0_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: rst_sync_reg_1_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.01      0.01
+
+  rst_sync_reg_0_/CLK (SDFFARX1_RVT)               0.00      0.01 r
+  rst_sync_reg_0_/Q (SDFFARX1_RVT)                 0.07      0.08 f
+  rst_sync_reg_1_/D (DFFARX2_HVT)                  0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.10      0.10
+  clock reconvergence pessimism                   -0.00      0.10
+  rst_sync_reg_1_/CLK (DFFARX2_HVT)                0.00      0.10 r
+  clock uncertainty                                0.25      0.35
+  library hold time                                0.01      0.36
+  data required time                                         0.36
+  ------------------------------------------------------------------------
+  data required time                                         0.36
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.28
+
+
+
+  Startpoint: gemm_core_mesh_g_align_output_column_8__genblk1_r_output_delay_reg_21__20_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_align_output_column_8__genblk1_r_output_delay_reg_22__20_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_align_output_column_8__genblk1_r_output_delay_reg_21__20_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_align_output_column_8__genblk1_r_output_delay_reg_21__20_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_align_output_column_8__genblk1_r_output_delay_reg_22__20_/D (DFFARX1_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.05      0.05
+  clock reconvergence pessimism                   -0.00      0.05
+  gemm_core_mesh_g_align_output_column_8__genblk1_r_output_delay_reg_22__20_/CLK (DFFARX1_HVT)
+                                                   0.00      0.05 r
+  clock uncertainty                                0.25      0.30
+  library hold time                                0.01      0.32
+  data required time                                         0.32
+  ------------------------------------------------------------------------
+  data required time                                         0.32
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.24
+
+
+
+  Startpoint: gemm_core_mesh_g_align_output_column_12__genblk1_r_output_delay_reg_17__20_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_align_output_column_12__genblk1_r_output_delay_reg_18__20_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_align_output_column_12__genblk1_r_output_delay_reg_17__20_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_align_output_column_12__genblk1_r_output_delay_reg_17__20_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_align_output_column_12__genblk1_r_output_delay_reg_18__20_/D (DFFARX1_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.04      0.04
+  clock reconvergence pessimism                   -0.00      0.04
+  gemm_core_mesh_g_align_output_column_12__genblk1_r_output_delay_reg_18__20_/CLK (DFFARX1_HVT)
+                                                   0.00      0.04 r
+  clock uncertainty                                0.25      0.29
+  library hold time                                0.01      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.22
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_19__genblk1_r_feature_delay_reg_36__7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_19__genblk1_r_feature_delay_reg_37__7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_pe_row_19__genblk1_r_feature_delay_reg_36__7_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_pe_row_19__genblk1_r_feature_delay_reg_36__7_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_pe_row_19__genblk1_r_feature_delay_reg_37__7_/D (DFFARX2_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.03      0.03
+  clock reconvergence pessimism                   -0.00      0.03
+  gemm_core_mesh_g_pe_row_19__genblk1_r_feature_delay_reg_37__7_/CLK (DFFARX2_HVT)
+                                                   0.00      0.03 r
+  clock uncertainty                                0.25      0.28
+  library hold time                                0.01      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.22
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_30__genblk1_r_feature_delay_reg_58__7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_30__genblk1_r_feature_delay_reg_59__7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_pe_row_30__genblk1_r_feature_delay_reg_58__7_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_pe_row_30__genblk1_r_feature_delay_reg_58__7_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_pe_row_30__genblk1_r_feature_delay_reg_59__7_/D (DFFARX2_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.03      0.03
+  clock reconvergence pessimism                   -0.00      0.03
+  gemm_core_mesh_g_pe_row_30__genblk1_r_feature_delay_reg_59__7_/CLK (DFFARX2_HVT)
+                                                   0.00      0.03 r
+  clock uncertainty                                0.25      0.28
+  library hold time                                0.01      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.22
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_28__genblk1_r_feature_delay_reg_54__7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_28__genblk1_r_feature_delay_reg_55__7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_pe_row_28__genblk1_r_feature_delay_reg_54__7_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_pe_row_28__genblk1_r_feature_delay_reg_54__7_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_pe_row_28__genblk1_r_feature_delay_reg_55__7_/D (DFFARX2_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.03      0.03
+  clock reconvergence pessimism                   -0.00      0.03
+  gemm_core_mesh_g_pe_row_28__genblk1_r_feature_delay_reg_55__7_/CLK (DFFARX2_HVT)
+                                                   0.00      0.03 r
+  clock uncertainty                                0.25      0.28
+  library hold time                                0.01      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.22
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_29__genblk1_r_feature_delay_reg_56__7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_29__genblk1_r_feature_delay_reg_57__7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_pe_row_29__genblk1_r_feature_delay_reg_56__7_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_pe_row_29__genblk1_r_feature_delay_reg_56__7_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_pe_row_29__genblk1_r_feature_delay_reg_57__7_/D (DFFARX2_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.03      0.03
+  clock reconvergence pessimism                   -0.00      0.03
+  gemm_core_mesh_g_pe_row_29__genblk1_r_feature_delay_reg_57__7_/CLK (DFFARX2_HVT)
+                                                   0.00      0.03 r
+  clock uncertainty                                0.25      0.28
+  library hold time                                0.01      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.22
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_25__genblk1_r_feature_delay_reg_48__7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_25__genblk1_r_feature_delay_reg_49__7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_pe_row_25__genblk1_r_feature_delay_reg_48__7_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_pe_row_25__genblk1_r_feature_delay_reg_48__7_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_pe_row_25__genblk1_r_feature_delay_reg_49__7_/D (DFFARX2_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.03      0.03
+  clock reconvergence pessimism                   -0.00      0.03
+  gemm_core_mesh_g_pe_row_25__genblk1_r_feature_delay_reg_49__7_/CLK (DFFARX2_HVT)
+                                                   0.00      0.03 r
+  clock uncertainty                                0.25      0.28
+  library hold time                                0.01      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.22
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_23__genblk1_r_feature_delay_reg_44__7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_23__genblk1_r_feature_delay_reg_45__7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_pe_row_23__genblk1_r_feature_delay_reg_44__7_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_pe_row_23__genblk1_r_feature_delay_reg_44__7_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_pe_row_23__genblk1_r_feature_delay_reg_45__7_/D (DFFARX2_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.03      0.03
+  clock reconvergence pessimism                   -0.00      0.03
+  gemm_core_mesh_g_pe_row_23__genblk1_r_feature_delay_reg_45__7_/CLK (DFFARX2_HVT)
+                                                   0.00      0.03 r
+  clock uncertainty                                0.25      0.28
+  library hold time                                0.01      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.22
+
+
+
+  Startpoint: gemm_core_mesh_g_pe_row_31__genblk1_r_feature_delay_reg_60__7_ (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gemm_core_mesh_g_pe_row_31__genblk1_r_feature_delay_reg_61__7_ (rising edge-triggered flip-flop clocked by clk)
+  Mode: func
+  Corner: ff125
+  Scenario: func_ff125
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                     -0.01     -0.01
+
+  gemm_core_mesh_g_pe_row_31__genblk1_r_feature_delay_reg_60__7_/CLK (DFFARX1_HVT)
+                                                   0.00     -0.01 r
+  gemm_core_mesh_g_pe_row_31__genblk1_r_feature_delay_reg_60__7_/Q (DFFARX1_HVT)
+                                                   0.09      0.08 f
+  gemm_core_mesh_g_pe_row_31__genblk1_r_feature_delay_reg_61__7_/D (DFFARX2_HVT)
+                                                   0.00      0.08 f
+  data arrival time                                          0.08
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.03      0.03
+  clock reconvergence pessimism                   -0.00      0.03
+  gemm_core_mesh_g_pe_row_31__genblk1_r_feature_delay_reg_61__7_/CLK (DFFARX2_HVT)
+                                                   0.00      0.03 r
+  clock uncertainty                                0.25      0.28
+  library hold time                                0.01      0.30
+  data required time                                         0.30
+  ------------------------------------------------------------------------
+  data required time                                         0.30
+  data arrival time                                         -0.08
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.22
+
+
+1

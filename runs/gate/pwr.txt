@@ -1,0 +1,2 @@
+PASS
+cách m56: SRAM/pad treo=0 (<= 0), dây treo=0, DRC mới=0 (<= 0), có sẵn=0, chân chưa nối=11700

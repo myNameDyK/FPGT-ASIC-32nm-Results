@@ -1,0 +1,16 @@
+****************************************
+Report : Reference Library Report
+Library: gemm.nlib
+Version: W-2024.09
+Date   : Tue Dec 22 16:05:42 2026
+****************************************
+
+    Name            Path                                                                Location
+    --------------------------------------------------------------------------------------------
+*+  saed32_rvt      /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_rvt.ndm /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_rvt.ndm
+*+  saed32_hvt      /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_hvt.ndm /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_hvt.ndm
+*+  saed32_lvt      /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_lvt.ndm /home/may04/21122026/systolic_int32/pdk/saed32/CLIBs/saed32_lvt.ndm
+*+  saed32_sram_big /tmp/may04_gemm76/pd32_icc2/runs_lib/saed32_sram_big.ndm            /tmp/may04_gemm76/pd32_icc2/runs_lib/saed32_sram_big.ndm
+    "*" = Library currently open
+    "+" = Library has technology information
+1

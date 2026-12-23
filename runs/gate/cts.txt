@@ -1,0 +1,2 @@
+PASS
+setup=-0.219364 hold=-0.079303 | setup_ss125=1.859574 setup_ssm40=-0.219364 hold_ffm40=-0.072187 hold_ff125=-0.079303 (setup ss > -0.3 ns mới route)
